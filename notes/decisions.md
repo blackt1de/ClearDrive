@@ -2,6 +2,105 @@
 
 Append-only. Most recent first. Each entry is a settled commitment — don't relitigate without escalating. For session-by-session strategic reviews, see `notes/council/decisions/`.
 
+## [DECIDED] Results plan for 2026-11-09: hypotheses, analysis rules, H2 rubric, serving on the 5090 — 2026-11-05
+Context: results are due 2026-11-09. Fine-tune v1 (`ml/out/`, 594 steps) is still training
+when this is written. No v1 output exists. No base output has been scored: both base runs
+(`base-qwen3-14b-2026-09-26`, `-2026-10-12`) failed the truncation gate. All 16 truncated
+calls in the 8,192 run were codeless profiles with thinking on. There was no H2 rubric and
+no written hypothesis statement in the repo. A version 2 fine-tune (new data, sourced code
+definitions, prompt change) is deferred past this deadline.
+Approved in the 5090 session on 2026-11-05, before any of the outputs below exist.
+
+**Hypotheses, as written in the research plan:**
+- H1: The fine-tuned model will achieve a higher F1-score on fault classification than both
+  the rule-based lookup baseline and the un-tuned base model, measured on an identical
+  frozen evaluation set.
+- H2: Diagnostic outputs incorporating vehicle-specific make, model, year, and engine
+  context will score higher on a vehicle-specificity rubric than code-only outputs.
+- H3: Participants shown ClearDrive output will score significantly higher on a
+  fault-comprehension quiz than participants shown raw diagnostic trouble codes alone.
+  The human study is IRB-approved and runs outside this repo. This repo supplies the
+  fine-tuned model's responses used as quiz stimuli.
+- H4: The fine-tuned model will correctly identify a documented known issue for a greater
+  proportion of vehicle profiles without any active diagnostic trouble code than the
+  un-tuned base model.
+
+**Analysis rules:**
+1. **Primary results are exactly the hypotheses.**
+   - H1 is macro-F1 on all 102 frozen cases: fine-tuned against base, and fine-tuned
+     against rule-based.
+   - H4 is the hit rate on the 30 codeless profiles, fine-tuned against base. It is shown
+     beside both null baselines (system-level 0.0, part-level 0.333) and the pinned 50% bar.
+2. **Secondary analyses are labeled as secondary, never the headline.**
+   - H1 split into 62 reconstructed (real confirmed-repair) cases and 40 synthetic
+     (invented live data) cases.
+   - H1 split into car models the fine-tune saw in training and car models it did not.
+     2,499 of the 5,000 training pairs share a make and model with an eval case; exclusion
+     was by year, make and model.
+3. **Statistics:**
+   - a paired McNemar test on top-1 correctness for each fine-tuned-vs-baseline pair;
+   - bootstrap 95% confidence intervals on macro-F1 and on the H4 hit rate.
+4. **Sampling, for every model condition and production.** These are Qwen's published
+   settings (Qwen3-14B model card), chosen before any test run:
+   - thinking on: temperature 0.6, top_p 0.95, top_k 20, min_p 0;
+   - thinking off: temperature 0.7, top_p 0.8, top_k 20, min_p 0.
+
+   `repeat_penalty` is 1.0, Ollama's shipped default for qwen3; the model card sets none.
+   The settings are checked first on non-eval clean-scan inputs (the no-code training
+   inputs), in both thinking modes, with thinking text saved.
+   - If thinking-off answers degenerate there (under 11/12 sections parsed), every
+     condition keeps `repeat_penalty` 1.15 / `repeat_last_n` 256.
+   - That choice is made on the non-eval check only, before any official run.
+
+   This supersedes temperature 0.2 and `repeat_penalty` 1.15 in `ollama_client.py`.
+   Evidence:
+   - Qwen3 card: "DO NOT use greedy decoding, as it can lead to performance degradation
+     and endless repetitions."
+   - Ollama `qwen3:14b` params: temperature 0.6, top_k 20, top_p 0.95, repeat_penalty 1.
+5. **Base is measured twice, thinking on and thinking off.** If thinking-on fails the 5%
+   truncation gate again, that failure is reported as a finding. There is no further fix.
+6. **Holding back on code-only scans is reported as a finding.** This follows the
+   2026-09-26 ruling: no prompt or rule changes for it.
+7. **All model runs happen on the 5090.**
+   - Same Ollama (0.30.9), same backend commit, same day.
+   - Local `qwen3:14b-q4_K_M` digest `bdbd181c…` matches the A4500's.
+   - The A4500 stays the production server for the phone app.
+   - Latency is reported as measured on the 5090.
+
+**H2 vehicle-specificity rubric.** It is stored verbatim in `eval/h2/rubric.md`, which is
+the text the judge reads. The score is 0–5, one point per item:
+1. Names this vehicle's year, make and model.
+2. Uses its engine/powertrain details (size, aspiration, transmission) where they bear on
+   the problem, or says they are unknown.
+3. Gives at least one known issue, recall or owner report for THIS vehicle. This counts
+   only if it was in the information the system retrieved, and it is checked mechanically
+   where possible.
+4. Ties the explanation or advice to this vehicle, not any car with the code.
+5. Mentions the case's frozen `h2_expected_specificity` facts (eval-v1).
+
+**H2 judging:**
+- The judge is `claude-opus-5` through the Anthropic API. It is not `claude-opus-5-5`,
+  which wrote the training targets, to avoid self-preference.
+- No temperature is sent.
+- Answers are blinded with random IDs, so the judge never sees which arm wrote which
+  answer.
+- One call per answer. Raw outputs are saved.
+- The arms are base thinking-on, base thinking-off, fine-tuned, and rule-based. The
+  rule-based arm is the code-only output.
+
+**Limitations carried into the results, not fixed before 2026-11-09:**
+- `ml/data/sae_j2012.json` definitions are model-recalled and unsourced.
+- The 40 synthetic cases' live data comes from `diagnostics.py` rules.
+- Training inputs carry no live data.
+- 82% of training targets abstain in LIKELY CAUSES, as the prompt mandates for an empty
+  differential.
+
+**Supersedes:**
+- Brief 2 Phase 6.4–6.6: the fine-tune is served and run on the 5090, not the A4500.
+- Phase 7.2: the judge is `claude-opus-5` via the Anthropic API with no temperature,
+  replacing Opus via OpenRouter at temperature 0.
+- The sampling lines of `ollama_client.py`.
+
 ## [DECIDED] QLoRA training shape as run on the 5090; pilot gate — 2026-10-13
 Context: the first pilot crashed and the next ran at 150–160 s per optimizer step. Log:
 `notes/reports/logs/2026-10-13-phase-6.log`.
