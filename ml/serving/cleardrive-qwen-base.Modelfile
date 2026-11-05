@@ -1,0 +1,11 @@
+# Local copy of the A4500's cleardrive-qwen:latest (ollama show, 2026-11-05):
+# base qwen3:14b-q4_K_M weights (digest bdbd181c...), the qwen3 template, these params.
+# Request options from ollama_client.build_chat_body() override the sampling values.
+FROM qwen3:14b-q4_K_M
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0.2
+PARAMETER top_k 20
+PARAMETER top_p 0.95
+PARAMETER num_ctx 16384
+PARAMETER repeat_penalty 1

@@ -19,18 +19,25 @@
 - eval/taxonomy.json
 - knowledge.py
 - main.py
+- ml/serving/cleardrive-qwen-base.Modelfile
 - notes/decisions.md
 - ollama_client.py
 - scripts/eval_build.py
 - scripts/eval_run.py
 - scripts/eval_score.py
 - scripts/eval_validate.py
+- scripts/sampling_probe.py
 - test_diagnostics.py
 - test_eval_case.py
 - test_eval_scripts.py
 - test_knowledge.py
+- test_sampling_probe.py
 
 ## History
+
+- 2026-11-05 `eeac61c` — brief2/results: Qwen published sampling per thinking mode; CLEARDRIVE_MODEL selects the served model
+  - ollama_client.py
+  - test_eval_case.py
 
 - 2026-10-12 `0859ccb` — brief2/phase2: num_predict 8192 for every condition
   - notes/decisions.md
