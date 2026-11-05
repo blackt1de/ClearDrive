@@ -27,11 +27,13 @@
 - scripts/eval_score.py
 - scripts/eval_stats.py
 - scripts/eval_validate.py
+- scripts/h2_judge.py
 - scripts/sampling_probe.py
 - test_diagnostics.py
 - test_eval_case.py
 - test_eval_scripts.py
 - test_eval_stats.py
+- test_h2_judge.py
 - test_knowledge.py
 - test_sampling_probe.py
 
