@@ -1,0 +1,96 @@
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.9.11: Fast Qwen3 patching. Transformers: 5.5.0.
+   \\   /|    NVIDIA GeForce RTX 5090. Num GPUs = 1. Max memory: 31.842 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.12.1+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.8.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+train: 4750 pairs, max 5591 tokens, 0 over 5632
+val: 250 pairs, max 5519 tokens, 0 over 5632
+Unsloth: Will smartly offload gradients to save VRAM!
+Unsloth: Double buffering enabled (parallel H2D + compute) for backward pass.
+{'loss': '1.475', 'grad_norm': '0.3923', 'learning_rate': '0.0001', 'epoch': '0.03368'}
+{'loss': '1.017', 'grad_norm': '0.3079', 'learning_rate': '0.0002', 'epoch': '0.06737'}
+{'loss': '0.7575', 'grad_norm': '0.2534', 'learning_rate': '0.0001998', 'epoch': '0.1011'}
+{'loss': '0.6429', 'grad_norm': '0.2587', 'learning_rate': '0.0001993', 'epoch': '0.1347'}
+{'loss': '0.5819', 'grad_norm': '0.258', 'learning_rate': '0.0001986', 'epoch': '0.1684'}
+{'loss': '0.5305', 'grad_norm': '0.2816', 'learning_rate': '0.0001975', 'epoch': '0.2021'}
+{'loss': '0.5084', 'grad_norm': '0.2783', 'learning_rate': '0.0001962', 'epoch': '0.2358'}
+{'loss': '0.5003', 'grad_norm': '0.2684', 'learning_rate': '0.0001945', 'epoch': '0.2695'}
+{'loss': '0.4812', 'grad_norm': '0.2784', 'learning_rate': '0.0001926', 'epoch': '0.3032'}
+{'loss': '0.4632', 'grad_norm': '0.2905', 'learning_rate': '0.0001904', 'epoch': '0.3368'}
+{'eval_loss': '0.5027', 'eval_runtime': '241.1', 'eval_samples_per_second': '1.037', 'eval_steps_per_second': '0.518', 'epoch': '0.3368'}
+{'loss': '0.4571', 'grad_norm': '0.2742', 'learning_rate': '0.0001879', 'epoch': '0.3705'}
+{'loss': '0.4455', 'grad_norm': '0.2622', 'learning_rate': '0.0001852', 'epoch': '0.4042'}
+{'loss': '0.4472', 'grad_norm': '0.2583', 'learning_rate': '0.0001822', 'epoch': '0.4379'}
+{'loss': '0.4264', 'grad_norm': '0.2689', 'learning_rate': '0.000179', 'epoch': '0.4716'}
+{'loss': '0.4298', 'grad_norm': '0.2799', 'learning_rate': '0.0001755', 'epoch': '0.5053'}
+{'loss': '0.4341', 'grad_norm': '0.2679', 'learning_rate': '0.0001719', 'epoch': '0.5389'}
+{'loss': '0.422', 'grad_norm': '0.2514', 'learning_rate': '0.000168', 'epoch': '0.5726'}
+{'loss': '0.4202', 'grad_norm': '0.2666', 'learning_rate': '0.0001639', 'epoch': '0.6063'}
+{'loss': '0.4075', 'grad_norm': '0.2588', 'learning_rate': '0.0001596', 'epoch': '0.64'}
+{'loss': '0.4106', 'grad_norm': '0.2674', 'learning_rate': '0.0001551', 'epoch': '0.6737'}
+{'eval_loss': '0.4583', 'eval_runtime': '238', 'eval_samples_per_second': '1.05', 'eval_steps_per_second': '0.525', 'epoch': '0.6737'}
+{'loss': '0.4066', 'grad_norm': '0.26', 'learning_rate': '0.0001505', 'epoch': '0.7074'}
+{'loss': '0.3982', 'grad_norm': '0.2467', 'learning_rate': '0.0001457', 'epoch': '0.7411'}
+{'loss': '0.3939', 'grad_norm': '0.2577', 'learning_rate': '0.0001408', 'epoch': '0.7747'}
+{'loss': '0.4065', 'grad_norm': '0.2531', 'learning_rate': '0.0001357', 'epoch': '0.8084'}
+{'loss': '0.4031', 'grad_norm': '0.2638', 'learning_rate': '0.0001306', 'epoch': '0.8421'}
+{'loss': '0.3996', 'grad_norm': '0.2446', 'learning_rate': '0.0001254', 'epoch': '0.8758'}
+{'loss': '0.3944', 'grad_norm': '0.2442', 'learning_rate': '0.00012', 'epoch': '0.9095'}
+{'loss': '0.3854', 'grad_norm': '0.2731', 'learning_rate': '0.0001147', 'epoch': '0.9432'}
+{'loss': '0.3839', 'grad_norm': '0.2893', 'learning_rate': '0.0001093', 'epoch': '0.9768'}
+{'loss': '0.3732', 'grad_norm': '0.2536', 'learning_rate': '0.0001038', 'epoch': '1.01'}
+{'eval_loss': '0.4372', 'eval_runtime': '239.9', 'eval_samples_per_second': '1.042', 'eval_steps_per_second': '0.521', 'epoch': '1.01'}
+{'loss': '0.358', 'grad_norm': '0.2668', 'learning_rate': '9.836e-05', 'epoch': '1.044'}
+{'loss': '0.3479', 'grad_norm': '0.2578', 'learning_rate': '9.292e-05', 'epoch': '1.077'}
+{'loss': '0.3535', 'grad_norm': '0.2763', 'learning_rate': '8.749e-05', 'epoch': '1.111'}
+{'loss': '0.3526', 'grad_norm': '0.2931', 'learning_rate': '8.21e-05', 'epoch': '1.145'}
+{'loss': '0.3566', 'grad_norm': '0.2677', 'learning_rate': '7.676e-05', 'epoch': '1.179'}
+{'loss': '0.3509', 'grad_norm': '0.2874', 'learning_rate': '7.149e-05', 'epoch': '1.212'}
+{'loss': '0.35', 'grad_norm': '0.2985', 'learning_rate': '6.631e-05', 'epoch': '1.246'}
+{'loss': '0.3441', 'grad_norm': '0.2584', 'learning_rate': '6.123e-05', 'epoch': '1.28'}
+{'loss': '0.3404', 'grad_norm': '0.2863', 'learning_rate': '5.626e-05', 'epoch': '1.313'}
+{'loss': '0.3507', 'grad_norm': '0.2677', 'learning_rate': '5.142e-05', 'epoch': '1.347'}
+{'eval_loss': '0.4268', 'eval_runtime': '298.7', 'eval_samples_per_second': '0.837', 'eval_steps_per_second': '0.419', 'epoch': '1.347'}
+{'loss': '0.347', 'grad_norm': '0.266', 'learning_rate': '4.673e-05', 'epoch': '1.381'}
+{'loss': '0.3389', 'grad_norm': '0.2894', 'learning_rate': '4.22e-05', 'epoch': '1.414'}
+{'loss': '0.343', 'grad_norm': '0.2844', 'learning_rate': '3.783e-05', 'epoch': '1.448'}
+{'loss': '0.3403', 'grad_norm': '0.2764', 'learning_rate': '3.366e-05', 'epoch': '1.482'}
+{'loss': '0.345', 'grad_norm': '0.2682', 'learning_rate': '2.968e-05', 'epoch': '1.515'}
+{'loss': '0.3396', 'grad_norm': '0.2634', 'learning_rate': '2.59e-05', 'epoch': '1.549'}
+{'loss': '0.3428', 'grad_norm': '0.2732', 'learning_rate': '2.235e-05', 'epoch': '1.583'}
+{'loss': '0.3366', 'grad_norm': '0.2757', 'learning_rate': '1.903e-05', 'epoch': '1.616'}
+{'loss': '0.3409', 'grad_norm': '0.2866', 'learning_rate': '1.596e-05', 'epoch': '1.65'}
+{'loss': '0.3385', 'grad_norm': '0.2748', 'learning_rate': '1.313e-05', 'epoch': '1.684'}
+{'eval_loss': '0.4203', 'eval_runtime': '445.7', 'eval_samples_per_second': '0.561', 'eval_steps_per_second': '0.28', 'epoch': '1.684'}
+{'loss': '0.334', 'grad_norm': '0.2909', 'learning_rate': '1.056e-05', 'epoch': '1.717'}
+{'loss': '0.3412', 'grad_norm': '0.2777', 'learning_rate': '8.251e-06', 'epoch': '1.751'}
+{'loss': '0.3385', 'grad_norm': '0.2844', 'learning_rate': '6.219e-06', 'epoch': '1.785'}
+{'loss': '0.3355', 'grad_norm': '0.2766', 'learning_rate': '4.466e-06', 'epoch': '1.819'}
+{'loss': '0.3355', 'grad_norm': '0.2729', 'learning_rate': '2.997e-06', 'epoch': '1.852'}
+{'loss': '0.3391', 'grad_norm': '0.2725', 'learning_rate': '1.817e-06', 'epoch': '1.886'}
+{'loss': '0.3352', 'grad_norm': '0.271', 'learning_rate': '9.282e-07', 'epoch': '1.92'}
+{'loss': '0.3362', 'grad_norm': '0.2797', 'learning_rate': '3.345e-07', 'epoch': '1.953'}
+{'loss': '0.3366', 'grad_norm': '0.2743', 'learning_rate': '3.718e-08', 'epoch': '1.987'}
+{'eval_loss': '0.4186', 'eval_runtime': '982.2', 'eval_samples_per_second': '0.255', 'eval_steps_per_second': '0.127', 'epoch': '2'}
+{'train_runtime': '3.199e+04', 'train_samples_per_second': '0.297', 'train_steps_per_second': '0.019', 'train_loss': '0.4257', 'epoch': '2'}
+{
+  "train": {
+    "train_runtime": 31988.3112,
+    "train_samples_per_second": 0.297,
+    "train_steps_per_second": 0.019,
+    "total_flos": 3.72824188009857e+18,
+    "train_loss": 0.4256640977731056,
+    "epoch": 2.0
+  },
+  "eval": {
+    "eval_loss": 0.41861703991889954,
+    "eval_runtime": 814.5729,
+    "eval_samples_per_second": 0.307,
+    "eval_steps_per_second": 0.153,
+    "epoch": 2.0
+  }
+}
+adapter saved: C:\Users\conor\Documents\ClearDriveProject\ClearDrive\ml\out\cleardrive-qwen-lora

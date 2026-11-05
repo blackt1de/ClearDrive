@@ -39,6 +39,10 @@
 
 ## History
 
+- 2026-11-05 `1c774eb` — brief2/results: h2_judge.py - blind, judge (claude-opus-5, rubric verbatim), unblind and aggregate
+  - scripts/h2_judge.py
+  - test_h2_judge.py
+
 - 2026-11-05 `2a09aee` — brief2/results: eval_stats.py - exact McNemar, paired bootstrap CIs, pre-registered secondary splits
   - scripts/eval_stats.py
   - test_eval_stats.py
