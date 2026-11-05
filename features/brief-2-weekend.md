@@ -19,8 +19,10 @@
 - eval/taxonomy.json
 - knowledge.py
 - main.py
+- ml/merge_and_export.py
 - ml/serving/cleardrive-qwen-base.Modelfile
 - notes/decisions.md
+- notes/reports/logs/2026-10-13-phase-6.log
 - ollama_client.py
 - scripts/eval_build.py
 - scripts/eval_run.py
@@ -35,6 +37,7 @@
 - test_eval_stats.py
 - test_h2_judge.py
 - test_knowledge.py
+- test_merge_and_export.py
 - test_sampling_probe.py
 
 ## History

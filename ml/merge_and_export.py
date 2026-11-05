@@ -16,10 +16,6 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-import unsloth  # noqa: F401  (must import before transformers)
-import torch
-from unsloth import FastLanguageModel
-
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "ml/out"
 ADAPTER_DIR = OUT / "cleardrive-qwen-lora"
@@ -29,7 +25,18 @@ GGUF_WORK = OUT / "cleardrive-qwen-gguf"
 MAX_SEQ_LENGTH = 5632  # keep equal to ml/train_qlora.py --max-seq-length
 
 
+def find_q4_gguf(work: Path) -> Path | None:
+    """Newest Q4_K_M GGUF under work or its sibling "<work>_gguf", where Unsloth writes it."""
+    dirs = [d for d in (work, work.parent / f"{work.name}_gguf") if d.is_dir()]
+    q4 = [p for d in dirs for p in d.rglob("*.gguf") if "q4_k_m" in p.name.lower()]
+    return max(q4, key=lambda p: p.stat().st_mtime, default=None)
+
+
 def main() -> int:
+    import unsloth  # noqa: F401  (must import before transformers)
+    import torch
+    from unsloth import FastLanguageModel
+
     if not (ADAPTER_DIR / "adapter_config.json").exists():
         print(f"FAIL: no adapter at {ADAPTER_DIR}")
         return 1
@@ -51,12 +58,11 @@ def main() -> int:
     except Exception as e:
         print(f"FAIL: Unsloth GGUF export: {e!r}. Merged model kept at {MERGED_DIR}; use fallback 2.")
         return 2
-    ggufs = sorted(GGUF_WORK.rglob("*.gguf"), key=lambda p: p.stat().st_mtime)
-    q4 = [p for p in ggufs if "q4_k_m" in p.name.lower()]
-    if not q4:
-        print(f"FAIL: no Q4_K_M gguf under {GGUF_WORK}: {[p.name for p in ggufs]}")
+    q4 = find_q4_gguf(GGUF_WORK)
+    if q4 is None:
+        print(f"FAIL: no Q4_K_M gguf under {GGUF_WORK} or {GGUF_WORK}_gguf")
         return 1
-    q4[-1].replace(GGUF_PATH)
+    q4.replace(GGUF_PATH)
     print(f"gguf: {GGUF_PATH} ({GGUF_PATH.stat().st_size / 1e9:.2f} GB)")
     return 0
 
