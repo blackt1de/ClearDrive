@@ -173,6 +173,80 @@ def test_unknown_think_value_refuses_to_start():
         _reload_ollama_client(None)
 
 
+def _reload_with_env(**overrides):
+    """Reload ollama_client with CLEARDRIVE_* vars set exactly as given (None = unset)."""
+    import ollama_client
+    env = {k: v for k, v in os.environ.items()
+           if k not in ("CLEARDRIVE_THINK", "CLEARDRIVE_MODEL")}
+    env.update({k: v for k, v in overrides.items() if v is not None})
+    with patch.dict(os.environ, env, clear=True):
+        return importlib.reload(ollama_client)
+
+
+# Qwen3-14B model card values, pre-registered 2026-11-05 (notes/decisions.md,
+# "Results plan for 2026-11-09", rule 4). repeat_penalty 1.0 is Ollama's qwen3 default.
+QWEN_THINKING_ON = {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0,
+                    "repeat_penalty": 1.0}
+QWEN_THINKING_OFF = {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0.0,
+                     "repeat_penalty": 1.0}
+
+
+def test_thinking_on_uses_qwen_published_sampling():
+    try:
+        client = _reload_with_env()
+        opts = _sent_body(client)["options"]
+        assert {k: opts.get(k) for k in QWEN_THINKING_ON} == QWEN_THINKING_ON
+        assert "repeat_last_n" not in opts
+        assert opts["num_predict"] == 8192 and opts["num_ctx"] == 16384
+    finally:
+        _reload_with_env()
+
+
+def test_thinking_off_uses_qwen_published_sampling():
+    try:
+        client = _reload_with_env(CLEARDRIVE_THINK="off")
+        opts = _sent_body(client)["options"]
+        assert {k: opts.get(k) for k in QWEN_THINKING_OFF} == QWEN_THINKING_OFF
+        assert opts["num_predict"] == 8192 and opts["num_ctx"] == 16384
+    finally:
+        _reload_with_env()
+
+
+def test_build_chat_body_is_what_ask_ollama_sends():
+    try:
+        client = _reload_with_env(CLEARDRIVE_THINK="off")
+        assert _sent_body(client) == client.build_chat_body("x")
+    finally:
+        _reload_with_env()
+
+
+def test_served_model_defaults_to_cleardrive_qwen():
+    try:
+        client = _reload_with_env()
+        assert client.DEFAULT_MODEL == "cleardrive-qwen"
+        assert _sent_body(client)["model"] == "cleardrive-qwen"
+    finally:
+        _reload_with_env()
+
+
+def test_served_model_comes_from_env():
+    try:
+        client = _reload_with_env(CLEARDRIVE_MODEL="cleardrive-qwen-ft")
+        assert client.DEFAULT_MODEL == "cleardrive-qwen-ft"
+        assert _sent_body(client)["model"] == "cleardrive-qwen-ft"
+    finally:
+        _reload_with_env()
+
+
+@pytest.mark.parametrize("value", ["", "   "])
+def test_blank_served_model_refuses_to_start(value):
+    try:
+        with pytest.raises(ValueError):
+            _reload_with_env(CLEARDRIVE_MODEL=value)
+    finally:
+        _reload_with_env()
+
+
 def test_health_reports_serving_model_and_think_mode():
     async def ok():
         return {"status": "ok"}

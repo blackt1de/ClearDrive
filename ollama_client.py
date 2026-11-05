@@ -24,7 +24,12 @@ OLLAMA_BASE = f"http://{OLLAMA_HOST}:{OLLAMA_PORT}"
 OLLAMA_CHAT_URL = f"{OLLAMA_BASE}/api/chat"
 OLLAMA_TAGS_URL = f"{OLLAMA_BASE}/api/tags"
 
-DEFAULT_MODEL = "cleardrive-qwen"
+# Served Ollama model. CLEARDRIVE_MODEL selects it per condition (base vs fine-tuned),
+# defaulting to the production name. A blank value refuses to start rather than
+# serve a model nobody chose.
+DEFAULT_MODEL = os.environ.get("CLEARDRIVE_MODEL", "cleardrive-qwen").strip()
+if not DEFAULT_MODEL:
+    raise ValueError("CLEARDRIVE_MODEL is set but blank")
 
 # Seconds one /api/chat call may take. Raised from 180 s (ruling 2026-09-26): Qwen3
 # thinking with num_predict 8192 can run long, and a timeout is a failed call.
@@ -41,6 +46,19 @@ if THINK_MODE not in ("default", "off"):
 # None when Ollama omits it or the call failed. A ContextVar, so concurrent
 # requests never read each other's value.
 last_done_reason: ContextVar = ContextVar("last_done_reason", default=None)
+
+# Sampling per thinking mode: the Qwen3-14B model card values, pre-registered
+# 2026-11-05 for every condition and production (notes/decisions.md, "Results plan
+# for 2026-11-09", rule 4). The card warns that greedy-like decoding in thinking mode
+# "can lead to performance degradation and endless repetitions"; at temperature 0.2,
+# 16 of 30 no-code profiles never left the think block. repeat_penalty 1.0 is
+# Ollama's shipped qwen3 default.
+SAMPLING = {
+    "default": {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0,
+                "repeat_penalty": 1.0},
+    "off": {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0.0,
+            "repeat_penalty": 1.0},
+}
 
 # NOTE: rules 5 and 9 of the previous version told the model to invent content
 # for any section it lacked data for ("provide general advice", "even if you have
@@ -68,50 +86,43 @@ EVIDENCE RULES — these outrank everything above:
 8. Never state a number that does not appear in the user message."""
 
 
-async def ask_ollama(prompt: str, model: str = DEFAULT_MODEL) -> str:
-    """Send a prompt to Ollama (Gemma 4 E4B on the A4500) and get a response.
+def build_chat_body(prompt: str, model: str = DEFAULT_MODEL) -> dict:
+    """The exact /api/chat body ask_ollama sends, so offline checks can replay it."""
+    return {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": prompt},
+        ],
+        "stream": False,
+        **({"think": False} if THINK_MODE == "off" else {}),
+        "options": {
+            **SAMPLING[THINK_MODE],
+            # Qwen3 thinking tokens count against num_predict. 4096 left 21 of 30
+            # no-codes responses empty (ruled 2026-10-12, notes/decisions.md). A rich
+            # differential also needs room: at 1600 the M6 case truncated mid-sentence.
+            "num_predict": 8192,
+            # num_ctx MUST be set explicitly. Ollama defaults it to 4096, and the
+            # payload-v2 prompt (vehicle context + tiered code definitions + computed
+            # differential + retrieved NHTSA material) is around 4,000 tokens on its
+            # own. At the default the prompt was silently truncated, taking the
+            # response-format instructions out of the window.
+            "num_ctx": 16384,
+        },
+    }
 
-    Uses /api/chat (not /api/generate) — Gemma 4 is chat-trained, and
+
+async def ask_ollama(prompt: str, model: str = DEFAULT_MODEL) -> str:
+    """Send a prompt to the served Ollama model and get a response.
+
+    Uses /api/chat (not /api/generate) — the served models are chat-trained, and
     /api/generate returns an empty response field for chat-trained models
     in Ollama 0.24.
     """
     last_done_reason.set(None)
     try:
         async with httpx.AsyncClient(timeout=MODEL_TIMEOUT_S) as client:
-            response = await client.post(
-                OLLAMA_CHAT_URL,
-                json={
-                    "model": model,
-                    "messages": [
-                        {"role": "system", "content": SYSTEM_PROMPT},
-                        {"role": "user", "content": prompt},
-                    ],
-                    "stream": False,
-                    **({"think": False} if THINK_MODE == "off" else {}),
-                    "options": {
-                        "temperature": 0.2,
-                        # A rich differential (7+ findings on a multi-system fault)
-                        # needs room; at 1600 the M6 case truncated mid-sentence
-                        # inside ESTIMATED REPAIR COST, losing the last 4 sections.
-                        "num_predict": 8192,
-                        # num_ctx MUST be set explicitly. Ollama defaults it to
-                        # 4096, and the payload-v2 prompt (vehicle context +
-                        # tiered code definitions + computed differential +
-                        # retrieved NHTSA material) is around 4,000 tokens on
-                        # its own. At the default the prompt was silently
-                        # truncated, taking the response-format instructions out
-                        # of the window — which is why the model first invented
-                        # its own structure and then degenerated into a loop.
-                        "num_ctx": 16384,
-                        # Degeneracy control for the output. The 8192 num_predict
-                        # above is set for Qwen3 thinking tokens, which count
-                        # against it. 4096 left 21 of 30 no-codes responses empty
-                        # (ruled 2026-10-12, notes/decisions.md).
-                        "repeat_penalty": 1.15,
-                        "repeat_last_n": 256,
-                    },
-                },
-            )
+            response = await client.post(OLLAMA_CHAT_URL, json=build_chat_body(prompt, model))
             response.raise_for_status()
             data = response.json()
             content = data.get("message", {}).get("content", "No response generated")
