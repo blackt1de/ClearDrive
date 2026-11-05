@@ -25,15 +25,22 @@
 - scripts/eval_build.py
 - scripts/eval_run.py
 - scripts/eval_score.py
+- scripts/eval_stats.py
 - scripts/eval_validate.py
 - scripts/sampling_probe.py
 - test_diagnostics.py
 - test_eval_case.py
 - test_eval_scripts.py
+- test_eval_stats.py
 - test_knowledge.py
 - test_sampling_probe.py
 
 ## History
+
+- 2026-11-05 `8b75579` — brief2/results: non-eval sampling probe; local cleardrive-qwen Modelfile matching the A4500
+  - ml/serving/cleardrive-qwen-base.Modelfile
+  - scripts/sampling_probe.py
+  - test_sampling_probe.py
 
 - 2026-11-05 `eeac61c` — brief2/results: Qwen published sampling per thinking mode; CLEARDRIVE_MODEL selects the served model
   - ollama_client.py
