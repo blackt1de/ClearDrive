@@ -37,6 +37,10 @@
 
 ## History
 
+- 2026-11-05 `2a09aee` — brief2/results: eval_stats.py - exact McNemar, paired bootstrap CIs, pre-registered secondary splits
+  - scripts/eval_stats.py
+  - test_eval_stats.py
+
 - 2026-11-05 `8b75579` — brief2/results: non-eval sampling probe; local cleardrive-qwen Modelfile matching the A4500
   - ml/serving/cleardrive-qwen-base.Modelfile
   - scripts/sampling_probe.py

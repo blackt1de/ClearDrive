@@ -88,6 +88,27 @@ the text the judge reads. The score is 0–5, one point per item:
 - The arms are base thinking-on, base thinking-off, fine-tuned, and rule-based. The
   rule-based arm is the code-only output.
 
+**H2 analysis.** Fixed the same day, before any answer was judged.
+- **Primary.** Mean rubric total (0–5) per arm on the 102 coded cases. The rule-based
+  (code-only) output is the comparison arm. The comparisons are:
+  - fine-tuned vs rule-based;
+  - base thinking-on vs rule-based;
+  - base thinking-off vs rule-based.
+- **Secondary.** Fine-tuned vs each base run on the same 102 cases. The 30 codeless
+  profiles are judged for the model arms only, because the code-only arm writes nothing
+  for a profile with no code, and they are reported separately.
+- **Statistics.** A bootstrap 95% CI on each arm's mean and a paired bootstrap 95% CI on
+  each difference (same resampling as rule 3).
+- **Item 3, mechanical rule.** If the saved response's `data_sources` is empty, item 3
+  scores 0 whatever the judge says. Both the judge's value and the final value are
+  stored.
+- **Judge settings.** Effort `medium`, no server-side fallback model. A refused or
+  unparseable item is retried once. If it still fails, it is recorded as failed and
+  excluded, and the count is reported. A fallback model would put a second judge into
+  the scores.
+- **Limitation.** Blinding is imperfect: the code-only text ("P0171: System Too Lean
+  (Bank 1)") is recognisable by its form.
+
 **Limitations carried into the results, not fixed before 2026-11-09:**
 - `ml/data/sae_j2012.json` definitions are model-recalled and unsourced.
 - The 40 synthetic cases' live data comes from `diagnostics.py` rules.
