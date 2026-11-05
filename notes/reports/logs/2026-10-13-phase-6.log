@@ -64,3 +64,6 @@ gc=unsloth dropout=0.0 : steady 7.6 s per batch of 2; peak 14.7 GB (information 
 GPU during run: 27428 MiB, 99 %; pilot left running, pid 14644
 === pilot attempt 4 finished: 200 steps, train_runtime 11501 s; train loss 1.339 (step 10) -> 0.025 (step 200); eval loss 0.778 (step 100) -> 1.268 (step 200); gate passed on training loss
 === FULL RUN started 2026-10-13T19:14:36Z pid 76168: python ml\train_qlora.py (max_seq_length 5632, batch 2 x accum 8, lora_dropout 0, gc=unsloth, eval every 100 steps); GPU before start 1463 MiB
+=== 2026-10-13T19:26:10Z full run deferred to 23:30 local at user request; pilot result stands.
+=== FULL RUN restarted 2026-11-05T12:45:42Z pid 122188 (venv launcher): python -u ml\train_qlora.py, same settings as 2026-10-13 (max_seq_length 5632, batch 2 x accum 8, lora_dropout 0, gc=unsloth, eval every 100 steps); stdout ml/out/train_stdout.log, stderr ml/out/train_stderr.log; GPU before start 2973 MiB (8 GB limit)
+=== full run step 100 at 2026-11-05T14:04Z: train loss 1.475 (step 10) -> 0.463 (step 100), falling at every logged step; eval loss 0.503 at step 100 (pilot step 100: 0.778); eval pass 241 s; step time ~44.5 s; checkpoint-100 saved; GPU 23807 MiB, 100 %
