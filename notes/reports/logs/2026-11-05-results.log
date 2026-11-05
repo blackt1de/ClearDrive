@@ -18,3 +18,29 @@ DECISION (rule 4, made on this probe only, before any official run): thinking-of
 degenerate (50/50 sections ok, threshold 11/12), so repeat_penalty stays 1.0 for every
 condition; the 1.15 / 256 fallback is not used. The thinking-on truncation is the same failure
 mode seen in both earlier base runs, now at a lower rate; under rule 5 it is measured, not fixed.
+
+=== DEVIATION found 22:50Z, before any official run: the probe above ran on the A4500, not the 5090
+ollama_client.py and vehicle_data.py call load_dotenv(.env, override=True), and this machine's
+.env sets OLLAMA_HOST to the A4500, so the shell's OLLAMA_HOST=127.0.0.1 was replaced. Found when
+the backend's /health reported host 100.100.254.15. Same base weights (qwen3:14b-q4_K_M blob) and
+the same template as the local cleardrive-qwen. Probe outputs moved to
+notes/reports/probes/sampling-2026-11-05-a4500/. Fix: scripts/local_ollama.py loads .env as
+before and then pins OLLAMA_HOST=127.0.0.1 (test_local_ollama.py); .env is not edited. Every
+5090 run from here goes through it, and each official run checks /health host == 127.0.0.1.
+- Rule 4 decision re-checked on the 5090, base think=off, same 50 inputs, 22:51-22:55Z
+  (notes/reports/probes/sampling-2026-11-05-5090/): clean 30/30 sections ok, 0 truncated,
+  median 145.5 / max 218 tokens; coded 20/20 ok, 0 truncated, median 659.5 / max 799.
+  Same outcome as on the A4500: repeat_penalty stays 1.0. The thinking-on probe was not re-run
+  on the 5090 (it decides nothing); its A4500 numbers above are reported as such.
+
+=== Fine-tune smoke test (non-eval training inputs, format only), 2026-11-05
+First attempt 22:55Z: all 10 calls returned empty. Ollama's llama-server exited 0xc0000005 while
+loading cleardrive-qwen-ft with cleardrive-qwen still resident. Diagnosis: running Ollama's
+llama-server.exe directly on the fine-tune GGUF with the CUDA backend loads 41/41 layers on the
+RTX 5090 and serves; through Ollama with no other model resident it loads in 3.3 s and answers.
+GGUF metadata vs base: same arch, 443 tensors, same tokenizer sizes; extra keys
+tokenizer.ggml.normalizer.nfc, tokenizer.ggml.clean_spaces, general.sampling.*; pad id 151654
+(base 151643). Cause is the two-model load, not the file. Every official run now starts with
+all models unloaded.
+Second attempt (nothing else resident): clean 5/5 and coded 5/5 sections ok, 0 truncated,
+median 289 / 596 tokens (notes/reports/probes/ft-smoke-2026-11-05/).

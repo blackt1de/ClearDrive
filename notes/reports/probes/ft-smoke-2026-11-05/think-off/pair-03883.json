@@ -1,0 +1,22 @@
+{
+ "id": "pair-03883",
+ "kind": "clean",
+ "mode": "off",
+ "done_reason": "stop",
+ "eval_count": 327,
+ "seconds": 3.2,
+ "thinking_chars": 0,
+ "sections_ok": true,
+ "options": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0,
+  "num_predict": 8192,
+  "num_ctx": 16384
+ },
+ "model": "cleardrive-qwen-ft",
+ "content": "SUMMARY:\nGood news: the scan found no trouble codes, so your car's computer is not reporting any problems. Your engine is naturally aspirated (it breathes air on its own, without a turbocharger), which generally makes it simpler and less expensive to maintain. Because it relies on a steady flow of clean air, have the air filter checked at each service. Keep up with routine maintenance and scan again if a warning light appears.\n\nSERVICE RECOMMENDATIONS:\nThe correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.\n\nKNOWN ISSUES:\nThe NHTSA Recalls Database lists these recalls for the 2019 Genesis G70:\n- ABS (anti-lock brake) module may short circuit.\n- Trunk latch may become damaged, preventing opening from inside.\n- Water may enter the starter solenoid and cause a short, possibly causing an engine compartment fire.\n- Left turbocharger oil feed pipe may leak oil (2019-2022 G70 with 3.3-liter V6 turbocharged engine).\n- Fuel pump may fail, causing loss of drive power.\nThe NHTSA Complaints Database lists 2 complaints about a P0088 fuel rail pressure issue (recall 023G, ECU update to high-pressure fuel pump control logic). It also lists sudden loss of power, stalling, starting issues, and a burning wire smell after a TSB 25-BE-004G repair.",
+ "thinking": ""
+}

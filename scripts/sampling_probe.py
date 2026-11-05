@@ -9,6 +9,7 @@ sections). Each prompt goes to Ollama with exactly ollama_client.build_chat_body
 so the check uses the request production sends. Thinking text is saved.
 
 Run (one thinking mode per process; CLEARDRIVE_THINK selects it):
+    (.env overrides a shell OLLAMA_HOST; on the 5090 run through scripts/local_ollama.py)
     CLEARDRIVE_THINK=default OLLAMA_HOST=127.0.0.1 python scripts/sampling_probe.py --out DIR
     CLEARDRIVE_THINK=off     OLLAMA_HOST=127.0.0.1 python scripts/sampling_probe.py --out DIR
 """

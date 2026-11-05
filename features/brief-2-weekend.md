@@ -209,6 +209,9 @@
 
 ## History
 
+- 2026-11-05 `d6a169e` — brief2/results: test for local_ollama.py (OLLAMA_HOST pinned after an overriding .env load)
+  - test_local_ollama.py
+
 - 2026-11-05 `3501f1e` — brief2/phase6: GGUF exported and served as cleardrive-qwen-ft; merge_and_export finds Unsloth's <work>_gguf output dir
   - ml/merge_and_export.py
   - notes/reports/logs/2026-10-13-phase-6.log
