@@ -42,6 +42,11 @@
 
 ## History
 
+- 2026-11-05 `3501f1e` — brief2/phase6: GGUF exported and served as cleardrive-qwen-ft; merge_and_export finds Unsloth's <work>_gguf output dir
+  - ml/merge_and_export.py
+  - notes/reports/logs/2026-10-13-phase-6.log
+  - test_merge_and_export.py
+
 - 2026-11-05 `1c774eb` — brief2/results: h2_judge.py - blind, judge (claude-opus-5, rubric verbatim), unblind and aggregate
   - scripts/h2_judge.py
   - test_h2_judge.py

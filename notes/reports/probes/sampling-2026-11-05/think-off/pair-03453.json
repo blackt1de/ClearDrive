@@ -1,0 +1,22 @@
+{
+ "id": "pair-03453",
+ "kind": "clean",
+ "mode": "off",
+ "done_reason": "stop",
+ "eval_count": 140,
+ "seconds": 3.7,
+ "thinking_chars": 0,
+ "sections_ok": true,
+ "options": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0,
+  "num_predict": 8192,
+  "num_ctx": 16384
+ },
+ "model": "cleardrive-qwen",
+ "content": "SAFETY LEVEL: CAUTION  \nSUMMARY: No trouble codes were found, which means the vehicle's computer isn't reporting any problems at this time. Since the engine is naturally aspirated, it's generally simpler to maintain, so keeping the air filter clean can help ensure smooth performance. It's great that no codes were found, but regular check-ups are still important to catch any issues early.  \n\nSERVICE RECOMMENDATIONS: The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.  \n\nKNOWN ISSUES: No verified issue history was available for this vehicle.",
+ "thinking": ""
+}

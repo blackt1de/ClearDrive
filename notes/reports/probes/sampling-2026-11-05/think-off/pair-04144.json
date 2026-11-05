@@ -1,0 +1,22 @@
+{
+ "id": "pair-04144",
+ "kind": "clean",
+ "mode": "off",
+ "done_reason": "stop",
+ "eval_count": 226,
+ "seconds": 6.7,
+ "thinking_chars": 0,
+ "sections_ok": true,
+ "options": {
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0,
+  "num_predict": 8192,
+  "num_ctx": 16384
+ },
+ "model": "cleardrive-qwen",
+ "content": "SAFETY LEVEL: CAUTION\n\nSUMMARY:\nNo trouble codes were found, which means the car's computer isn't reporting any problems at this time. Since this vehicle has a naturally aspirated engine, it's generally simpler to maintain, so keeping up with regular inspections of the air filter and spark plugs can help ensure smooth performance. It's good to know that the system is currently working as expected, and staying proactive with routine checks can help keep it that way.\n\nSERVICE RECOMMENDATIONS:\nThe correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.\n\nKNOWN ISSUES:\nThe 2020 Jeep Gladiator has had complaints related to the electrical system, including issues with the instrument panel, start-stop system, and rearview camera. There have also been complaints about the clutch overheating without warning, and problems with the seat belts not locking during a collision. Additionally, there have been reports of steering issues, where the truck wobbles at highway speeds and the steering is unresponsive.",
+ "thinking": ""
+}

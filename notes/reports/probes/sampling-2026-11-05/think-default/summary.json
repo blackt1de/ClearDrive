@@ -1,0 +1,32 @@
+{
+ "mode": "default",
+ "model": "cleardrive-qwen",
+ "options": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "seed": 42,
+ "by_kind": {
+  "clean": {
+   "n": 30,
+   "truncated": 2,
+   "truncated_rate": 0.06666666666666667,
+   "sections_ok_rate": 0.9333333333333333,
+   "median_eval_count": 1579.5,
+   "max_eval_count": 8192,
+   "median_thinking_chars": 6584.5
+  },
+  "coded": {
+   "n": 20,
+   "truncated": 0,
+   "truncated_rate": 0.0,
+   "sections_ok_rate": 1.0,
+   "median_eval_count": 1381.0,
+   "max_eval_count": 2243,
+   "median_thinking_chars": 3268.0
+  }
+ }
+}
