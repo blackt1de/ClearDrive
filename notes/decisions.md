@@ -2,6 +2,29 @@
 
 Append-only. Most recent first. Each entry is a settled commitment — don't relitigate without escalating. For session-by-session strategic reviews, see `notes/council/decisions/`.
 
+## [DECIDED] Fine-tune v1 checkpoint and chat template for serving — 2026-11-05
+Context: the full QLoRA run finished at 2026-11-05T21:53Z (594 steps; log in
+`notes/reports/logs/2026-10-13-phase-6.log`). This was written before any fine-tuned output
+exists.
+1. **Checkpoint.** The adapter used is the final step, 594. Eval loss was 0.503, 0.458, 0.437,
+   0.427, 0.420 and 0.4186 at steps 100, 200, 300, 400, 500 and 594. Step 594 is the lowest,
+   so picking the last checkpoint and picking the lowest eval loss give the same answer.
+2. **Chat template.** Every model condition uses Ollama's stock qwen3 template, unchanged.
+   The fine-tune gets it through `ml/serving/cleardrive-qwen-ft.Modelfile`, copied verbatim
+   from `ollama show cleardrive-qwen --modelfile`.
+   - With `think: false`, that template adds " /no_think" to the end of the last user message
+     and pre-fills an empty `<think>\n\n</think>\n\n`.
+   - The training pairs (`apply_chat_template(..., enable_thinking=False)`) have the same
+     empty think block but no " /no_think".
+   - So the fine-tune is served with one extra user-turn suffix it did not see in training.
+     The prompt body from `main.py` is byte-identical.
+   - A custom template for the fine-tune only was rejected: it would give base thinking-off
+     and fine-tuned different wrapping, and the base-vs-fine-tune comparison is what H1 and
+     H4 measure. Qwen3 itself was trained on the `/no_think` soft switch.
+   - Reported as a limitation.
+3. **Fine-tuned eval runs.** The fine-tune runs with thinking off, the mode it was trained
+   in, under the two-touch rule (2026-09-25 ruling 2).
+
 ## [DECIDED] Results plan for 2026-11-09: hypotheses, analysis rules, H2 rubric, serving on the 5090 — 2026-11-05
 Context: results are due 2026-11-09. Fine-tune v1 (`ml/out/`, 594 steps) is still training
 when this is written. No v1 output exists. No base output has been scored: both base runs
