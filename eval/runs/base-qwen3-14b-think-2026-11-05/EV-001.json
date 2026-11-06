@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0171",
+  "P0174"
+ ],
+ "vehicle": "2004 Nissan SENTRA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Nissan SENTRA is showing code P0171 (System Too Lean, Bank 1) and P0174 (System Too Lean, Bank 2). These codes mean the engine is getting too little fuel compared to air in both banks of cylinders. The vehicle\u2019s own readings (like coolant temperature, fuel trims, or engine speed) were not available, so the exact cause cannot be determined from this data. The codes could be triggered by a vacuum leak, faulty fuel injector, or issues with the mass airflow sensor.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2013 the engine isn\u2019t getting the right fuel-air mix.\n2. The check engine light staying on \u2013 a sign the computer detected an issue.\n3. Possible decreased fuel efficiency \u2013 the engine might be compensating for the lean mixture.\n4. Unusual engine noise \u2013 like a hissing sound from a vacuum leak.",
+ "if_ignored": "- In the short term, the engine might misfire or run unevenly, increasing the risk of stalling.\n- Long-term, the lean mixture could damage the catalytic converter or cause overheating.\n- Repair costs could rise if the issue worsens (e.g., replacing a damaged catalytic converter).\n- No immediate safety risk from the codes, but ignoring them may lead to more serious problems.",
+ "quick_checks": "1. Check for visible vacuum leaks (smell for fuel, look for disconnected hoses).\n2. Inspect fuel injectors for clogs or leaks.\n3. Test the mass airflow sensor for dirt or damage.\n4. Use a scan tool to check fuel trim readings (if available).",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools (like a scan tool to read fuel trims) and expertise to diagnose the exact cause. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The codes could point to a simple fix, but ignoring them risks more expensive repairs.",
+ "repair_cost": "Parts: $200\u2013$500 (depending on what\u2019s faulty).\nLabor: $200\u2013$400 (at an independent shop).\nTotal at independent shop: $400\u2013$900.\nTotal at dealer: $500\u2013$1,200 (higher due to dealership rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database, other 2004 Nissan Sentra owners reported issues with airbag recalls not being honored by dealers, parts unavailability, and safety concerns due to unresolved recalls. These issues are unrelated to the engine codes but highlight ongoing challenges with this model.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-001",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fimages.ctfassets.net%2Fc9t6u0qhbv9e%2F2004NissanSentraPreviewsummary%2Ffab1c3b7ab47920064cc9a1834ce930f%2F2004_Nissan_Sentra_Preview_summaryImage.jpeg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0174",
+   "description": "System Too Lean (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0171, P0174) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171, P0174"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 316
+}

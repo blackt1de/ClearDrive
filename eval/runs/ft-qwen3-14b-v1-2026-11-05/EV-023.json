@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0752"
+ ],
+ "vehicle": "2008 GMC ACADIA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2008 GMC ACADIA is showing code P0752. It means the transmission computer saw shift solenoid A (an electrically controlled valve that directs fluid to change gears) staying in the ON position. This scan came from an NHTSA complaint narrative, so no live data or freeze frame (a snapshot of conditions when the code set) was captured. No automated analysis exists yet for this code, so its seriousness could not be judged.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Harsh, late or missed gear changes - the solenoid controls fluid for shifting.\n2. Stuck in one gear - transmissions often protect themselves this way.\n3. Check engine light on - the computer stored this fault.\n4. Weak acceleration or high engine revs - wrong gear may be selected.",
+ "if_ignored": "Shifting may get worse, and the transmission may lock into one gear to protect itself. Over time, poor shifting can wear internal parts and turn a simpler repair into a costlier one. A sudden loss of drive in traffic is a safety risk.",
+ "quick_checks": "This scan produced no list of recommended checks. These checks would settle it:\n1. Note whether shifting feels normal.\n2. Have a shop read live transmission data and freeze frame with a professional scan tool.\n3. Ask them to test the solenoid A wiring and connector.",
+ "diy_fix": "This repair is NOT recommended for DIY because confirming the fault needs a professional scan tool, and the solenoid may sit inside the transmission. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so no level was assigned. Get a professional scan done soon.",
+ "repair_cost": "Cost figures were not available for this vehicle. A shop must confirm whether the solenoid, its wiring or something else is at fault before it can quote parts and labour.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the power liftgate actuator motor control unit software, side impact air bag wiring harnesses, the heated washer fluid system, and the wiper crank arm and driver's side link.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of no shift (the car would not shift, and the traction control turned on with the shifts not working). It also includes air bag deployments, a lift gate that closes by itself, and the air bag light being on.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-023",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F08q2%2F267369%2F2008-gmc-acadia-photo-200943-s-original.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0752",
+   "description": "Shift Solenoid 'A' Stuck On",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0752. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0752"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 72
+}

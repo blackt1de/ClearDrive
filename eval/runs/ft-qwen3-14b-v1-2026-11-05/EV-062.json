@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0302"
+ ],
+ "vehicle": "2021 Kia K5",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2021 Kia K5 is showing code P0302. The engine computer detected a misfire (fuel not burning properly) in cylinder 2. This scan came from an NHTSA complaint, so only the code is known. No live data or freeze frame (a snapshot of conditions when the fault happened) was captured, so we cannot tell whether it misfired under load or at cold idle. It needs attention soon.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough or shaky running - one cylinder is not firing evenly.\n2. Hesitation when accelerating - the engine has less power available.\n3. Check engine light on or flashing - the computer flags misfires.\n4. Worse fuel economy - unburned fuel is wasted.",
+ "if_ignored": "Unburned fuel from the misfire reaches the catalytic converter (the exhaust part that cleans emissions). This can overheat and damage it, turning a smaller repair into a converter repair. A worsening misfire can also cause hesitation when pulling out.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle the cause, have a shop with a scan tool capture the freeze frame and live data for the misfire. Note whether the misfire happens at cold idle or under load.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and finding it needs a scan tool to capture freeze frame and live data. A professional mechanic should handle this.",
+ "urgency": "Schedule service within 1-2 weeks. Short trips are fine meanwhile. Go sooner if the check engine light flashes or the shaking gets worse.",
+ "repair_cost": "Part prices and labour costs were not available for this vehicle. A confirmed cause and a quote from a local shop are needed. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists these recalls for the 2021 K5: SC207 (OCS/ODS unit not detecting child restraints), SC214 (fuel leak at high-pressure fuel pump connection on 2.5L turbocharged engines), SC213 (R-MDPS communication faults with LFA), and SC263 (side curtain air bags).",
+ "owner_reports": "The NHTSA Complaints Database has an owner complaint describing a severe engine misfire (P0302), rough running and loss of power. The dealership confirmed the Purge Control/PCV valve failed (Recall SC356 / 25V-794) and replaced it, and the ignition coil failed as a direct result.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-062",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F14525%2F2021-Kia-K5-front_14525_032_2400x1800_GWP.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0302",
+   "description": "Cylinder 2 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0302) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0302"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0302"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 111
+}

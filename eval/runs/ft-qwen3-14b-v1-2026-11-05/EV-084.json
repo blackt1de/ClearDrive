@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0133"
+ ],
+ "vehicle": "2018 GMC YUKON XL 1500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2018 GMC YUKON XL 1500 is showing code P0133. The oxygen sensor (a part in the exhaust that measures leftover oxygen so the engine can adjust its fuel) is responding more slowly than expected. The only evidence is the code itself: oxygen sensor codes present: P0133. Fuel trims (how much the engine adjusts its fuel) were not reported, so they could not be checked. This code is usually not urgent.",
+ "likely_causes": "1. An oxygen sensor responding more slowly than expected while fuel trims look normal. The sensor tells the engine computer how much oxygen is in the exhaust so it can adjust fuel. Evidence: oxygen sensor codes present: P0133. Confidence is low, and this is the usual pattern for an aged sensor.",
+ "symptoms": "1. Check engine light on - the computer stored the code.\n2. Worse fuel economy - fuel control becomes less precise.\n3. Rough idle or hesitation - fuel mixture is less accurately managed.\n4. Failed emissions test - the sensor is not meeting its response standard.",
+ "if_ignored": "Over the coming weeks, fuel use may rise and the engine may run less smoothly. Long term, poor fuel control can strain the catalytic converter (the exhaust part that cleans emissions), which is a much costlier repair. The scan found no immediate safety risk.",
+ "quick_checks": "1. Have the sensor's response time measured against specification. This needs a scan tool that reads sensor data, so ask a mechanic to do it.",
+ "diy_fix": "This repair is NOT recommended for DIY because confirming the fault needs a scan tool that reads sensor data, and the sensor sits in the exhaust. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. Have the sensor tested soon, and sooner if the engine runs badly.",
+ "repair_cost": "Parts and labour prices for this vehicle were not available. A quote needs the sensor type and labour time for this exact truck. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Complaints Database lists one owner complaint describing a blinking engine light and loss of power, which the dealer called a known issue with the AFM valve train system. No recalls or service bulletins were retrieved.",
+ "owner_reports": "The NHTSA Complaints Database lists owner reports of a hard brake pedal with limited stopping power and the Brake Assist light, which the owner linked to vacuum pump failure. Other reports cover a Body control Module failure and transmission replacements, low engine oil pressure with valve lifter failure, and a failed engine.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-084",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12423%2F2018-GMC-Yukon-front_12423_032_1871x898_G1E_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0133",
+   "description": "O2 Sensor Circuit Slow Response (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "oxygen_sensor_triage",
+   "conclusion": "An oxygen sensor is responding more slowly than expected while fuel trims look normal, which is the usual pattern for a sensor that has aged.",
+   "confidence": "low",
+   "basis": "heuristic",
+   "next_checks": [
+    "Have the sensor's response time measured against specification"
+   ],
+   "evidence": [
+    {
+     "pointer": "dtc_codes",
+     "restatement": "oxygen sensor codes present: P0133"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Have the sensor's response time measured against specification"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0133"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 133
+}

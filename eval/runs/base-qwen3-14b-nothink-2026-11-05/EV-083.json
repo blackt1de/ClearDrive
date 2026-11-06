@@ -1,0 +1,104 @@
+{
+ "codes": [
+  "P0155"
+ ],
+ "vehicle": "2003 GMC YUKON",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2003 GMC YUKON is showing code P0155. This means the oxygen sensor on bank 2, sensor 1, is having a problem with its heater circuit. The vehicle is currently running at 720 RPM with no speed, and the coolant temperature is 195 degrees Fahrenheit. The engine load is 22%, and the air temperature is 82 degrees Fahrenheit. The vehicle's computer has not detected any other issues that would make driving unsafe right now.",
+ "likely_causes": "1. An oxygen sensor is reporting an electrical fault (P0155) rather than an unusual reading. That points at the sensor, its heater, or its wiring, rather than at how the engine is running.",
+ "symptoms": "1. The check engine light is on - This happens because the vehicle's computer detected a problem with the oxygen sensor.\n2. The engine may run slightly less efficiently - The oxygen sensor helps the engine run smoothly, and a faulty one can cause minor issues.\n3. You may notice a slight decrease in fuel economy - A faulty oxygen sensor can cause the engine to use more fuel.\n4. The engine may idle roughly - This can happen if the oxygen sensor is not providing accurate information to the engine computer.",
+ "if_ignored": "In the next few days or weeks, the engine may run less efficiently, and fuel economy may drop further. Over time, the oxygen sensor could fail completely, which would require replacement. If the sensor fails completely, the check engine light will likely stay on, and the engine may not perform as well. However, there is no immediate safety risk with this issue.",
+ "quick_checks": "- Inspect the sensor connector and wiring for damage or corrosion\n- Have the sensor heater circuit tested before replacing anything",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to test the sensor heater circuit and safely replace the oxygen sensor. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have the sensor checked and possibly replaced soon to avoid further issues.",
+ "repair_cost": "Parts: $100 - $200\nLabor: $100 - $150\nTotal at independent shop: $200 - $350\nTotal at dealer: $250 - $400",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners have reported issues with the electrical system, engine, and suspension. Some have mentioned problems similar to a recall on the 2021 Yukon, while others have reported stalling, shaking, and difficulty starting the vehicle. This information was retrieved from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-083",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fplatform.cstatic-images.com%2Fxxlarge%2Fin%2Fv2%2Fstock_photos%2F074c46e9-e414-45ec-bd1e-3a212fbcc45b%2Ff065b2d9-6cdd-4b26-aab3-7aa60e6942ba.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0155",
+   "description": "O2 Sensor Heater Circuit Malfunction (Bank 2, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "oxygen_sensor_triage",
+   "conclusion": "An oxygen sensor is reporting an electrical fault (P0155) rather than an unusual reading. That points at the sensor, its heater, or its wiring, rather than at how the engine is running.",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the sensor connector and wiring for damage or corrosion",
+    "Have the sensor heater circuit tested before replacing anything"
+   ],
+   "evidence": [
+    {
+     "pointer": "dtc_codes",
+     "restatement": "oxygen sensor codes present: P0155"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the sensor connector and wiring for damage or corrosion",
+  "Have the sensor heater circuit tested before replacing anything"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0155"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 265
+}

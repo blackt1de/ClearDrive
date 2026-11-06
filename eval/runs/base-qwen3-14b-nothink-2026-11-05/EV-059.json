@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0128"
+ ],
+ "vehicle": "2020 Chevrolet BLAZER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2020 Chevrolet BLAZER is showing code P0128. This code means the engine's coolant temperature is too low for the thermostat to function properly. The vehicle's own readings could not be measured, so we don\u2019t have specific data about the engine\u2019s temperature or other conditions. This code is not uncommon for this vehicle, and it could be related to the thermostat or other cooling system parts. The vehicle\u2019s scan did not provide enough details to be certain, so more checks are needed.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This happens when the vehicle detects a problem with the engine or cooling system.\n2. The engine cooling fan runs continuously - This can happen if the thermostat is not working and the engine is not regulating temperature properly.\n3. The air conditioner blows warm air - This can happen if the engine is overheating or if the thermostat is not allowing coolant to flow properly.\n4. The vehicle enters a limp mode or failsafe mode - This can happen if the engine is not running properly and the vehicle\u2019s computer limits performance to protect the engine.",
+ "if_ignored": "- In the next few days or weeks, the engine could overheat, which could damage internal parts like the engine block or cylinder head.\n- Long-term, repeated overheating could lead to expensive repairs or even engine failure.\n- The cost to repair could be much higher if the engine is damaged.\n- There could be a safety risk if the engine overheats while driving, especially in traffic or on the highway.",
+ "quick_checks": "- Check the coolant level in the reservoir and make sure it\u2019s within the recommended range.\n- Inspect the thermostat for signs of damage or leakage.\n- Look for any signs of coolant leaks under the vehicle or around the engine.\n- Check the cooling fan operation when the engine is running (have a professional do this if you are unsure).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves working with the cooling system, which can be dangerous if not handled properly. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "- Parts: $200 - $500 (thermostat, coolant, and related parts)\n- Labor: $200 - $400 (depending on the shop and complexity)\n- Total at independent shop: $400 - $900\n- Total at dealer: $500 - $1,200 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2020 Chevrolet BLAZER have reported similar issues with the thermostat and coolant system, including malfunctioning thermostats, engine temperature sensors, and the need for replacement of the radiator and thermostat at less than 35,000 miles. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-059",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13738%2F2020-Chevrolet-Blazer-front_13738_032_1841x867_GPJ_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0128",
+   "description": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0128. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0128"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 241
+}

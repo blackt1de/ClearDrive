@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P050D"
+ ],
+ "vehicle": "2016 Chevrolet SILVERADO 1500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2016 Chevrolet SILVERADO 1500 is showing code P050D. This code is related to the vehicle speed control, idle control, or auxiliary inputs, but its exact meaning is not known because it is not fully defined in our database. The vehicle did not report any engine speed, vehicle speed, coolant temperature, engine load, or intake air temperature. No live data or other diagnostic information was captured, so the exact issue cannot be determined from the scan alone.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The vehicle may experience sudden loss of power or acceleration. - This could be due to a problem with the transmission or related systems.\n2. The vehicle may hesitate or jerk during acceleration. - This could be due to a problem with the transmission or related systems.\n3. The check engine light may be on. - This is a general indicator that the vehicle's computer has detected an issue.\n4. The vehicle may not shift smoothly. - This could be due to a problem with the transmission or related systems.",
+ "if_ignored": "- In the next few days/weeks, the vehicle may experience more frequent or severe issues with acceleration or shifting.\n- Long-term, this could lead to more expensive repairs, especially if the transmission or related systems fail completely.\n- The cost could increase significantly if the issue is not addressed early.\n- There may be safety concerns if the vehicle loses power suddenly while driving.",
+ "quick_checks": "- Check for any visible leaks under the vehicle.\n- Inspect the transmission fluid level and condition.\n- Ensure that the battery and electrical connections are secure.\n- Look for any warning lights on the dashboard.\n- Have a professional mechanic use a diagnostic tool to read more detailed information from the vehicle's computer.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized diagnostic tools and expertise to interpret the code and determine the exact cause. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "Parts: $0 - $1000\nLabor: $200 - $1000\nTotal at independent shop: $200 - $2000\nTotal at dealer: $300 - $3000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners have reported issues with the powertrain, including transmission failures, brake light problems, and airbag failures. This information was retrieved from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-035",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10953%2F2016-Chevrolet-Silverado%25201500%2520Crew%2520Cab-front_10953_032_1854x822_GAN_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P050D",
+   "description": "Standardized powertrain code, in the vehicle speed control, idle control, and auxiliary inputs group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "vehicle speed control, idle control, and auxiliary inputs",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P050D. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P050D"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 217
+}

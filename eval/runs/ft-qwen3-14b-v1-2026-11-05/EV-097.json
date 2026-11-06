@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0505"
+ ],
+ "vehicle": "2018 Volkswagen GOLF GTI",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2018 Volkswagen GOLF GTI is showing code P0505. It means the engine computer found a fault in the idle air control system (the parts that manage how much air enters the engine when it is idling). The scan recorded an idle speed of 720 RPM (engine revolutions per minute), with the engine at operating temperature. This scan could not narrow down the cause. No automated analysis exists yet for P0505.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Idle speed jumps up and down - the air control is not holding steady.\n2. Car stalls or runs rough when stopped - the air balance is off.\n3. Check engine light on - the computer stored the fault.\n4. Hesitation when pulling away - the engine gets the wrong air amount.",
+ "if_ignored": "In the coming weeks, the idle may get worse or the engine may stall at stops. Long-term, an unbalanced idle can make other engine faults harder to diagnose. We cannot estimate extra costs because no cause is known. Stalling at a stop is the main safety concern.",
+ "quick_checks": "This scan did not produce a list of recommended checks. To settle it, a mechanic should read the idle air control system with a scan tool, check the air intake for leaks, and inspect the idle air control valve (the part that adjusts idle air).",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs a scan tool and testing. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. If the idle stalls or the light flashes, go sooner.",
+ "repair_cost": "Repair prices were not available for this vehicle. A cost range needs a confirmed cause from a mechanic's diagnosis and a local quote. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Complaints Database lists one owner complaint describing Volkswagen Wastegate Turbo Failure. That owner also mentions a class action lawsuit and a dealer quote of $4199.21. Other complaints describe gear shift cover trim peeling off and a fuel leak from the charcoal canister.",
+ "owner_reports": "The NHTSA Complaints Database reports:\n- Turbocharger failure\n- Gear shift cover trim peeling off and cutting a finger\n- A fuel leak from the charcoal canister\n- A recall for the jet pump in the fuel tank\n- A recall issued February 2024 for not being able to fill the gas tank",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-097",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12601%2F2018-Volkswagen-Golf%2520GTI-front_12601_032_1830x823_K8K8_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0505",
+   "description": "Idle Air Control System Malfunction",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0505. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0505"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 146
+}

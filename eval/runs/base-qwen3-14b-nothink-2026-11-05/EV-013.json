@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P2195"
+ ],
+ "vehicle": "2007 Ford RANGER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2007 Ford RANGER is showing code P2195. This code means the oxygen sensor in the engine (Bank 1, Sensor 1) is not working properly and is sending a signal that the air-fuel mixture is too lean (not enough fuel). The vehicle did not provide enough information to determine what is causing the problem, such as engine speed, coolant temperature, or fuel trims. This code is not a direct safety issue, but it could affect how the engine runs and fuel efficiency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This happens because the engine control unit detected a problem with the oxygen sensor.\n2. Poor fuel economy - The engine might be running inefficiently because of the incorrect air-fuel mixture.\n3. Rough idling or hesitation - The engine might not be running smoothly due to the faulty oxygen sensor.\n4. Difficulty starting the engine - The engine might have trouble starting if the oxygen sensor is not providing the correct information to the engine control unit.",
+ "if_ignored": "- In the next few days/weeks, the engine might run less efficiently, and fuel economy might worsen.\n- Long-term, the engine could experience more serious issues, such as damage to the catalytic converter, which could be expensive to repair.\n- The cost of repairs could increase if the problem worsens and requires more extensive work.\n- There are no immediate safety concerns, but the engine may not perform as well as it should.",
+ "quick_checks": "- Check the oxygen sensor for damage or signs of corrosion.\n- Ensure the wiring and connections to the oxygen sensor are secure and not damaged.\n- Look for any vacuum leaks that could be affecting the air-fuel mixture.\n- If these checks are not possible, take the vehicle to a qualified mechanic who can use diagnostic tools to further investigate the issue.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized diagnostic tools and knowledge of the engine's computer system. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic check the oxygen sensor and related components as soon as possible to prevent potential long-term issues.",
+ "repair_cost": "- Parts: $200 - $400\n- Labor: $100 - $200\n- Total at independent shop: $300 - $600\n- Total at dealer: $400 - $800 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2007 Ford Ranger have reported issues with air bags, electrical systems, steering, and recalls related to air bag inflators. These reports came from the NHTSA Complaints Database and NHTSA Recalls Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-013",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7c%2F2007_Ford_Ranger_Thunder_TDCI_Automatic_3.0_Front.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Doriginal",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2195",
+   "description": "O2 Sensor Signal Stuck Lean (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2195. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2195"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 195
+}

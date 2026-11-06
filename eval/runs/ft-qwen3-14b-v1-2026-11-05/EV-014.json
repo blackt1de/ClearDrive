@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0121"
+ ],
+ "vehicle": "2009 Toyota COROLLA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2009 Toyota COROLLA is showing code P0121. This means the throttle/pedal position sensor (a part that tells the engine computer how far the accelerator is pressed) is sending readings the computer does not expect. The code came from an NHTSA complaint narrative, so no live data or freeze frame (a snapshot of readings when the code set) was captured. No automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer flagged the sensor signal.\n2. Hesitation or weak acceleration - the computer may limit power for safety.\n3. Sudden power loss - the computer may stop trusting the pedal signal.\n4. No change at all - some sensor faults come and go.",
+ "if_ignored": "The car may drive normally for now. Over time the warning light can hide new faults, and power may cut unexpectedly in traffic, which is a safety risk. Waiting could mean a tow and a bigger bill.",
+ "quick_checks": "No recommended checks list was produced for this scan. These checks would help settle it:\n1. Note when the light appears and whether power limits or drops.\n2. Have a shop read live pedal and throttle sensor data with a scan tool.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool that reads live sensor data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature was missing. Book a diagnostic visit rather than guessing.",
+ "repair_cost": "Cost figures were not available for this vehicle. A shop needs to confirm the cause first. Then it can quote parts and labour for your car.",
+ "known_issues": "ClearDrive local KB (keyed on make/model/year only, not engine-specific): very reliable overall; water pump may need replacement around 100k miles; some have excessive oil consumption; CVT, if equipped, holds up well. NHTSA Recalls Database: air bag inflator recalls and a power window master switch recall.",
+ "owner_reports": "NHTSA Complaints Database: excessive oil consumption on a 2009 Toyota Matrix; the Corolla drifting left and right while driving straight; the car not starting, fixed by waiting; the car accelerating on its own, veering left and crashing, air bags failing to deploy; airbag warning light on after recalls.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-014",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2009_TOYOTA_COROLLA_LE%2520SEDAN%25204D_BLACK_stock_desktop_1920x1080.png%3Fv%3D1645507484.853",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0121",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A' Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0121. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0121"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 63
+}

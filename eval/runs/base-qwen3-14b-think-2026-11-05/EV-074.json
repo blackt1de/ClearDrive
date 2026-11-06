@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0102"
+ ],
+ "vehicle": "2008 Honda RIDGELINE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2008 Honda RIDGELINE is showing code P0102, which means the Mass Airflow Sensor (MAF) is not sending the correct signal to the engine computer. This sensor measures how much air enters the engine. The vehicle\u2019s readings show the engine is at idle (720 RPM, 0 mph), coolant temperature is normal (195\u00b0F), and intake air is warm (82\u00b0F). The engine load is low (22%), which suggests the issue isn\u2019t under heavy stress. The code\u2019s exact meaning isn\u2019t fully verified, but it\u2019s not an immediate safety risk.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on \u2013 This happens when the computer detects a problem.\n2. Rough idling or hesitation \u2013 A faulty MAF sensor can disrupt the air-fuel mixture.\n3. Decreased fuel efficiency \u2013 The engine may run richer or leaner than normal.\n4. Stalling or difficulty starting \u2013 Incorrect air measurements can cause misfires.",
+ "if_ignored": "In the short term, the engine may run less efficiently, increasing fuel costs. Over time, the MAF sensor failure could lead to more serious engine issues, such as catalytic converter damage. Repair costs could rise if other components are affected. While not immediately dangerous, ignoring it risks long-term reliability.",
+ "quick_checks": "- Inspect the MAF sensor for dirt, debris, or physical damage.\n- Check vacuum hoses connected to the sensor for cracks or leaks.\n- Use a multimeter to test the MAF sensor\u2019s voltage output (requires a mechanic\u2019s tools).",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to test the sensor and access under the hood. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within 1-2 weeks to avoid potential long-term issues.",
+ "repair_cost": "Parts: $100\u2013$200 (MAF sensor).\nLabor: $150\u2013$300 (independent shop).\nTotal at independent shop: $250\u2013$500.\nTotal at dealer: $325\u2013$650 (30\u201350% higher).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA Complaints Database reports fuel leaks, corroded fuel tanks, and safety recalls for 2008 Honda Ridgleines, but no specific mention of P0102.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-074",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fadomaticio-prod-cdn.nyc3.cdn.digitaloceanspaces.com%2Finventory%2Fvauto%2Fgrote_rockford%2F2HJYK16298H530885%2Fevox_images%2FHhqB2uodJqYWBxpH1F82_v1.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 389
+}

@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0410"
+ ],
+ "vehicle": "2002 Volkswagen GOLF/GTI",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2002 Volkswagen GOLF/GTI is showing code P0410. This code means the secondary air injection system is not working properly, which is part of the emissions control system. The vehicle is running at idle with an engine speed of 720 RPM, a coolant temperature of 195\u00b0F, and an engine load of 22%. The engine is operating at its normal temperature. There is no information available on how to narrow down the cause of this code. The code is not serious enough to make driving unsafe right now.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. A smell of burning rubber from the engine \u2013 this could be related to the air injection system or other components.\n2. The check engine light being on \u2013 this is the vehicle\u2019s way of letting you know there is a problem.\n3. Poor fuel economy \u2013 if the emissions system is not working, the engine may not be running efficiently.\n4. A rough idle \u2013 if the air injection system is not working, the engine may not be getting the right mix of air and fuel.",
+ "if_ignored": "If you ignore this issue, the emissions system may not work correctly, which could lead to more serious problems over time. This could increase repair costs if left unchecked. There are no immediate safety concerns, but the problem should be addressed to avoid long-term issues.",
+ "quick_checks": "- Check for loose or disconnected hoses in the secondary air injection system.\n- Look for any signs of damage or leaks in the air injection pump or valves.\n- Ensure the air injection system is not blocked or clogged.\n- If you are unsure, take the car to a mechanic who can use a smoke test or other diagnostic tools to find the issue.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex emissions system components that may require special tools and expertise to diagnose and fix. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have it checked by a mechanic soon to prevent the problem from getting worse.",
+ "repair_cost": "Parts: $100 - $300\nLabor: $150 - $400\nTotal at independent shop: $250 - $700\nTotal at dealer: $350 - $900 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues such as the smell of burned rubber from the engine, unexpected airbag deployment, and problems with the gas pedal becoming unresponsive at high speeds. This information was retrieved from the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-095",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fstoragegohistorics.goauction.co.uk%2Fstock%2F5607-0-medium.jpg%3Fv%3D63847397789693",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0410",
+   "description": "Secondary Air Injection System",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0410. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0410"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 277
+}

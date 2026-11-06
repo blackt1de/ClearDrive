@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0601"
+ ],
+ "vehicle": "2016 Volvo XC90 T6",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2016 Volvo XC90 T6 is showing code P0601. This code means there is a problem with the engine control module\u2019s memory, possibly due to a glitch or electrical issue. The vehicle is currently at idle (0 mph, 720 RPM) with coolant at 195\u00b0F and 22% engine load. No specific measurements tie this code to a known failure in your vehicle. The code is stored but not urgent based on current readings.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. No immediate symptoms \u2014 the code may not affect driving right now.\n2. No warning lights or messages on the dashboard (code is stored but not active).\n3. No unusual noises, smells, or performance drops in current conditions.\n4. The engine may behave normally unless the issue worsens.",
+ "if_ignored": "- Nothing immediate may happen in the next few days/weeks.\n- Long-term, the code could indicate a growing electrical or software issue.\n- Repair costs could rise if the problem worsens and requires more complex fixes.\n- No safety concerns are present now, but unresolved issues may risk future reliability.",
+ "quick_checks": "No recommended checks are available for this code.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the engine control module, which requires specialized tools and expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic to diagnose the code properly.",
+ "repair_cost": "No cost estimates are available for this code.",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-102",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2016-Volvo-XC90-T6_AWD_Momentum-492-10557_cc2400_032_492.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0601",
+   "description": "Internal Control Module Memory Check Sum Error",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "computer_output",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0601. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0601"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 417
+}

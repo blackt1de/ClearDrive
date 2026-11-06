@@ -1,0 +1,128 @@
+{
+ "codes": [
+  "P0102",
+  "P0171"
+ ],
+ "vehicle": "2002 Toyota AVALON",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2002 Toyota AVALON is showing code P0102 (Mass Air Flow Sensor 'A' Circuit Low Input) and P0171 (System Too Lean on Bank 1). The engine is running lean (not enough fuel) across all driving conditions, which means the fuel system is compensating by adding extra fuel (fuel trim is +15% at idle and +17% under load). This suggests either the fuel delivery system is not working properly or the airflow sensor is not reading correctly. The vehicle\u2019s coolant temperature is normal (195\u00b0F), and the engine is at operating temperature. Mileage data is unavailable.",
+ "likely_causes": "1. The fuel pressure is lower than specified, which would reduce fuel delivery to the engine.\n2. The mass airflow sensor is contaminated or damaged, causing it to report a lower air volume than actual.\n3. The fuel filter may be clogged or not replaced in a long time, restricting fuel flow.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2014 because the engine is not getting the right fuel-air mix.\n2. The check engine light staying on \u2014 due to the stored codes.\n3. Reduced fuel efficiency \u2014 the engine burning more fuel to compensate for the lean condition.\n4. A smell of unburned fuel \u2014 if the lean condition causes incomplete combustion.",
+ "if_ignored": "- In the next few days/weeks, the engine may misfire or run unevenly, and the fuel system could strain further.\n- Long-term, the catalytic converter could overheat and fail, which would be expensive to replace.\n- The cost of repairs could increase if the issue worsens, such as needing a new fuel pump or engine damage.\n- No immediate safety risk, but prolonged neglect could lead to more complex problems.",
+ "quick_checks": "- Check fuel pressure against specification using a fuel pressure gauge (a mechanic should do this if you don\u2019t have the tool).\n- Inspect the mass airflow sensor for dirt or debris (you can clean it with electronic contact cleaner if it\u2019s accessible).\n- Check the fuel filter service history \u2014 if it hasn\u2019t been replaced in years, it may need to be changed.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools (like a fuel pressure gauge) and expertise to diagnose the root cause. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within the next 1-2 weeks to avoid potential long-term damage.",
+ "repair_cost": "- Parts: $200\u2013$500 (depending on whether the fuel filter, MAF sensor, or fuel pump needs replacement).\n- Labor: $150\u2013$300 at an independent shop (varies by location).\n- Total at independent shop: $350\u2013$800.\n- Total at dealer: $450\u2013$1,000 (dealers charge 30\u201350% more for labor).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database:\n- Airbag issues in 2002\u20132004 AVALONS (though recalls were for later years).\n- ABS module failures with no replacement parts available.\n- Headlight issues linked to incorrect VIN data.\n- Steering lock bar recalls for 2000\u20132004 models (not explicitly covering 2002 in some cases).\n- Airbag failures during accidents, though no specific recall for 2002 models.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-069",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fplatform.cstatic-images.com%2Fin%2Fv2%2Fstock_photos%2F271e4b76-e96f-4592-88ab-0412e2681b01%2F8f2fede1-84e9-4233-8932-8b43db03e4e5.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure against specification",
+    "Inspect the mass airflow sensor for contamination",
+    "Check the fuel filter service history"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +15.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +17.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Check fuel pressure against specification",
+  "Inspect the mass airflow sensor for contamination",
+  "Check the fuel filter service history"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102, P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 384
+}

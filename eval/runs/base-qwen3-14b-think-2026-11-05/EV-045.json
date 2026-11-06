@@ -1,0 +1,111 @@
+{
+ "codes": [
+  "P0731",
+  "P0732"
+ ],
+ "vehicle": "2022 Ram 3500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2022 Ram 3500 is showing code P0731 (Gear 1 Incorrect Ratio) and P0732 (Gear 2 Incorrect Ratio). These codes mean the transmission is not shifting gears correctly, which could cause rough or improper shifting. The vehicle\u2019s own readings (like engine speed, vehicle speed, or coolant temperature) are unavailable, so the issue cannot be pinpointed from this scan. The codes are standardized but not fully verified against official definitions, so their exact meaning is not 100% certain.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The truck may jerk or hesitate when shifting gears.\n2. The check engine light may stay on continuously.\n3. The transmission may feel unresponsive or delayed in shifting.\n4. You might notice a burning smell if the transmission is overheating.",
+ "if_ignored": "- In the next few days/weeks: The transmission could fail completely, leaving you stranded.\n- Long-term: Expensive repairs or replacement of the transmission could be needed.\n- Cost: Repairs could cost thousands of dollars if ignored until severe damage occurs.\n- Safety: A failed transmission could lead to loss of control or inability to shift into park.",
+ "quick_checks": "- Check transmission fluid level and condition (low or burnt fluid could indicate a problem).\n- Look for leaks under the vehicle near the transmission.\n- Test drive to see if shifting improves or worsens.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the transmission, which requires specialized tools, diagnostic equipment, and expertise. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2013 don\u2019t drive more than necessary. Transmission issues can worsen quickly and become dangerous.",
+ "repair_cost": "- Parts: $500\u2013$1000 (transmission components or replacement).\n- Labor: $500\u2013$1000 (dependent on complexity).\n- Total at independent shop: $1000\u2013$2000.\n- Total at dealer: $1300\u2013$2600 (30\u201350% higher than independent shops).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database:\n1. A loose shifter bolt could cause the gear shift lever to fall out.\n2. Steering sensor issues caused intermittent steering lockups.\n3. Engine fires were reported due to electrical shorts.\n4. EPS warning lights and brake issues occurred.\n5. A snapped drag link on the passenger side.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-045",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F14681%2F2022-Ram-3500%2520Regular%2520Cab-front_14681_032_2400x1800_PL1.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0731",
+   "description": "Gear 1 Incorrect Ratio",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0732",
+   "description": "Gear 2 Incorrect Ratio",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0731, P0732. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0731, P0732"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 360
+}

@@ -1,0 +1,100 @@
+{
+ "codes": [
+  "P0191"
+ ],
+ "vehicle": "2008 Ford E-350 12 PASSENGER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2008 Ford E-350 12 PASSENGER is showing code P0191. It means the fuel rail pressure sensor (a part that reports how much fuel pressure is reaching the engine) is giving readings outside what the engine computer expects. This came from an NHTSA complaint narrative, so no live data was captured. No automated analysis exists yet for this code. It is often a sensor or wiring fault, but that is not certain here.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer flagged the sensor reading.\n2. Hesitation when accelerating - fuel pressure may be wrong.\n3. Hard starting or stalling - the engine may get the wrong fuel amount.\n4. Worse fuel economy - the computer may add extra fuel to compensate.",
+ "if_ignored": "In the short term the truck may run poorly or stall. In the long term, wrong fuel pressure can strain the fuel system and lead to costlier repairs. Stalling in traffic is a safety concern.",
+ "quick_checks": "No recommended checks list was produced for this scan. A mechanic should read live fuel pressure with a scan tool, compare it with the sensor's reading, and inspect the sensor wiring and connector.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed and fuel pressure testing needs a scan tool and a fuel pressure gauge. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Book a mechanic soon, and stop driving if the engine stalls or runs badly.",
+ "repair_cost": "Repair cost figures were not available for this vehicle. A confirmed cause and a local shop quote are needed. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA complaints database contains one owner complaint describing 2008-10 Ford trucks with turbo, emission and radiator problems that caused them to stop running. That complaint was filed under the engine and fuel/propulsion system component.",
+ "owner_reports": "The NHTSA complaints database lists these owner reports: odometer fraud (a mileage discrepancy); front brakes locking up on wet roads, with misfire and blown spark plugs; a slip yoke in the drive shaft; and intermittent headlight failure.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-026",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcdn-thumbor.autodealersdigital.com%2Funsafe%2Ffit-in%2F1000x750%2Ffilters%3Aupscale%28%29%3Amax_bytes%28500000%29%3Aquality%28100%29%3Afill%28blur%29%3Asharpen%280.7%2C0.5%2Ctrue%29%3Aformat%28jpg%29%2F104839%2F10199704%2F593591753982530.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0191",
+   "description": "Fuel Rail Pressure Sensor Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0191. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0191"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 75
+}

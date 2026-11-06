@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0A7A"
+ ],
+ "vehicle": "2004 Toyota PRIUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Toyota PRIUS is showing code P0A7A. It is a standardized powertrain code (powertrain means the engine and its related systems), but Toyota sets its exact meaning and we have not verified it. This scan came from an NHTSA complaint, so only the code is known. No live data (readings taken while the car runs) was captured, and no automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. A warning light on the dashboard - the car's computer stored this code.\n2. Possibly no change in driving - some codes cause no noticeable symptoms.\n3. Reduced power or strange shifting - powertrain codes can affect engine or transmission control.\n4. Nothing at all - the code may be stored alongside other faults.",
+ "if_ignored": "Without the code's exact meaning, we cannot predict what happens next. A powertrain code can be minor or affect engine or transmission control, which matters for safety. The cost of waiting is unknown, because the cause is not yet known.",
+ "quick_checks": "No recommended checks list was produced for this scan. The check that would settle it is for a mechanic to look up Toyota's definition of P0A7A, read live data with a scan tool, and capture freeze frame (a snapshot of readings when the code set).",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's exact meaning is not verified and finding the fault needs a manufacturer-level scan tool. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic read the code properly rather than guessing.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed cause first, plus parts and labour data for this car. Dealers usually charge more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this model: steering intermediate extension shaft assembly (insufficient hardness), electric water pump (corroding coil wire), accelerator pedal (stuck wide open from floor mat), air bag inflator (insufficient heating agents), brake light switch (silicon oxide buildup).",
+ "owner_reports": "The NHTSA Complaints Database includes these owner reports: service brakes codes C1256 and C1391 (ACC low pressure and leak); odometer and digital dash going dark; drive selector not staying in drive; phantom braking, loss of power steering assist and engine overheating; stalling with check engine light and black instrument panel.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-003",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F03q4%2F267348%2F2004-toyota-prius-road-test-review-car-and-driver-photo-9350-s-original.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0A7A",
+   "description": "Standardized powertrain code; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": null,
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0A7A. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0A7A"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 52
+}

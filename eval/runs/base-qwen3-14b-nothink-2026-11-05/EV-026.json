@@ -1,0 +1,100 @@
+{
+ "codes": [
+  "P0191"
+ ],
+ "vehicle": "2008 Ford E-350 12 PASSENGER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2008 Ford E-350 12 PASSENGER is showing code P0191. This code means the fuel rail pressure sensor is not working properly, which can affect how much fuel the engine gets. The vehicle's own readings could not be measured, so we don't know how bad the problem is. The code is present, but without more information, it's hard to say what's wrong. This is not an emergency, but more checks are needed to understand the issue better.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The engine may run rough or misfire - This can happen if the fuel system is not working correctly.\n2. The vehicle may have trouble starting - A faulty fuel sensor can make it hard for the engine to start.\n3. The check engine light may stay on - This is a sign that the vehicle's computer has detected a problem.\n4. The engine may not perform as well as usual - This can happen if the fuel system is not delivering the right amount of fuel.",
+ "if_ignored": "If you don't fix this, the engine may not run smoothly, which could lead to more serious problems over time. The fuel system might not work correctly, which could cause the engine to misfire or even fail. This could also increase repair costs later on. There is no immediate safety risk, but it's important to find out what is causing the code.",
+ "quick_checks": "- Check the fuel rail pressure sensor for damage or loose connections.\n- Look for any signs of fuel leaks or damaged wiring near the sensor.\n- Ensure the fuel filter is clean and not clogged.\n- Consult a mechanic to perform a more detailed inspection of the fuel system.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the fuel system, which can be dangerous if not handled properly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic look at it soon to find out what is causing the code.",
+ "repair_cost": "Parts: $100 - $300\nLabor: $150 - $400\nTotal at independent shop: $250 - $700\nTotal at dealer: $350 - $1000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the electrical system, brakes, power train, and exterior lighting. These reports came from the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-026",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcdn-thumbor.autodealersdigital.com%2Funsafe%2Ffit-in%2F1000x750%2Ffilters%3Aupscale%28%29%3Amax_bytes%28500000%29%3Aquality%28100%29%3Afill%28blur%29%3Asharpen%280.7%2C0.5%2Ctrue%29%3Aformat%28jpg%29%2F104839%2F10199704%2F593591753982530.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0191",
+   "description": "Fuel Rail Pressure Sensor Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0191. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0191"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 208
+}

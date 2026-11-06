@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0422"
+ ],
+ "vehicle": "2003 Nissan ALTIMA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2003 Nissan ALTIMA is showing code P0422. It means the main catalytic converter (the exhaust part that cleans harmful gases) on Bank 1 (one side of the engine) is not cleaning as well as the computer expects. This scan came from an NHTSA complaint narrative, so only the code is known. No live data, freeze frame (a snapshot from when the code set) or fuel trims (fuel adjustments) were captured. Without coolant temperature, safety could not be judged.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer flagged the converter.\n2. No change in driving - this fault often feels normal.\n3. Rotten egg smell from the exhaust - gases are not fully cleaned.\n4. Failed emissions test - the converter is not meeting pollution standards.",
+ "if_ignored": "In the short term the car may drive normally, but the light stays on and can hide new faults. Over time, an underlying problem may damage the converter further, making the repair more expensive. A failed emissions test is also likely.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic would need to capture live data, freeze frame, fuel trims and Mode 06 (the computer's own test results) with a scan tool.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a professional scan tool. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so no level was assigned. Have a mechanic read the car properly soon.",
+ "repair_cost": "Repair cost figures were not available for this vehicle. A confirmed cause and a quote from a local shop would be needed to give a range.",
+ "known_issues": "The NHTSA Recalls Database lists a recall for the circuit board of the crank position sensor or cam position sensor, which may have an improper solder joint. It also lists a recall for the crank angle sensor on 2.5L engines affected by temperature variations, remedied by ECM reprogramming.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of the engine not starting and stalling with no warning lights, faulty crankshaft and camshaft sensors, the sunroof detaching, and rusting on the floor pan with a fuel odor.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-006",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fimages.cars.ng%2Fimages%2Fcars-ng%2Fproduct_nissan_altima_se_r_2003_662494_1.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0422",
+   "description": "Main Catalyst Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0422. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0422"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 55
+}

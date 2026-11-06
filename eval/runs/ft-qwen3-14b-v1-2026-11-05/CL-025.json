@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2008 Subaru IMPREZA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Good news: the scan found no trouble codes, so your car's computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes normal air, with no turbocharger or supercharger), which is generally simpler and less expensive to maintain. A practical tip is to check the engine air filter at each service, because this engine relies on a steady flow of clean air. Keep up with routine servicing and scan again if a warning light appears.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "NHTSA Recalls Database:\n- Brake light switch: certain Impreza sedans are recalled because certain contaminants may cause the brake light switch to malfunction. Dealers replace the brake light switch free of charge (Subaru recall WUE-90).\n- Passenger air bag inflator modules: certain Impreza models are recalled in several states. Dealers replace the passenger air bag inflators free of charge.\n- Ignition switch: certain Impreza models with a replacement mechanical key ignition switch are recalled because the ball spring may break. Dealers inspect and replace the ignition switch free of charge (Subaru recall WUF-91).\nNHTSA Complaints Database:\n- Firewall weld breaking and trouble shifting.\n- Squeaking clutch and sticking shift.\n- Car burning to the ground while running.\n- Reverse lights failing.\n- Fuel pump connector burnt, with no start.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-025",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fplatform.cstatic-images.com%2Fxlarge%2Fin%2Fv2%2Fstock_photos%2F11b6716f-abdb-410f-bd52-24c47d696e63%2F5fa13b41-16a9-44cd-9c1d-234f3fc4e901.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 176
+}

@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2014 Chevrolet SILVERADO 1500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2014 Chevrolet SILVERADO 1500 is showing code P0420. This code means the catalytic converter is not working efficiently enough, which can affect how well the engine cleans exhaust gases. The vehicle's own readings, such as engine speed, vehicle speed, coolant temperature, and others, were not available, so we can't see what the engine is doing in real time. This means we don't know if the problem is serious or just a minor issue.",
+ "likely_causes": "1. A faulty catalytic converter (a part that cleans exhaust gases) may be failing.\n2. A problem with the oxygen sensor (which measures exhaust gases) could be causing the code.\n3. A leak in the exhaust system might be affecting the converter's performance.\n4. Carbon buildup inside the converter could be reducing its efficiency.",
+ "symptoms": "1. A noticeable smell of burning fuel or a sulfur-like odor from the exhaust.\n2. The check engine light staying on.\n3. Reduced engine performance or a rough idle.\n4. Increased fuel consumption.",
+ "if_ignored": "If you ignore this, the catalytic converter may fail completely, which could cause the engine to run poorly or not start at all. In the long term, a failed converter could damage other parts of the exhaust system and make the vehicle not pass emissions tests. Repair costs could be much higher if the problem worsens. There is no immediate safety risk, but it's not something to delay fixing.",
+ "quick_checks": "- Check for any visible leaks in the exhaust system, especially near the catalytic converter.\n- Inspect the oxygen sensors for damage or dirt buildup.\n- Look for signs of carbon buildup in the exhaust.\n- If you have access to a scan tool, check for other codes that may be related.\n- If any of these checks are unclear or require tools you don\u2019t have, take the vehicle to a professional mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to diagnose and replace the catalytic converter or oxygen sensors. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary. This is an issue that could get worse quickly and is best handled as soon as possible.",
+ "repair_cost": "Parts: $500 - $1,500\nLabor: $200 - $500\nTotal at independent shop: $700 - $2,000\nTotal at dealer: $900 - $2,500 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the seat belts, power steering, engine failure, and electrical system problems. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-018",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9164%2F2014-Chevrolet-Silverado%25201500%2520Regular%2520Cab-front_9164_032_1868x817_GAN_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "catalyst_assessment",
+   "reason": "On-board monitor results for the catalyst were not available, so how close the converter is to its limit could not be measured \u2014 that is the difference between a marginal reading and a failed converter: mode06 was not captured",
+   "missing": [
+    "Mode 06 catalyst monitor test result"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0420"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 200
+}

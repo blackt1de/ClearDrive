@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0975"
+ ],
+ "vehicle": "2010 Ford F-150 EXTENDED CAB",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Ford F-150 EXTENDED CAB is showing code P0975. This code is related to the transmission or control module but its exact meaning is not defined in our table. The vehicle\u2019s own readings, like engine speed or coolant temperature, are unavailable, so we can\u2019t confirm what\u2019s happening inside the car. No live data or freeze frame was captured, which limits what we can tell. The code itself doesn\u2019t point to a specific problem yet, but it\u2019s a sign something needs checking.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The truck may shift into lower gear unexpectedly (as reported by another owner).\n2. Power locks or doors might not work properly (as reported by another owner).\n3. The odometer might show incorrect mileage (as reported by another owner).\n4. A rear window could shatter without warning (as reported by another owner).",
+ "if_ignored": "The code could point to a transmission issue that worsens over time, leading to higher repair costs. If the transmission fails, it might cause the truck to stall or lose power. Long-term, ignoring it could result in expensive repairs. There\u2019s no immediate safety risk from the code itself, but unresolved issues might affect drivability.",
+ "quick_checks": "- Check for visible transmission fluid leaks under the truck.\n- Test the power locks and doors to see if they work consistently.\n- Verify the odometer reading against service records or Carfax reports.\n- Inspect the rear windows for cracks or signs of stress.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized diagnostic tools and expertise to interpret the code. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today\u2014don\u2019t drive more than necessary. The code could indicate a transmission issue that needs urgent attention.",
+ "repair_cost": "- Parts: $500\u2013$1,500 (depending on the cause).\n- Labor: $300\u2013$800 (at an independent shop).\n- Total at independent shop: $800\u2013$2,300.\n- Total at dealer: $1,000\u2013$3,000 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners reported issues with power locks (NHTSA), unexpected gear shifts (NHTSA), odometer fraud (NHTSA), and shattered rear windows (NHTSA).",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-025",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fimg.autobytel.com%2Fchrome%2Fexpanded%2Ftransparent%2F640%2F2010frd009a_640%2F2010frd009a_640_01.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0975",
+   "description": "Standardized powertrain code, in the transmission or control module group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "transmission or control module",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0975. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0975"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 340
+}

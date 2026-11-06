@@ -1,0 +1,111 @@
+{
+ "codes": [
+  "P0731",
+  "P0732"
+ ],
+ "vehicle": "2022 Ram 3500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2022 Ram 3500 is showing code P0731. It means the transmission's first gear is not giving the speed the computer expects. P0732 says the same for second gear. These codes came from an NHTSA complaint narrative, so no live data or freeze frame (a snapshot of readings when the fault was logged) was captured. No automated analysis exists yet for these codes, so the cause was not narrowed down.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Harsh or delayed gear changes - gears are not engaging properly.\n2. Truck stuck in one gear - the transmission may protect itself.\n3. Weak acceleration - fewer gears work correctly.\n4. Check engine light on - the computer stored these codes.",
+ "if_ignored": "A transmission that is not shifting properly can wear itself out faster. Over the coming weeks it may stop shifting at all, which is a risk in traffic. Costs could grow if internal damage spreads. Without measurements, the safety risk cannot be judged.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a shop should read live transmission data and freeze frame with a professional scan tool. You can note whether shifting feels different or the truck seems stuck in one gear.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs a professional scan tool and transmission expertise. A professional mechanic should handle this.",
+ "urgency": "This scan could not measure enough to judge urgency. Book a transmission diagnosis soon. If the truck seems stuck in one gear, have it towed.",
+ "repair_cost": "Cost figures were not available for this vehicle. A shop needs to confirm the cause first. After that, ask an independent shop and a dealer for written quotes, since dealers usually charge more.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for certain 2021-2022 Ram 3500 trucks with Cummins 6.7L Turbo Diesel engines. These include a short in the Solid State Intake Heater Grid Relay that may cause a fire and an ECM misaligned capacitor that can short-circuit. Other recalls cover the side air bag curtain assemblies and ABS control module software.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of a loose gear shift lever held by a finger-tight bolt. Others describe intermittent steering wheel seizure traced to a moist steering sensor, a fire under the hood, and the EPS warning light coming on with jerky steering. A drag link snapped off on the passenger steering knuckle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-045",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F14681%2F2022-Ram-3500%2520Regular%2520Cab-front_14681_032_2400x1800_PL1.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0731",
+   "description": "Gear 1 Incorrect Ratio",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0732",
+   "description": "Gear 2 Incorrect Ratio",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0731, P0732. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0731, P0732"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 94
+}

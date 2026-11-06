@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2010 Kia SPORTAGE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2010 Kia SPORTAGE is showing code P0335. This means the engine computer is not getting a proper signal from the crankshaft position sensor (the part that tracks how the engine's main shaft turns). This scan came with a standard definition we have not yet verified. No automated analysis exists for this code, so this scan did not narrow it down. Codes are stored, but nothing here made driving risky.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored the fault.\n2. Hard starting or no start - the computer needs this signal to run the engine.\n3. Stalling or cutting out - the signal may drop at times.\n4. Rough running or hesitation - fuel and spark timing may be off.",
+ "if_ignored": "A faulty signal can make the engine stall or refuse to start, possibly while driving. Stalling in traffic is a safety concern. A simple sensor or wiring fault left alone can lead to a tow and a bigger repair bill.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should inspect the crankshaft position sensor wiring and connector, and test the sensor circuit with a scan tool.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool and circuit testing. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. Get it checked if the engine stalls or starts poorly.",
+ "repair_cost": "Cost figures were not available for this vehicle. A confirmed cause and a quote from a local shop would be needed to give them.",
+ "known_issues": "From the NHTSA Recalls Database: SC098, the stop lamp switch (brake light switch) on certain 2007-2010 Rondo and Sportage. HECU (Hydraulic Electronic Control Unit) recall: HECU may short, risking an engine compartment fire while parked. Dealers replace the HECU fuse free.",
+ "owner_reports": "From the NHTSA Complaints Database: owners report Campaign 23V652000 (Service Brakes, Hydraulic), with parts not yet available. They describe jerking and the electronic stability control warning light, ABS and 4WD warning lights, several warning lights, and repeated battery replacements.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-091",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2010_KIA_SPORTAGE_LX%2520SPORT%2520UTILITY%25204D_RED_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 140
+}

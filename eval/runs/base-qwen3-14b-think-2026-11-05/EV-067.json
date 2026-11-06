@@ -1,0 +1,135 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2013 Chevrolet MALIBU ECO EASSIST",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2013 Chevrolet MALIBU ECO EASSIST is showing code P0171. This means the engine is running too lean (not enough fuel) on Bank 1. The vehicle\u2019s readings show the engine is compensating by adding 15% more fuel at idle and 20% more under load on Bank 1, while Bank 2 is nearly normal. The difference between the two banks (13% at idle, 18% under load) suggests the issue is isolated to one side. Mileage data was not available, so we can\u2019t track long-term trends.",
+ "likely_causes": "1. The fault is on one bank only, which rules out shared components like the fuel pump or mass airflow sensor. Evidence: Fuel trim on Bank 1 is +15% at idle and +20% under load, while Bank 2 is near normal.\n2. The affected bank runs leaner under load than at idle, pointing to fuel delivery issues or air escaping downstream of the sensor. Evidence: Fuel trim on Bank 1 increases from +15% at idle to +20% under load, while bank asymmetry worsens under load.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2014 the engine is struggling to balance fuel and air.\n2. Increased fuel consumption \u2014 the engine is working harder to compensate for the lean condition.\n3. The check engine light staying on \u2014 the computer detects the imbalance continuously.\n4. Possible misfires \u2014 uneven fuel delivery can cause uneven combustion.",
+ "if_ignored": "In the next few days/weeks, the engine may misfire, hesitate, or run poorly under load. Long-term, the lean condition could damage the catalytic converter or cause internal engine wear. Repair costs could rise if the issue worsens. There are no immediate safety risks, but performance and fuel efficiency will suffer.",
+ "quick_checks": "- Inspect the intake and vacuum lines on the affected bank for cracks or leaks.\n- Compare the two banks\u2019 oxygen sensor activity using a diagnostic tool.\n- Check fuel pressure and injector delivery on the affected bank with a mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools (like a fuel pressure gauge or diagnostic scanner) and expertise to diagnose vacuum leaks or fuel delivery issues. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within 1-2 weeks to avoid potential damage.",
+ "repair_cost": "Parts: $200\u2013$500 (e.g., vacuum line repair, fuel injector replacement).\nLabor: $200\u2013$400 at an independent shop.\nTotal at independent shop: $400\u2013$900.\nTotal at dealer: $520\u2013$1,150 (30\u201350% higher).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA Complaints Database:\n- Brake pedal sticking (safety issue).\n- Engine overheating and check engine light.\n- Instrument cluster malfunctions.\n- Airbag warning light.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-067",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8379%2F2013-Chevrolet-Malibu-front_8379_032_2400x1800_GWS_nologo.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The fault is on one bank only, which rules out shared components (fuel pump, fuel filter, and the mass airflow sensor all feed both banks).",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the intake and vacuum lines on the affected bank",
+    "Compare the two banks' oxygen sensor activity"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +15.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +20.0% on bank 1"
+    },
+    {
+     "pointer": "derived.bank_asymmetry_at_idle_pct",
+     "restatement": "the two banks differ by 13.0% at idle"
+    }
+   ]
+  },
+  {
+   "rule": "fuel_trim_triage_worse_under_load",
+   "conclusion": "The affected bank runs leaner under load than at idle. A vacuum leak does the opposite \u2014 it fades as airflow rises \u2014 so this points at fuel delivery to that bank, or at air escaping downstream of the sensor once the engine is working hard.",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure and injector delivery on the affected bank"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +15.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +20.0% on bank 1"
+    },
+    {
+     "pointer": "derived.bank_asymmetry_at_idle_pct",
+     "restatement": "the two banks differ by 13.0% at idle"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the intake and vacuum lines on the affected bank",
+  "Compare the two banks' oxygen sensor activity",
+  "Check fuel pressure and injector delivery on the affected bank"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 382
+}

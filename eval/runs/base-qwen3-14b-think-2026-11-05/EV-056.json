@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0700"
+ ],
+ "vehicle": "2017 Chevrolet COLORADO",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2017 Chevrolet COLORADO is showing code P0700. This code means the transmission control system has detected a problem, possibly with the fluid temperature sensor or wiring. The vehicle\u2019s own data (like engine speed or coolant temperature) is unavailable, so we can\u2019t confirm the exact issue. A past repair for similar codes involved replacing the transmission fluid temperature sensor after erratic readings. No live data or detailed diagnostics were captured, so we\u2019re relying on the NHTSA complaint for context.",
+ "likely_causes": "1. Transmission fluid temperature sensor failure (based on NHTSA complaint).",
+ "symptoms": "1. Check engine light on - The code triggers the light when the transmission system detects an issue.\n2. Transmission slipping - Gears may not engage smoothly if the sensor fails.\n3. Delayed gear shifts - The transmission might hesitate or delay shifting.\n4. Odd noises from the transmission - Mechanical issues could cause unusual sounds.",
+ "if_ignored": "- In the next few days/weeks, the transmission might fail completely, causing the vehicle to stall or lose power.\n- Long-term, ignoring the issue could lead to expensive repairs or total transmission failure.\n- Repair costs could increase significantly if the problem worsens.\n- No immediate safety risk, but a failing transmission could cause sudden loss of control.",
+ "quick_checks": "- Check transmission fluid level and condition (look for leaks or contamination).\n- Inspect the transmission wiring harness for damage or wear.\n- Have a mechanic perform a diagnostic scan with freeze frame data.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves specialized tools and expertise to diagnose and replace the sensor. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don\u2019t drive more than necessary. The code suggests a potential sensor failure, and delays could lead to more damage.",
+ "repair_cost": "- Parts: $100 - $300 (sensor replacement).\n- Labor: $150 - $300 (independent shop).\n- Total at independent shop: $250 - $600.\n- Total at dealer: $300 - $700 (higher labor rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "A 2017 Chevrolet COLORADO owner reported code P0700 and P0711 (transmission fluid temp performance failure) with erratic temperature readings. The issue was resolved by replacing the fluid temperature sensor at a dealership (source: NHTSA Complaints Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-056",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10553%2F2017-Chevrolet-Colorado%2520Crew%2520Cab-front_10553_032_1813x809_G7C_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0700",
+   "description": "Transmission Control System (MIL Request)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0700. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0700"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 371
+}

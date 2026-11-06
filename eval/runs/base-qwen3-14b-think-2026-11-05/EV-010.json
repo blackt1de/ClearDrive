@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0194"
+ ],
+ "vehicle": "2004 Volvo S60",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Volvo S60 is showing code P0194. This code means the fuel rail pressure sensor circuit is sending inconsistent signals to the engine computer. The vehicle\u2019s own readings are unavailable, so we cannot confirm if the sensor is faulty, wiring is damaged, or another part is causing the issue. The code itself does not indicate an immediate danger, but it could affect how the engine runs.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light may come on and stay on. - This happens when the engine computer detects a problem with the fuel pressure sensor.\n2. The car might be hard to start or run roughly. - Incorrect fuel pressure signals can disrupt the engine\u2019s ability to mix fuel and air properly.\n3. The fuel gauge might behave erratically. - This is unrelated to the code but has been reported by other owners.\n4. Electrical systems might act unpredictably. - Other owners have reported issues like power windows and locks failing, though this is not directly linked to P0194.",
+ "if_ignored": "- In the next few days/weeks, the engine may misfire or lose power, making driving uncomfortable.\n- Long-term, the engine could suffer damage from incorrect fuel pressure, leading to costly repairs.\n- Repair costs could increase if other systems (like the fuel pump or wiring) are also affected.\n- There are no immediate safety concerns, but ignoring the code risks long-term engine issues.",
+ "quick_checks": "- Check if the fuel pump was replaced under recall #09V483000 (source: NHTSA Recalls Database).\n- Inspect the fuel rail pressure sensor for visible damage or corrosion.\n- Look for loose or damaged wiring near the sensor.\n- Test fuel pressure with a gauge (a mechanic should do this).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the fuel system, which requires specialized tools and safety precautions. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don\u2019t drive more than necessary.",
+ "repair_cost": "- Parts: $100 - $200 (fuel rail pressure sensor).\n- Labor: $150 - $300 (depending on shop).\n- Total at independent shop: $250 - $500.\n- Total at dealer: $350 - $700 (dealers charge more).",
+ "known_issues": "- A recall for the fuel pressure sensor (replaced free of charge under recall #09V483000).\n- Other owners reported fuel leaks and electrical system failures, though these are not directly related to P0194.",
+ "owner_reports": "From NHTSA complaints, some owners reported fuel gauge issues, electrical failures (like power windows and locks not working), and a fuel leak. A recall for the fuel pressure sensor was also noted (source: NHTSA Recalls Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-010",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fplatform.cstatic-images.com%2Fin%2Fv2%2Fstock_photos%2F4639c236-6d6b-42cf-9045-2dd486d6e48d%2F3b3c0129-7edc-4565-8b84-54f1afa4798b.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0194",
+   "description": "Fuel Rail Pressure Sensor Circuit Intermittent",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0194. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0194"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 325
+}

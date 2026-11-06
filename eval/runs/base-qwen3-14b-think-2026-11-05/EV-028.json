@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2111"
+ ],
+ "vehicle": "2016 Ford ESCAPE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2016 Ford ESCAPE is showing code P2111. This is a standardized code for the fuel and air metering group, but its exact meaning is not defined here. The vehicle\u2019s own readings (engine speed, coolant temperature, etc.) are unavailable, so we cannot link this code to specific conditions. No automated analysis exists for P2111 yet, and the scan did not capture live data or freeze frames. This means the code\u2019s cause is unclear without further checks.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on \u2014 The light may come on intermittently due to the P2111 code or other issues.\n2. Rear-view camera issues \u2014 The camera may flicker, show a blank screen, or display distorted images when reversing (reported by other owners).\n3. Engine misfire \u2014 A coolant leak into cylinder 2 (reported by another owner) could cause misfiring, a rough idle, or the check engine light.\n4. Coolant smell or puddles \u2014 A coolant leak could lead to a sweet smell or visible coolant under the car.",
+ "if_ignored": "- In the short term, the P2111 code might cause the engine to run inefficiently or trigger the check engine light repeatedly.\n- The coolant leak could lead to engine damage over time, such as overheating or internal corrosion.\n- Long-term, ignoring the coolant leak may require a costly engine replacement.\n- The rear-view camera issue (if present) could pose a safety risk when reversing.",
+ "quick_checks": "- Have a mechanic inspect the P2111 code with a scan tool and check for live data or freeze frames.\n- Check for coolant leaks under the vehicle and around the engine.\n- Test the rear-view camera while reversing to see if it works as expected.\n- Look for signs of a misfire, such as rough idling or the check engine light.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools, diagnostic equipment, and expertise to interpret scan data. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2014 don\u2019t drive more than necessary. The coolant leak and P2111 code both need immediate attention to avoid further damage or safety risks.",
+ "repair_cost": "- Parts: $0\u2013$5,000 (for coolant leak repairs or engine replacement, depending on severity).\n- Labor: $500\u2013$2,000 (varies by shop and complexity).\n- Total at independent shop: $1,000\u2013$7,000.\n- Total at dealer: $1,300\u2013$9,000 (dealers charge more).",
+ "known_issues": "A coolant intrusion into cylinder 2 is reported as a known, unrecalled issue (from NHTSA complaints).",
+ "owner_reports": "From NHTSA complaints, other owners of this vehicle reported:\n1. Rear-view camera failures (blank screen, distorted images) linked to recall 25V695000.\n2. A coolant leak into cylinder 2, requiring engine replacement.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-028",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10501%2F2016-Ford-Escape-front_10501_032_2400x1800_YZ.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2111. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2111"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 343
+}

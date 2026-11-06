@@ -1,0 +1,128 @@
+{
+ "codes": [
+  "P0102",
+  "P0171"
+ ],
+ "vehicle": "2003 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2003 Honda PILOT is showing code P0102. The mass airflow sensor (the part that measures air entering the engine) is sending a lower signal than expected. Code P0171 means the engine is running lean (too much fuel for the air). The scan recorded total fuel trim at idle as +15.0% on bank 1, and +17.0% under load. This scan could not narrow down P0102. It is not an emergency.",
+ "likely_causes": "1. The engine is running lean across the whole load range. The fuel system or the airflow sensor may be at fault, rather than a vacuum leak. Evidence: total fuel trim at idle is +15.0% on bank 1. Evidence: total fuel trim under load is +17.0% on bank 1.",
+ "symptoms": "1. Hesitation when accelerating - the engine gets the wrong fuel amount.\n2. Rough or unsteady idle - the fuel mix is off.\n3. Check engine light on - the computer stored these codes.\n4. Worse fuel economy - the engine compensates for wrong readings.",
+ "if_ignored": "Over the coming weeks, the engine may run rougher and hesitate more. Long term, running lean can make the engine knock and damage the catalytic converter (exhaust cleaner), which is a far costlier repair. Hesitation when pulling into traffic is the main safety concern.",
+ "quick_checks": "1. Have a mechanic check fuel pressure against specification. This needs a fuel pressure gauge.\n2. Inspect the mass airflow sensor for contamination yourself. It sits in the air intake.\n3. Ask a shop to check the fuel filter service history.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed and finding it needs a fuel pressure gauge and scan tools. A professional mechanic should handle this.",
+ "urgency": "This can wait a few weeks, but book a mechanic to confirm the cause. Go sooner if the engine runs rougher.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A shop must confirm the cause before giving a quote. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the driver and passenger frontal air bag inflators and the passenger frontal air bag module assembly. In each case, dealers replace the affected part free of charge.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of random engine stalling with no codes stored, traced to a failing PGM-FI (engine fuel and ignition control module). Others report a dealer-sale odometer fraud, failing door actuators, transmission failure with stalling, and failure to shift into gear with the check engine light on.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-072",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Fimages%2F2003-honda-pilot-ex-120-69a9dc2055df1.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure against specification",
+    "Inspect the mass airflow sensor for contamination",
+    "Check the fuel filter service history"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +15.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +17.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Check fuel pressure against specification",
+  "Inspect the mass airflow sensor for contamination",
+  "Check the fuel filter service history"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102, P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 121
+}

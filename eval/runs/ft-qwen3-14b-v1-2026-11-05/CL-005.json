@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2011 Toyota TUNDRA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2011 Toyota Tundra's scan found no trouble codes, so its computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes outside air without a turbocharger or supercharger), which keeps it simpler and generally less expensive to maintain. Regular oil changes and a clean air filter are the best way to keep it running well. Keep scanning and notice any new warning lights or changes in driving.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls for this vehicle:\n- Seat heater wiring that may be damaged by seat cushion compression\n- A power window master switch (the switch that controls the windows) that may have too much grease\n- An inaccurate load carrying capacity label\n- Front air bag occupant detection sensors that may need recalibration\n- A tire pressure monitoring system (TPMS) recall\nThe NHTSA Complaints Database lists owner complaints about paint chipping, loss of power steering downhill, failure to accelerate, odometer fraud, and a dealer recall question.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-005",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fimages.arkonoffroad.com%2Fweb-compressed%2F2930858-1-2011-tundra-toyota-base-unknown-suspension-lift-25in-arkon-off-road-caesar-black-milled.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 156
+}

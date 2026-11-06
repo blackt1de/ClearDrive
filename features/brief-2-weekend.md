@@ -188,6 +188,108 @@
 - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04957.json
 - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04982.json
 - notes/reports/probes/sampling-2026-11-05-a4500/think-off/summary.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00054.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00356.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00373.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00379.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00779.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00812.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00858.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00895.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-00932.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01034.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01125.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01259.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01309.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01343.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01661.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01818.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01828.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01862.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01911.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01951.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-01970.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02128.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02240.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02355.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02357.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02855.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02885.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-02917.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03032.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03051.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03233.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03313.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03453.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03508.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03585.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03601.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03615.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03736.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03841.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03883.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-03928.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04001.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04092.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04144.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04230.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04240.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04692.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04750.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04957.json
+- notes/reports/probes/sampling-2026-11-05/think-default/pair-04982.json
+- notes/reports/probes/sampling-2026-11-05/think-default/summary.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00054.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00356.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00373.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00379.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00779.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00812.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00858.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00895.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-00932.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01034.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01125.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01259.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01309.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01343.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01661.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01818.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01828.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01862.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01911.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01951.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-01970.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02128.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02240.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02355.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02357.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02855.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02885.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-02917.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03032.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03051.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03233.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03313.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03453.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03508.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03585.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03601.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03615.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03736.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03841.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03883.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-03928.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04001.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04092.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04144.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04230.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04240.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04692.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04750.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04957.json
+- notes/reports/probes/sampling-2026-11-05/think-off/pair-04982.json
+- notes/reports/probes/sampling-2026-11-05/think-off/summary.json
 - ollama_client.py
 - scripts/eval_build.py
 - scripts/eval_run.py
@@ -208,6 +310,277 @@
 - test_sampling_probe.py
 
 ## History
+
+- 2026-11-05 `d9ebb11` — brief2/results: local_ollama.py pins OLLAMA_HOST past .env override; probe re-checked on the 5090; FT smoke passes (two-model load crash logged)
+  - notes/reports/logs/2026-11-05-results.log
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-00356.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-00860.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-01125.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-01172.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-01885.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-02075.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-02128.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-03883.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-04240.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/pair-04695.json
+  - notes/reports/probes/ft-smoke-2026-11-05/think-off/summary.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00054.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00356.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00373.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00379.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00779.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00812.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00858.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00895.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-00932.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01034.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01125.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01259.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01309.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01343.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01661.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01818.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01828.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01862.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01911.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01951.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-01970.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02128.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02240.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02355.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02357.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02855.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02885.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-02917.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03032.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03051.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03233.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03313.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03453.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03508.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03585.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03601.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03615.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03736.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03841.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03883.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-03928.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04001.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04092.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04144.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04230.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04240.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04692.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04750.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04957.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/pair-04982.json
+  - notes/reports/probes/sampling-2026-11-05-5090/think-off/summary.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00054.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00356.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00373.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00379.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00779.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00812.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00858.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00895.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-00932.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01034.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01125.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01259.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01309.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01343.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01661.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01818.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01828.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01862.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01911.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01951.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-01970.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02128.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02240.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02355.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02357.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02855.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02885.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-02917.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03032.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03051.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03233.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03313.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03453.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03508.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03585.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03601.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03615.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03736.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03841.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03883.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-03928.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04001.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04092.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04144.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04230.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04240.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04692.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04750.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04957.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/pair-04982.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-default/summary.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00054.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00356.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00373.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00379.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00779.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00812.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00858.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00895.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-00932.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01034.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01125.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01259.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01309.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01343.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01661.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01818.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01828.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01862.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01911.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01951.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-01970.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02128.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02240.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02355.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02357.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02855.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02885.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-02917.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03032.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03051.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03233.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03313.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03453.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03508.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03585.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03601.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03615.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03736.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03841.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03883.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-03928.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04001.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04092.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04144.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04230.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04240.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04692.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04750.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04957.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/pair-04982.json
+  - notes/reports/probes/sampling-2026-11-05-a4500/think-off/summary.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00054.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00356.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00373.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00379.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00779.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00812.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00858.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00895.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-00932.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01034.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01125.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01259.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01309.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01343.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01661.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01818.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01828.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01862.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01911.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01951.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-01970.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02128.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02240.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02355.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02357.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02855.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02885.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-02917.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03032.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03051.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03233.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03313.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03453.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03508.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03585.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03601.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03615.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03736.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03841.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03883.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-03928.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04001.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04092.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04144.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04230.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04240.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04692.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04750.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04957.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/pair-04982.json
+  - notes/reports/probes/sampling-2026-11-05/think-default/summary.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00054.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00356.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00373.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00379.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00779.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00812.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00858.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00895.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-00932.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01034.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01125.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01259.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01309.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01343.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01661.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01818.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01828.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01862.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01911.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01951.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-01970.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02128.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02240.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02355.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02357.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02855.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02885.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-02917.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03032.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03051.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03233.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03313.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03453.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03508.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03585.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03601.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03615.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03736.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03841.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03883.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-03928.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04001.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04092.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04144.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04230.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04240.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04692.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04750.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04957.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/pair-04982.json
+  - notes/reports/probes/sampling-2026-11-05/think-off/summary.json
+  - scripts/local_ollama.py
+  - scripts/sampling_probe.py
 
 - 2026-11-05 `d6a169e` — brief2/results: test for local_ollama.py (OLLAMA_HOST pinned after an overriding .env load)
   - test_local_ollama.py

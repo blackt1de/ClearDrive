@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0562"
+ ],
+ "vehicle": "2011 Audi Q7",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2011 Audi Q7 is showing code P0562. It means the car's computers saw low system voltage (the electrical power running through the car's wiring). This code came from your own scan, which recorded engine speed 720 RPM, coolant temperature 195 F, and engine load 22.0%. The scan had no automated analysis for P0562, so we cannot yet say why the voltage is low. It is not an emergency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Dim or flickering dashboard lights - the voltage is too low for them.\n2. Check engine light on - the computer stored this code.\n3. Slow or weak starting - the starter needs more power.\n4. Radio or power windows acting up - low voltage can upset them.",
+ "if_ignored": "Over the coming days or weeks, electrical faults can get worse. The car may stall or fail to start, which is a safety risk in traffic. Leaving it alone could mean a bigger repair later. Without knowing the cause, we cannot say how much more it might cost.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should read all the codes with a scan tool, test the battery and its terminals, and check the charging system (the parts that keep the battery charged).",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and finding it needs electrical testing equipment. A professional mechanic should handle this.",
+ "urgency": "This scan judges it safe for now, but do not forget about it. Book a check within the coming weeks.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A mechanic needs to find the cause first. Once that is known, ask an independent shop and a dealer for written quotes.",
+ "known_issues": "The NHTSA Recalls Database lists these recalls:\n- Fuel pump flange that may crack, causing fuel leaks.\n- Fuel injection system fuel leak.\n- Incorrect Gross Axle Weight Rating (GAWR) on the certification label.\n- Fuel pump flange replaced with butyl tape after an interim repair.",
+ "owner_reports": "The NHTSA Complaints Database includes:\n- A sunroof panel exploding while driving.\n- The Bosch CP4 high pressure fuel pump failing at interstate speed.\n- A gasoline smell outside the vehicle, with a fuel pump cap suspected.\n- Passenger windshield wipers snapping off.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-100",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2011-Audi-Q7-TDI_Quattro-T9T9-6898_cc2400_032_T9T9.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0562",
+   "description": "System Voltage Low",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0562. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0562"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 149
+}

@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0505"
+ ],
+ "vehicle": "2015 Audi A8",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2015 Audi A8 is showing code P0505. This means the car\u2019s idle air control system is not working properly, which helps keep the engine running smoothly when the car is stopped. The engine is currently running at 720 RPM while the car is not moving, and the coolant is at 195 degrees Fahrenheit, which is normal. The engine is not under heavy load, and the intake air is at 82 degrees Fahrenheit. The vehicle is at operating temperature, and the engine is not showing signs of serious problems right now.",
+ "likely_causes": "1. The idle air control valve may be dirty or faulty.\n2. There could be a problem with the throttle body or its position sensor.\n3. The engine control module may not be sending the right signals.",
+ "symptoms": "1. The engine may idle roughly or fluctuate in speed when stopped.\n2. The car might stall when coming to a stop.\n3. The check engine light may stay on or come on again.\n4. You may hear unusual noises from the engine area when the car is idling.",
+ "if_ignored": "In the next few days or weeks, the car might have trouble starting or idling smoothly, especially in cold weather. Over time, the problem could cause the engine to run inefficiently, leading to higher fuel use or even engine damage. The cost to fix it later could be higher if other parts are affected. There is no immediate safety risk, but it's best to address it before it worsens.",
+ "quick_checks": "- Check for any loose or disconnected vacuum hoses near the throttle body.\n- Clean the idle air control valve with carburetor cleaner (a mechanic should do this).\n- Inspect the throttle body for dirt or carbon buildup (a mechanic should do this).\n- Ensure the engine control module is receiving proper power and ground connections (a mechanic should do this).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex engine components and requires specialized tools and knowledge to diagnose and fix the issue properly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's best to have a mechanic check it as soon as possible to avoid potential issues later.",
+ "repair_cost": "Parts: $200 - $500\nLabor: $150 - $300\nTotal at independent shop: $350 - $800\nTotal at dealer: $500 - $1,200",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-099",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9763%2F2015-Audi-A8-front_9763_032_1825x710_W3W3_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0505",
+   "description": "Idle Air Control System Malfunction",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0505. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0505"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 281
+}

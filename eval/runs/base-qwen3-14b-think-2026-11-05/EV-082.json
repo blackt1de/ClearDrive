@@ -1,0 +1,103 @@
+{
+ "codes": [
+  "P0135"
+ ],
+ "vehicle": "2011 Ram 1500 CREW",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2011 Ram 1500 CREW is showing code P0135. This means the oxygen sensor\u2019s heater circuit is not working properly, which affects how the engine mixes fuel and air. The vehicle\u2019s engine is running at 720 RPM with no vehicle speed, coolant is at 195\u00b0F (normal operating temperature), and the engine load is 22%. The computed diagnosis shows the oxygen sensors are slightly adjusting fuel delivery (3% and 2% trim on each bank), but no urgent issues are detected. No other measurements were available. This is not a safety risk right now, but the code should be addressed.",
+ "likely_causes": "1. The oxygen sensor\u2019s heater circuit (part of the sensor that warms up the sensor to work properly) has an electrical fault, such as damaged wiring, a bad connection, or a faulty sensor. This is supported by the presence of code P0135.",
+ "symptoms": "1. The check engine light staying on. - The code is stored in the vehicle\u2019s computer.\n2. Slight changes in fuel efficiency. - The engine may adjust fuel delivery to compensate for the sensor issue.\n3. No immediate driving issues. - The engine is running at normal temperatures and speeds.\n4. No unusual noises or smells. - The problem is electrical, not mechanical.",
+ "if_ignored": "Over time, the faulty sensor could cause the engine to run less efficiently, increasing fuel use and emissions. Long-term, it might lead to more expensive repairs if the issue worsens. The cost to fix now (sensor replacement) is likely cheaper than waiting for other systems to fail. No immediate safety risks are expected.",
+ "quick_checks": "- Inspect the sensor connector and wiring for damage or corrosion.\n- Have the sensor heater circuit tested before replacing anything.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to test the heater circuit and access the sensor, which is located in the exhaust system. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within the next few days to avoid potential long-term issues.",
+ "repair_cost": "Parts: $100-$250 (oxygen sensor).\nLabor: $100-$200 (at an independent shop).\nTotal at independent shop: $200-$450.\nTotal at dealer: $300-$600 (30-50% higher labor costs).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA Complaints Database: Some owners reported issues like a fractured driveshaft, brake light failures, and electrical problems. Others mentioned motor mount failures and difficulties with recalls. However, no specific recalls or service bulletins for this engine were found in the provided data.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-082",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nfiempire.com%2Fimagetag%2F117%2Fmain%2Fl%2FUsed-2011-Ram-1500-Crew-Cab-SLT-Pickup-4D-5-12-ft-1657105521.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0135",
+   "description": "O2 Sensor Heater Circuit Malfunction (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "oxygen_sensor_triage",
+   "conclusion": "An oxygen sensor is reporting an electrical fault (P0135) rather than an unusual reading. That points at the sensor, its heater, or its wiring, rather than at how the engine is running.",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the sensor connector and wiring for damage or corrosion",
+    "Have the sensor heater circuit tested before replacing anything"
+   ],
+   "evidence": [
+    {
+     "pointer": "dtc_codes",
+     "restatement": "oxygen sensor codes present: P0135"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the sensor connector and wiring for damage or corrosion",
+  "Have the sensor heater circuit tested before replacing anything"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 397
+}

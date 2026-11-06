@@ -1,0 +1,103 @@
+{
+ "codes": [
+  "P144A"
+ ],
+ "vehicle": "2016 Ford FOCUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2016 Ford FOCUS is showing code P144A. This code is set by Ford and relates to the auxiliary emission controls system, but its exact meaning is not fully known from the scan. The vehicle\u2019s own data like engine speed, coolant temperature, and mileage are unavailable, so the scan couldn\u2019t narrow down the issue. No live data or freeze frame was captured, which limits what can be diagnosed. The code could be linked to fuel system problems based on similar complaints, but without more details, it\u2019s hard to say.",
+ "likely_causes": "1. A faulty canister purge valve (CPV) causing excessive vacuum in the fuel vapor system (from NHTSA recalls and complaints).\n2. Fuel tank deformation or leaks due to vacuum pressure (from NHTSA complaints).\n3. Issues with the fuel delivery module or carbon canister (from recall 18V-735).",
+ "symptoms": "1. Stalling or difficulty restarting the engine \u2014 caused by vacuum issues disrupting fuel flow.\n2. Fuel leaks or a strong gasoline smell \u2014 from a damaged fuel tank or CPV failure.\n3. The check engine light staying on \u2014 indicating a persistent emissions system fault.\n4. Strange noises from the fuel tank area \u2014 due to structural deformation from excessive vacuum.",
+ "if_ignored": "- In the short term, the vehicle may stall unexpectedly, creating a safety risk.\n- Long-term, the fuel tank could deform further, leading to leaks, fire hazards, or costly repairs.\n- Repair costs could rise if the fuel tank or CPV is damaged beyond simple replacement.\n- A fuel leak poses an immediate fire/explosion risk if not addressed.",
+ "quick_checks": "- Look for fuel odors or visible leaks under the vehicle.\n- Inspect the fuel tank for cracks or deformation.\n- Check if the check engine light remains on after driving.\n- Consult a Ford dealer or mechanic with manufacturer service information to read the code precisely.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex fuel system components, requires specialized tools, and poses safety risks from fuel leaks. A professional mechanic should handle it.",
+ "urgency": "Go to a mechanic today \u2014 don\u2019t drive more than necessary. The risk of fuel leaks and fire hazards makes this urgent.",
+ "repair_cost": "- Parts: $0\u2013$500 (reprogramming may be free, but CPV or fuel tank replacement could cost up to $500).\n- Labor: $100\u2013$300 at an independent shop, $200\u2013$500 at a dealer.\n- Total at independent shop: $100\u2013$800.\n- Total at dealer: $300\u2013$1,000.",
+ "known_issues": "- The canister purge valve (CPV) may malfunction, causing excessive vacuum and fuel tank deformation (NHTSA recall 18V-735).\n- Fuel tank deformation or leaks due to CPV failure (NHTSA complaints).",
+ "owner_reports": "From NHTSA complaints, some 2016 Ford Focus owners reported issues with the CPV leading to stalling, fuel leaks, and fuel tank deformation. Recalls (like 18V-735) link similar codes to CPV failures.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-048",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10798%2F2016-Ford-Focus-front_10798_032_1800x809_J7_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P144A",
+   "description": "Manufacturer-specific powertrain code, structurally in the auxiliary emission controls group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P144A. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P144A"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 363
+}

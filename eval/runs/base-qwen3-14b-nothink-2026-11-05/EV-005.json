@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0171",
+  "P0174"
+ ],
+ "vehicle": "2005 Ford F-150",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2005 Ford F-150 is showing code P0171. This code means the engine is running too lean (not enough fuel) on bank 1, which is the side of the engine with the first set of cylinders. The same issue is happening on bank 2 with code P0174. The vehicle did not report any live data such as engine speed, coolant temperature, or fuel trim readings, so we can't tell exactly what is causing the lean condition. These codes are common and can be caused by a variety of issues, but more information is needed to pinpoint the cause.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on \u2014 This is the main indicator that the engine is running improperly.\n2. Reduced engine performance \u2014 The engine may feel sluggish or lack power when accelerating.\n3. Increased fuel consumption \u2014 The engine may use more fuel than usual due to the lean condition.\n4. Rough idling \u2014 The engine may vibrate or run unevenly when stopped.",
+ "if_ignored": "If you ignore this, the engine may continue to run inefficiently, which could lead to long-term damage such as overheating or increased wear on engine components. Over time, this could lead to more expensive repairs. There is no immediate safety risk, but the engine may not operate as intended.",
+ "quick_checks": "- Check for loose or damaged vacuum hoses connected to the engine.\n- Inspect the mass airflow sensor for dirt or damage.\n- Look for any signs of a leaking fuel injector or fuel line.\n- Check the condition of the oxygen sensors.\n- Have a professional mechanic check the fuel trim readings and scan for additional codes.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized diagnostic tools and knowledge to accurately diagnose the root cause. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's best to have a mechanic check it as soon as possible to avoid further issues.",
+ "repair_cost": "Parts: $200 - $600\nLabor: $150 - $400\nTotal at independent shop: $350 - $1,000\nTotal at dealer: $450 - $1,300",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues such as brake failure, corrosion on the frame, shifter cable melting, airbag light problems, and door mechanism failure. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-005",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcarfax-vrs.imgix.net%2F2005-Ford-F-150-EX-100447603-24.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0174",
+   "description": "System Too Lean (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0171, P0174) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171, P0174"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 187
+}

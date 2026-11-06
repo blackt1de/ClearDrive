@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0101"
+ ],
+ "vehicle": "2022 Honda ACCORD",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2022 Honda ACCORD is showing code P0101. The mass air flow sensor (the part that measures how much air enters the engine) is sending readings the engine computer considers out of range. The scan recorded: totaltrimbank1atidlepct = 3.0, totaltrimbank2atidlepct = 2.0, bankasymmetryatidlepct = 1.0, atoperatingtemperature = True. No automated analysis exists for P0101, so this scan could not narrow the cause.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer flagged the airflow reading.\n2. Hesitation when accelerating - the engine may get the wrong fuel amount.\n3. Rough or unsteady idle - the air and fuel mix may be off.\n4. Worse fuel economy - the computer may use backup estimates.",
+ "if_ignored": "The engine may run poorly and use more fuel. Over time, a wrong air reading can upset the fuel mix, which may strain other engine parts and raise repair costs. Hesitation when pulling into traffic is the main safety concern.",
+ "quick_checks": "No recommended checks list was produced for this scan. A mechanic should read live airflow sensor data with a scan tool while the engine idles and inspect the sensor's plug and intake air duct for damage or loose connections.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed and checking it needs a scan tool that reads live sensor data. A professional mechanic should handle this.",
+ "urgency": "This scan judged the safety level as safe, so it can wait weeks. Have it checked soon, and sooner if it runs poorly.",
+ "repair_cost": "Repair prices were not available for this vehicle. A confirmed cause and a quote from a local shop would be needed to give figures.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the VSA modulator (a ball valve may leak brake fluid), the front passenger seat weight sensors, and the fuel pump module inside the fuel tank.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of the radio/infotainment system glitching and failing, including a unit replaced by a Honda dealership that still malfunctioned. One report describes the car stopping abruptly with the brake on flashing. One describes braking system defects in a 2022 Accord Hybrid Sport.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-073",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fmystrongad.com%2FHEH_HendrickHondaCharlotte%2FInteractive%2FAccord%2F2022%2F22-Honda-Accord-White-better.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0101",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0101. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0101"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 122
+}

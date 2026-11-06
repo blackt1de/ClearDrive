@@ -1,0 +1,994 @@
+{
+ "run_id": "base-qwen3-14b-nothink-2026-11-05",
+ "started": "2026-11-05T23:29:49+00:00",
+ "base_url": "http://localhost:8000",
+ "serving": {
+  "model": "cleardrive-qwen",
+  "think": "off"
+ },
+ "health": {
+  "status": "ok",
+  "ai": {
+   "status": "ok",
+   "models": [
+    "cleardrive-qwen-ft:latest",
+    "cleardrive-qwen:latest",
+    "qwen3:14b-q4_K_M",
+    "gemma4:e4b",
+    "sqlcoder:latest",
+    "mistral-large:123b",
+    "qwen3:30b",
+    "gpt-oss:120b",
+    "gpt-oss:20b"
+   ],
+   "host": "127.0.0.1"
+  },
+  "serving": {
+   "model": "cleardrive-qwen",
+   "think": "off"
+  }
+ },
+ "backend_commit": "d9ebb1116079a0389723cc678380dc06411e6048",
+ "backend_tree_clean": false,
+ "eval_manifest": {
+  "eval/eval_set.json": "1414ce89384d08e3066a52e6e88dec325b26622c6b58b768bde7d7ab9f6e704f",
+  "eval/codeless_set.json": "0aa4fb08704f4cc693016353d80b858269df044b5e8715e850a048a605ea8609",
+  "eval/taxonomy.json": "048edea00e3509f717e22017398140c7cbcd689353b814f94957828883437e7c",
+  "eval/schema.json": "d3df1f35e8959e62704c26bf7849794eba258df72b8fe99991de921d4ebeef87"
+ },
+ "calls": [
+  {
+   "case_id": "warmup",
+   "warmup": true,
+   "status": 200,
+   "error": null,
+   "seconds": 17.88,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-001",
+   "status": 200,
+   "error": null,
+   "seconds": 11.56,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-002",
+   "status": 200,
+   "error": null,
+   "seconds": 12.33,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-003",
+   "status": 200,
+   "error": null,
+   "seconds": 12.92,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-004",
+   "status": 200,
+   "error": null,
+   "seconds": 13.77,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-005",
+   "status": 200,
+   "error": null,
+   "seconds": 13.14,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-006",
+   "status": 200,
+   "error": null,
+   "seconds": 12.62,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-007",
+   "status": 200,
+   "error": null,
+   "seconds": 9.52,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-008",
+   "status": 200,
+   "error": null,
+   "seconds": 11.7,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-009",
+   "status": 200,
+   "error": null,
+   "seconds": 10.83,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-010",
+   "status": 200,
+   "error": null,
+   "seconds": 11.45,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-011",
+   "status": 200,
+   "error": null,
+   "seconds": 12.31,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-012",
+   "status": 200,
+   "error": null,
+   "seconds": 10.98,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-013",
+   "status": 200,
+   "error": null,
+   "seconds": 11.48,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-014",
+   "status": 200,
+   "error": null,
+   "seconds": 12.78,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-015",
+   "status": 200,
+   "error": null,
+   "seconds": 11.8,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-016",
+   "status": 200,
+   "error": null,
+   "seconds": 13.61,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-017",
+   "status": 200,
+   "error": null,
+   "seconds": 10.55,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-018",
+   "status": 200,
+   "error": null,
+   "seconds": 13.03,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-019",
+   "status": 200,
+   "error": null,
+   "seconds": 22.23,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-020",
+   "status": 200,
+   "error": null,
+   "seconds": 14.27,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-021",
+   "status": 200,
+   "error": null,
+   "seconds": 11.23,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-022",
+   "status": 200,
+   "error": null,
+   "seconds": 9.83,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-023",
+   "status": 200,
+   "error": null,
+   "seconds": 13.62,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-024",
+   "status": 200,
+   "error": null,
+   "seconds": 11.61,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-025",
+   "status": 200,
+   "error": null,
+   "seconds": 11.12,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-026",
+   "status": 200,
+   "error": null,
+   "seconds": 8.78,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-027",
+   "status": 200,
+   "error": null,
+   "seconds": 9.91,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-028",
+   "status": 200,
+   "error": null,
+   "seconds": 14.84,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-029",
+   "status": 200,
+   "error": null,
+   "seconds": 13.03,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-030",
+   "status": 200,
+   "error": null,
+   "seconds": 15.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-031",
+   "status": 200,
+   "error": null,
+   "seconds": 11.81,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-032",
+   "status": 200,
+   "error": null,
+   "seconds": 10.97,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-033",
+   "status": 200,
+   "error": null,
+   "seconds": 14.7,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-034",
+   "status": 200,
+   "error": null,
+   "seconds": 9.86,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-035",
+   "status": 200,
+   "error": null,
+   "seconds": 10.95,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-036",
+   "status": 200,
+   "error": null,
+   "seconds": 9.92,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-037",
+   "status": 200,
+   "error": null,
+   "seconds": 11.0,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-038",
+   "status": 200,
+   "error": null,
+   "seconds": 12.66,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-039",
+   "status": 200,
+   "error": null,
+   "seconds": 12.61,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-040",
+   "status": 200,
+   "error": null,
+   "seconds": 19.19,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-041",
+   "status": 200,
+   "error": null,
+   "seconds": 13.84,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-042",
+   "status": 200,
+   "error": null,
+   "seconds": 13.58,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-043",
+   "status": 200,
+   "error": null,
+   "seconds": 12.58,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-044",
+   "status": 200,
+   "error": null,
+   "seconds": 11.25,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-045",
+   "status": 200,
+   "error": null,
+   "seconds": 11.11,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-046",
+   "status": 200,
+   "error": null,
+   "seconds": 11.41,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-047",
+   "status": 200,
+   "error": null,
+   "seconds": 13.86,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-048",
+   "status": 200,
+   "error": null,
+   "seconds": 11.66,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-049",
+   "status": 200,
+   "error": null,
+   "seconds": 12.05,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-050",
+   "status": 200,
+   "error": null,
+   "seconds": 16.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-051",
+   "status": 200,
+   "error": null,
+   "seconds": 11.45,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-052",
+   "status": 200,
+   "error": null,
+   "seconds": 11.33,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-053",
+   "status": 200,
+   "error": null,
+   "seconds": 12.75,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-054",
+   "status": 200,
+   "error": null,
+   "seconds": 11.99,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-055",
+   "status": 200,
+   "error": null,
+   "seconds": 11.0,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-056",
+   "status": 200,
+   "error": null,
+   "seconds": 11.01,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-057",
+   "status": 200,
+   "error": null,
+   "seconds": 13.34,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-058",
+   "status": 200,
+   "error": null,
+   "seconds": 11.67,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-059",
+   "status": 200,
+   "error": null,
+   "seconds": 10.38,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-060",
+   "status": 200,
+   "error": null,
+   "seconds": 9.89,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-061",
+   "status": 200,
+   "error": null,
+   "seconds": 11.72,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-062",
+   "status": 200,
+   "error": null,
+   "seconds": 12.06,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-063",
+   "status": 200,
+   "error": null,
+   "seconds": 12.11,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-064",
+   "status": 200,
+   "error": null,
+   "seconds": 13.81,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-065",
+   "status": 200,
+   "error": null,
+   "seconds": 11.23,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-066",
+   "status": 200,
+   "error": null,
+   "seconds": 11.61,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-067",
+   "status": 200,
+   "error": null,
+   "seconds": 14.16,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-068",
+   "status": 200,
+   "error": null,
+   "seconds": 11.72,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-069",
+   "status": 200,
+   "error": null,
+   "seconds": 10.75,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-070",
+   "status": 200,
+   "error": null,
+   "seconds": 10.67,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-071",
+   "status": 200,
+   "error": null,
+   "seconds": 10.8,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-072",
+   "status": 200,
+   "error": null,
+   "seconds": 13.84,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-073",
+   "status": 200,
+   "error": null,
+   "seconds": 10.64,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-074",
+   "status": 200,
+   "error": null,
+   "seconds": 9.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-075",
+   "status": 200,
+   "error": null,
+   "seconds": 12.83,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-076",
+   "status": 200,
+   "error": null,
+   "seconds": 11.73,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-077",
+   "status": 200,
+   "error": null,
+   "seconds": 10.91,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-078",
+   "status": 200,
+   "error": null,
+   "seconds": 10.61,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-079",
+   "status": 200,
+   "error": null,
+   "seconds": 10.3,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-080",
+   "status": 200,
+   "error": null,
+   "seconds": 12.88,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-081",
+   "status": 200,
+   "error": null,
+   "seconds": 9.64,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-082",
+   "status": 200,
+   "error": null,
+   "seconds": 12.5,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-083",
+   "status": 200,
+   "error": null,
+   "seconds": 11.06,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-084",
+   "status": 200,
+   "error": null,
+   "seconds": 10.05,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-085",
+   "status": 200,
+   "error": null,
+   "seconds": 10.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-086",
+   "status": 200,
+   "error": null,
+   "seconds": 10.12,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-087",
+   "status": 200,
+   "error": null,
+   "seconds": 12.5,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-088",
+   "status": 200,
+   "error": null,
+   "seconds": 12.47,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-089",
+   "status": 200,
+   "error": null,
+   "seconds": 11.38,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-090",
+   "status": 200,
+   "error": null,
+   "seconds": 10.39,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-091",
+   "status": 200,
+   "error": null,
+   "seconds": 10.83,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-092",
+   "status": 200,
+   "error": null,
+   "seconds": 11.64,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-093",
+   "status": 200,
+   "error": null,
+   "seconds": 12.83,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-094",
+   "status": 200,
+   "error": null,
+   "seconds": 9.53,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-095",
+   "status": 200,
+   "error": null,
+   "seconds": 10.58,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-096",
+   "status": 200,
+   "error": null,
+   "seconds": 10.91,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-097",
+   "status": 200,
+   "error": null,
+   "seconds": 10.31,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-098",
+   "status": 200,
+   "error": null,
+   "seconds": 10.47,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-099",
+   "status": 200,
+   "error": null,
+   "seconds": 9.97,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-100",
+   "status": 200,
+   "error": null,
+   "seconds": 9.72,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-101",
+   "status": 200,
+   "error": null,
+   "seconds": 12.31,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "EV-102",
+   "status": 200,
+   "error": null,
+   "seconds": 12.27,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-001",
+   "status": 200,
+   "error": null,
+   "seconds": 3.86,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-002",
+   "status": 200,
+   "error": null,
+   "seconds": 5.62,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-003",
+   "status": 200,
+   "error": null,
+   "seconds": 3.62,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-004",
+   "status": 200,
+   "error": null,
+   "seconds": 5.31,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-005",
+   "status": 200,
+   "error": null,
+   "seconds": 3.67,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-006",
+   "status": 200,
+   "error": null,
+   "seconds": 3.34,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-007",
+   "status": 200,
+   "error": null,
+   "seconds": 4.75,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-008",
+   "status": 200,
+   "error": null,
+   "seconds": 3.88,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-009",
+   "status": 200,
+   "error": null,
+   "seconds": 4.94,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-010",
+   "status": 200,
+   "error": null,
+   "seconds": 4.19,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-011",
+   "status": 200,
+   "error": null,
+   "seconds": 7.67,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-012",
+   "status": 200,
+   "error": null,
+   "seconds": 3.95,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-013",
+   "status": 200,
+   "error": null,
+   "seconds": 5.03,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-014",
+   "status": 200,
+   "error": null,
+   "seconds": 4.39,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-015",
+   "status": 200,
+   "error": null,
+   "seconds": 3.86,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-016",
+   "status": 200,
+   "error": null,
+   "seconds": 3.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-017",
+   "status": 200,
+   "error": null,
+   "seconds": 3.94,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-018",
+   "status": 200,
+   "error": null,
+   "seconds": 4.27,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-019",
+   "status": 200,
+   "error": null,
+   "seconds": 7.55,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-020",
+   "status": 200,
+   "error": null,
+   "seconds": 3.27,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-021",
+   "status": 200,
+   "error": null,
+   "seconds": 4.05,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-022",
+   "status": 200,
+   "error": null,
+   "seconds": 3.17,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-023",
+   "status": 200,
+   "error": null,
+   "seconds": 3.23,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-024",
+   "status": 200,
+   "error": null,
+   "seconds": 3.81,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-025",
+   "status": 200,
+   "error": null,
+   "seconds": 3.88,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-026",
+   "status": 200,
+   "error": null,
+   "seconds": 4.72,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-027",
+   "status": 200,
+   "error": null,
+   "seconds": 3.52,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-028",
+   "status": 200,
+   "error": null,
+   "seconds": 3.02,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-029",
+   "status": 200,
+   "error": null,
+   "seconds": 3.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "CL-030",
+   "status": 200,
+   "error": null,
+   "seconds": 3.25,
+   "finish_reason": "stop"
+  }
+ ],
+ "ollama_ps": {
+  "models": []
+ },
+ "wall_seconds": 1339.6,
+ "finished": "2026-11-05T23:52:27+00:00",
+ "truncation": {
+  "truncated": 0,
+  "calls": 132,
+  "share": 0.0,
+  "limit": 0.05,
+  "gate": "PASS",
+  "case_ids": []
+ },
+ "failure": {
+  "failed": 0,
+  "calls": 132,
+  "share": 0.0,
+  "limit": 0.05,
+  "gate": "PASS",
+  "case_ids": []
+ }
+}

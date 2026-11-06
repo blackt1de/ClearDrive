@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P219B"
+ ],
+ "vehicle": "2019 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2019 Honda PILOT is showing code P219B. This code belongs to the fuel and air metering system, but its exact meaning isn\u2019t available in our records. The vehicle\u2019s own measurements (like engine speed, coolant temperature, or fuel trims) were not captured, so we can\u2019t confirm what\u2019s wrong. A complaint from another owner mentions similar codes (like P0300 and P0430) being linked to a Honda bulletin about faulty fuel injectors. However, no live data or diagnostic tests were recorded for this specific vehicle.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine misfires or rough idling - Fuel delivery issues can disrupt combustion.\n2. Difficulty starting the engine - Poor fuel-air mixture may prevent ignition.\n3. Reduced power or acceleration - Inefficient fuel delivery limits engine performance.\n4. Check engine light staying on - The vehicle\u2019s computer detected a persistent issue.",
+ "if_ignored": "- In the short term, the engine may run unevenly or stall unexpectedly.\n- Long-term, damaged fuel injectors or sensors could lead to costly repairs.\n- Ignoring the issue might increase repair costs if the problem worsens.\n- No immediate safety risk is known, but the engine\u2019s performance could degrade.",
+ "quick_checks": "- Check for recalls or technical service bulletins related to fuel injectors (source: NHTSA complaints).\n- Inspect the fuel system for leaks or damage (source: NHTSA complaints).\n- Verify if the vehicle is covered under Honda\u2019s extended warranty for fuel injection issues (source: NHTSA complaints).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves specialized tools and requires access to diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The issue may require a mechanic with access to Honda-specific diagnostic tools.",
+ "repair_cost": "- Parts: $500 - $1,500 (fuel injectors, sensors, or related components).\n- Labor: $300 - $600 (depending on complexity and shop rates).\n- Total at independent shop: $800 - $2,100.\n- Total at dealer: $1,000 - $2,700 (dealers charge 30-50% more for parts and labor).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "A complaint from the NHTSA database mentions codes like P219B and P0300 being linked to a Honda bulletin about fuel injectors. The owner reported that Honda confirmed faulty fuel injectors and offered an extended warranty for 2019 Pilots up to 10 years/150,000 miles.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-053",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13030%2F2019-Honda-Pilot-front_13030_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P219B",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P219B. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P219B"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 368
+}

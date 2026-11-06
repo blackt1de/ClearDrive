@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P17F0"
+ ],
+ "vehicle": "2015 Nissan ROGUE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2015 Nissan ROGUE is showing code P17F0. This is a manufacturer-specific code related to the transmission, but its exact meaning is not known for this vehicle. The scan did not capture any live data, such as engine speed, vehicle speed, or coolant temperature, which are needed to understand the problem better. No specific symptoms are reported from the vehicle itself, but the code could indicate a problem with how the transmission is working.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The vehicle may have trouble shifting gears smoothly\n2. The engine may feel sluggish or unresponsive when accelerating\n3. The check engine light may stay on or come on intermittently\n4. You may hear unusual noises coming from the transmission area",
+ "if_ignored": "- In the next few days or weeks, you may experience more frequent transmission problems, such as rough shifting or delayed gear changes\n- Long-term, ignoring this could lead to more serious transmission damage, which would be more expensive to repair\n- The cost of repairs could increase significantly if the problem worsens\n- There are no immediate safety concerns, but transmission issues can sometimes lead to loss of control in extreme cases",
+ "quick_checks": "- Check the transmission fluid level and condition (look for leaks or signs of contamination)\n- Ensure the transmission fluid is at the correct level and not burnt or dark in color\n- Take the vehicle to a mechanic who has access to manufacturer-specific diagnostic tools to read the code accurately",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized diagnostic tools and expertise to interpret the code correctly. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "- Parts: $0 - $500 (depending on what is found)\n- Labor: $100 - $500 (depending on the complexity of the repair)\n- Total at independent shop: $100 - $1000\n- Total at dealer: $150 - $1500 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of similar vehicles have reported issues with the sunvisor, airbag light, door handles, seat belts, and airbags. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-036",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9844%2F2015-Nissan-Rogue-front_9844_032_2400x1800_QAB.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P17F0",
+   "description": "Manufacturer-specific powertrain code, structurally in the transmission group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P17F0. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P17F0"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 218
+}

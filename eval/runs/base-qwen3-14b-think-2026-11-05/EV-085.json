@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0135"
+ ],
+ "vehicle": "2021 GMC SIERRA 3500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2021 GMC SIERRA 3500 is showing code P0135. This means the oxygen sensor\u2019s heater circuit is not working properly, which affects how the sensor measures exhaust gases. The engine is at operating temperature (195\u00b0F coolant), and the computer is adjusting fuel delivery slightly (3% and 2% trim on each engine bank). No mileage data is available, so we can\u2019t track how long this has been happening. The issue is likely electrical, not a problem with how the engine is running.",
+ "likely_causes": "1. The oxygen sensor\u2019s heater circuit (part of the sensor that warms up the sensor to work properly) has an electrical fault. This could be a broken wire, corroded connector, or a failed sensor. Evidence: P0135 code is present.",
+ "symptoms": "1. The check engine light is on \u2013 this is the main indicator.\n2. Slight decrease in fuel efficiency \u2013 the engine may not adjust fuel perfectly without the sensor.\n3. No immediate power loss \u2013 the engine is still running normally.\n4. No unusual noises or smells \u2013 the issue is electrical, not mechanical.",
+ "if_ignored": "In the short term, the engine may run slightly less efficiently, but it won\u2019t immediately fail or cause safety issues. Long-term, the sensor could eventually stop working entirely, leading to higher emissions and potential failure in emissions tests. Fixing it now avoids more expensive repairs later.",
+ "quick_checks": "- Inspect the sensor connector and wiring for damage or corrosion (look for frayed wires, rust, or loose connections).\n- Have the sensor heater circuit tested before replacing anything (this requires specialized tools a mechanic has).",
+ "diy_fix": "This repair is NOT recommended for DIY because testing the heater circuit requires specialized tools and knowledge of electrical systems. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within 1-2 weeks to avoid delays.",
+ "repair_cost": "Parts: $50\u2013$200 (oxygen sensor). Labor: $100\u2013$200 (independent shop). Total at dealer: $250\u2013$500 (30\u201350% higher).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [],
+ "obd_source": "Synthetic fixture: EV-085",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13990%2F2021-GMC-Sierra%25203500%2520HD%2520Crew%2520Cab-front_13990_032_1797x800_GAN_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0135",
+   "description": "O2 Sensor Heater Circuit Malfunction (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "oxygen_sensor_triage",
+   "conclusion": "An oxygen sensor is reporting an electrical fault (P0135) rather than an unusual reading. That points at the sensor, its heater, or its wiring, rather than at how the engine is running.",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the sensor connector and wiring for damage or corrosion",
+    "Have the sensor heater circuit tested before replacing anything"
+   ],
+   "evidence": [
+    {
+     "pointer": "dtc_codes",
+     "restatement": "oxygen sensor codes present: P0135"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the sensor connector and wiring for damage or corrosion",
+  "Have the sensor heater circuit tested before replacing anything"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 400
+}

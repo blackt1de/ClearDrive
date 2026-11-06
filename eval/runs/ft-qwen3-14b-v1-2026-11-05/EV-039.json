@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P1450"
+ ],
+ "vehicle": "2018 Ford FOCUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2018 Ford FOCUS is showing code P1450. It is a manufacturer-specific code (one Ford defines for its own cars), and its exact meaning has not been verified for this make. It falls in the auxiliary emission controls group, but that is only a rough guide. This scan came from an NHTSA complaint narrative, so no live data (real-time engine readings) was captured. No automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the car's computer stored this code.\n2. Possibly nothing else - some emission codes cause no noticeable change.\n3. Failed emissions inspection - the code involves emissions controls.\n4. Rough running or hesitation - possible if the fault affects emissions parts.",
+ "if_ignored": "The exact effect cannot be judged until the code's meaning is known. Emission faults can cause a failed inspection. A problem left alone can get worse and cost more to fix later. Safety could not be judged because no readings were captured.",
+ "quick_checks": "No recommended checks list was produced for this code. The check that would settle it is having a shop with Ford service information read the exact meaning of P1450 and capture live data. Until then, note any other warning lights or changes in driving.",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's exact meaning needs Ford service information to read, and guessing could waste money. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so no safety level was assigned. Have a shop with Ford information read the code.",
+ "repair_cost": "Repair cost figures were not available for this vehicle. A price needs the code's exact meaning from Ford service information and a confirmed diagnosis.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the Canister Purge Valve (CPV) on 2.0L GDI or 2.0L GTDI engines, a clutch that may fracture on 1.0L Fox GTDI manual transmissions, and oil pump drive belt and tensioner failure. It also lists engine block heater cracking and coolant leaks.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of a loss of brakes with an oil leak from the vacuum pump, Canister Purge Valve symptoms with stalling and rough idling, a misfire after recall repair, loss of reverse and stalling, and loss of speed uphill.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-039",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12502%2F2018-Ford-Focus-front_12502_032_1796x829_GN_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P1450",
+   "description": "Manufacturer-specific powertrain code, structurally in the auxiliary emission controls group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P1450. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P1450"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 88
+}

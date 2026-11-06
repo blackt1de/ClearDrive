@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0102"
+ ],
+ "vehicle": "2009 Toyota YARIS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2009 Toyota YARIS is showing code P0102. This means the engine\u2019s air flow sensor is sending a signal that\u2019s too low for the computer to recognize. The vehicle is running at 720 RPM with no speed, coolant is 195\u00b0F, and air temperature is 82\u00b0F. The engine load is 22%, and the computer detected a 3% fuel trim difference between the engine\u2019s two sides. No mileage data was available. This is not an immediate safety risk but could affect performance.",
+ "likely_causes": "- A dirty or damaged mass air flow (MAF) sensor\n- A wiring issue between the MAF sensor and the engine computer\n- A vacuum leak near the MAF sensor",
+ "symptoms": "1. The check engine light is on \u2013 This happens when the computer detects a fault.\n2. Rough idle or stalling \u2013 The engine may run unevenly when idling.\n3. Poor fuel economy \u2013 The engine might use more fuel than normal.\n4. Slower acceleration \u2013 The car may feel less responsive when speeding up.",
+ "if_ignored": "The engine may run inefficiently, increasing emissions and reducing fuel economy. Over time, the catalytic converter could overheat and fail, leading to expensive repairs. The check engine light might also trigger a failure in emissions testing.",
+ "quick_checks": "- Inspect the MAF sensor for dirt, damage, or loose connections\n- Check for vacuum leaks near the air intake system\n- Test the MAF sensor\u2019s electrical connections for corrosion or breaks",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to test the MAF sensor and access under the hood. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within 1-2 weeks to avoid potential long-term issues.",
+ "repair_cost": "Parts: $100 - $200\nLabor: $100 - $200 (independent shop)\nTotal at independent shop: $200 - $400\nTotal at dealer: $260 - $520 (30-50% higher than independent shops)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database: Some owners reported issues with airbags not deploying, suspension noise, smoke from the driver\u2019s side door, and delays in receiving recall parts. These are unrelated to the P0102 code.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-071",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F09q3%2F267589%2F2009-toyota-yaris-5-door-hatchback-photo-291577-s-original.jpg%3Ffill%3D1%3A1%26resize%3D1200%3A%2A",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 386
+}

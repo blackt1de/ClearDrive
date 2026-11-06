@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2004 Toyota PRIUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Toyota PRIUS is showing code P0335. The engine computer saw a fault in the circuit of the crankshaft position sensor (a sensor that tracks the engine's main rotating shaft so fuel and spark are timed correctly). Our copy of this code's definition is not yet verified against the official standard. This scan came from a reconstructed NHTSA complaint, so no live data was captured. No automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this fault.\n2. Hard or long cranking before starting - the computer loses the engine timing signal.\n3. Stalling or rough running - the engine timing signal may drop out.\n4. Reduced power or no power - the computer may limit the engine to protect it.",
+ "if_ignored": "A sensor circuit fault can get worse over time. The car could stall or refuse to start, possibly in traffic. A stall while driving is a safety concern. Cost figures for a worsening fault were not available for this vehicle.",
+ "quick_checks": "No recommended checks list was produced for this code. To settle it, a mechanic should read live data with a scan tool (a diagnostic computer) and test the crankshaft position sensor and its wiring.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed, and testing the sensor circuit needs a scan tool and electrical test equipment. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature was missing. Have a mechanic diagnose it rather than guessing.",
+ "repair_cost": "Parts and labour prices for this vehicle were not available, and the cause is not yet confirmed. A mechanic's diagnosis is needed to price the repair.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the steering intermediate extension shaft assembly, the electrically driven water pump, the accelerator pedal stuck open by a floor mat, side air bag and curtain shield air bag inflators, and the brake light switch.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of stalling with loss of power steering and a blacked-out instrument panel, phantom braking with engine overheating, a drive selector not staying in drive, an odometer stopping at 299,999, and ACC low pressure and leak codes.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-015",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F03q4%2F267348%2F2004-toyota-prius-road-test-review-car-and-driver-photo-9350-s-original.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 64
+}

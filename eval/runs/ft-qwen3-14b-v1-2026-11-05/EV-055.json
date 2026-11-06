@@ -1,0 +1,122 @@
+{
+ "codes": [
+  "P0301",
+  "P0304"
+ ],
+ "vehicle": "2014 Honda ODYSSEY",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2014 Honda ODYSSEY is showing code P0301. It also shows P0304. Both mean the engine computer detected misfires (fuel not burning properly) in cylinders 1 and 4. These codes came from an NHTSA complaint narrative, so no live data or freeze frame (a snapshot of conditions when the code set) was captured. That means the cause cannot be narrowed down. It needs attention soon, but it is not an emergency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Shaking or rough running - cylinders are not firing evenly.\n2. Check engine light on or flashing - the computer is flagging misfires.\n3. Weaker acceleration - fewer cylinders are doing the work.\n4. Worse fuel economy - unburned fuel is being wasted.",
+ "if_ignored": "Unburned fuel from the misfires reaches the catalytic converter (the exhaust part that cleans emissions). It can overheat and be damaged, turning a smaller repair into a converter repair. Rough running may get worse over time. The van may also fail an emissions test.",
+ "quick_checks": "No recommended checks list was provided for this scan. The missing evidence is a freeze frame and live data. Ask a mechanic to read the misfire codes with a scan tool and capture both, which shows whether the misfire happens under load or at cold idle.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs a scan tool to read freeze frame and live data. A professional mechanic should handle this.",
+ "urgency": "Schedule service within 1-2 weeks. Short trips are fine until then. If the check engine light flashes or the van shakes badly, go sooner.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs the cause identified first, then a quote from a shop. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for second row outboard seats and the passenger-side side curtain air bag shorting terminal. It also lists a fuel pump recall covering this model. No engine-specific recall was retrieved.",
+ "owner_reports": "From the NHTSA Complaints Database: owners describe piston rings wearing prematurely, oil getting past the rings and fouling spark plugs, leading to misfires (P0301\u2013P0304), oil consumption and rough running. One owner reports a cylinder 6 misfire, with a full motor replacement recommended.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-055",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8990%2F2014-Honda-Odyssey-front_8990_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0301",
+   "description": "Cylinder 1 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0304",
+   "description": "Cylinder 4 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0301, P0304) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301, P0304"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301, P0304"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 104
+}

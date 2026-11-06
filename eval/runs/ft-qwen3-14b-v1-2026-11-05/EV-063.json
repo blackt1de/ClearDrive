@@ -1,0 +1,110 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2002 Ford MUSTANG",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2002 Ford MUSTANG is showing code P0171. This means the engine computer sees too much air for the fuel on bank 1 (one group of cylinders). The scan shows total fuel trim at idle is +18.0% on bank 1, and +4.0% under load, with the engine at operating temperature. This scan did not measure mileage. The code is not an emergency.",
+ "likely_causes": "1. Air is entering the engine after the mass airflow sensor. This sensor measures incoming air, and a leak here means the engine gets extra air. A fixed-size leak explains the small airflow at idle and the larger airflow under load. Evidence: total fuel trim at idle is +18.0% on bank 1. Evidence: total fuel trim under load is +4.0% on bank 1.",
+ "symptoms": "1. Rough or uneven idle - the fuel mix is off at low speed.\n2. Hesitation when accelerating - extra air makes the engine starve of fuel.\n3. Check engine light on - the computer has stored the lean code.\n4. Occasional stalling - a very lean mixture can misfire (fail to burn properly).",
+ "if_ignored": "Over the coming weeks, the engine may run rougher and use more fuel. Long term, a lean mixture can cause misfires and extra heat, which can damage the catalytic converter (exhaust cleaner). That would make the repair far more expensive.",
+ "quick_checks": "1. Look at the intake boot (rubber tube) between the airflow sensor and the throttle body for cracks or loose ends.\n2. Check the PCV hoses (hoses that vent the engine's crankcase) and the intake manifold gasket for cracks or loose fittings.\n3. Check that the oil filler cap and dipstick seal properly.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed and finding an air leak needs a smoke test (pushing visible smoke into the intake). A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. If the engine starts running rough or stalls, go sooner.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A shop would need to find the air leak before quoting. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for aftermarket headlamps missing amber side reflectors and for certain aftermarket fuel filters whose quick connectors may not fully seat. These recalls cover replacement parts, not the car itself.",
+ "owner_reports": "The NHTSA Complaints Database includes a report of the fuel pump on a 3.8L Mustang failing, with the pump's mounting part offset from the tank. It also lists several reports of the airbags deploying without impact, one describing airbag failure.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-063",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.jonathanmotorcars.com%2Fimagetag%2F1328%2Fmain%2Fl%2FUsed-2002-Ford-Mustang-GT-Deluxe-1624984310.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "Air is entering the engine after the mass airflow sensor. A fixed-size leak is a large share of the small airflow at idle and a small share of the large airflow under load, which is exactly the pattern here.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the intake boot between the airflow sensor and the throttle body",
+    "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+    "Check that the oil filler cap and dipstick seal properly"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +18.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +4.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the intake boot between the airflow sensor and the throttle body",
+  "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+  "Check that the oil filler cap and dipstick seal properly"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 112
+}

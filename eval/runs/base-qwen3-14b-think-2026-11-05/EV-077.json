@@ -1,0 +1,135 @@
+{
+ "codes": [
+  "P0202",
+  "P0302"
+ ],
+ "vehicle": "2017 Nissan MAXIMA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "STOP",
+ "safety_meaning": "High Urgency - Immediate Attention Required",
+ "safety_description": "Continuing to drive could cause permanent damage to your engine, transmission, or other major components. This could turn a $500 repair into a $5,000+ repair.",
+ "safety_action": "Go to a mechanic immediately or have vehicle towed",
+ "dont_panic": "Your 2017 Nissan MAXIMA is showing code P0202 (Injector Circuit/Open - Cylinder 2) and P0302 (Cylinder 2 Misfire Detected). These codes mean the fuel injector or ignition system in Cylinder 2 is not working properly, causing the engine to misfire. The vehicle\u2019s coolant was at 195\u00b0F (operating temperature) when the misfire occurred, which could damage the catalytic converter. No mileage data is available to help narrow this down further. This is urgent because unburned fuel from the misfire can overheat the catalytic converter, leading to expensive repairs.",
+ "likely_causes": "1. The misfire is confined to Cylinder 2, pointing to a problem specific to that cylinder (e.g., faulty ignition coil, spark plug, or fuel injector). Evidence: The misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F.",
+ "symptoms": "1. Engine shaking or vibrating, especially under load (like accelerating or climbing hills). - A misfiring cylinder causes uneven power.\n2. Hesitation or loss of power when driving. - The engine is not firing all cylinders properly.\n3. The check engine light staying on or flashing. - The vehicle\u2019s computer detects the misfire.\n4. A smell of burning fuel or smoke from the exhaust. - Unburned fuel could be leaking into the exhaust system.",
+ "if_ignored": "- In the next few days/weeks: The catalytic converter could overheat and fail, leading to a sudden loss of engine power and a loud exhaust noise.\n- Long-term: Severe damage to the engine or exhaust system, requiring costly repairs.\n- Repair costs could increase dramatically if the catalytic converter is destroyed.\n- Safety risk: A misfire could cause the engine to stall unexpectedly, increasing the chance of an accident.",
+ "quick_checks": "- Swap the ignition coil for P0302 with a neighboring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault.\n- Inspect Cylinder 2\u2019s spark plug for damage or carbon buildup.\n- Compare fuel injector operation (e.g., using a noid light or listening for clicks) against other cylinders.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools (like a scan tool to test injectors) and expertise to diagnose the exact cause. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2014 do not drive more than necessary. The misfire could cause immediate damage to the catalytic converter, which is expensive to replace.",
+ "repair_cost": "- Parts: $100\u2013$300 (e.g., spark plug, ignition coil, or fuel injector).\n- Labor: $150\u2013$400 (depending on the complexity of the repair).\n- Total at independent shop: $250\u2013$700.\n- Total at dealer: $300\u2013$900 (dealers charge 30\u201350% more for parts and labor).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database:\n- Some 2017 Maxima owners reported fire hazards (unrelated to the current codes).\n- Others mentioned issues with the ABS system, airbags, and door locks.\n- No specific reports about misfires or injector issues for this model year were found.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-077",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10489%2F2017-Nissan-Maxima-front_10489_032_1808x728_RBD_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0202",
+   "description": "Injector Circuit/Open - Cylinder 2",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0302",
+   "description": "Cylinder 2 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "misfire_triage",
+   "conclusion": "The misfire is confined to one cylinder (P0302), which points at a component specific to that cylinder rather than anything shared by the whole engine.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Swap the ignition coil for P0302 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+    "Inspect that cylinder's spark plug",
+    "Compare fuel injector operation against the other cylinders"
+   ],
+   "evidence": [
+    {
+     "pointer": "freeze_frames[P0302]",
+     "restatement": "the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0202. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Swap the ignition coil for P0302 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+  "Inspect that cylinder's spark plug",
+  "Compare fuel injector operation against the other cylinders"
+ ],
+ "safety": {
+  "verdict": "stop_driving",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0302) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0202, P0302"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "The misfire occurred while the engine was working hard or fully warm. Raw fuel entering a hot catalytic converter overheats and destroys it, which turns an ignition repair into a converter replacement (heuristic).",
+    "raises_to": "stop_driving",
+    "evidence": [
+     {
+      "pointer": "freeze_frames[P0302].coolant_temp_f",
+      "restatement": "the misfire was recorded with coolant at 195\u00b0F, i.e. at operating temperature (threshold 180\u00b0F, heuristic)"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 392
+}

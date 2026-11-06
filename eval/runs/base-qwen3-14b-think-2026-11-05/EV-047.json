@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0441",
+  "P04F1"
+ ],
+ "vehicle": "2019 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2019 Honda PILOT is showing code P0441. This code means the car\u2019s evaporative emission system (which stops fuel vapors from escaping into the air) is not working correctly, possibly due to a leak or blocked valve. The vehicle\u2019s own readings like engine speed, coolant temperature, or fuel trims were not captured, so we cannot see if the engine is running abnormally. The other code, P04F1, is a standardized powertrain code, but its exact meaning is unknown to us. These codes alone do not point to an immediate safety risk, but they need to be checked.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check-engine light stays on \u2014 This happens when the car\u2019s computer detects a fault.\n2. A smell of gasoline \u2014 A leak in the fuel system could cause this.\n3. Difficulty starting the car \u2014 If the evaporative system is blocked, it might affect fuel delivery.\n4. The car stalling \u2014 A faulty purge valve or sensor could disrupt engine operation.",
+ "if_ignored": "- In the next few days/weeks: The check-engine light may stay on, and the car might run less smoothly.\n- Long-term: The evaporative system could fail completely, causing fuel leaks, emission failures, or more expensive repairs.\n- Cost: Fixing this now might cost less than waiting for parts to degrade further.\n- Safety: No immediate danger, but fuel leaks could be a risk if not addressed.",
+ "quick_checks": "- Look for visible fuel leaks under the car.\n- Check the gas cap is tightened properly.\n- Inspect the fuel tank and vapor lines for cracks or disconnections.\n- If no obvious issues are found, take the car to a mechanic for a smoke test to check for leaks.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves specialized tools to test the evaporative system and requires access to the car\u2019s diagnostic computer. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic soon to avoid delays.",
+ "repair_cost": "- Parts: $100\u2013$300 (e.g., purge valve, gas cap, or hoses).\n- Labor: $150\u2013$400 (depending on the repair).\n- Total at independent shop: $250\u2013$700.\n- Total at dealer: $325\u2013$910 (30\u201350% higher than independent shops).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other 2019 Honda Pilot owners reported issues like limp mode due to camshaft problems, fuel-injector failures, transmission overheating, and camera system malfunctions (source: NHTSA Complaints Database).",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-047",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13030%2F2019-Honda-Pilot-front_13030_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0441",
+   "description": "Evaporative Emission Control System Incorrect Purge Flow",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P04F1",
+   "description": "Standardized powertrain code, in the auxiliary emission controls group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0441, P04F1. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0441, P04F1"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 362
+}

@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2A00"
+ ],
+ "vehicle": "2011 Nissan ALTIMA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2011 Nissan ALTIMA is showing code P2A00. This is a standardized powertrain code, but its exact meaning is not known from our table and is set by the manufacturer. The vehicle\u2019s own readings, such as engine speed, vehicle speed, coolant temperature, and others, are not available. This means we cannot fully understand the issue from the data provided. There is not enough information to know if this is a serious problem or not.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This happens when the vehicle's computer detects a problem.\n2. No obvious symptoms - This happens because the code may not cause noticeable issues at first.\n3. Strange noises or vibrations - This happens if there is an underlying mechanical problem.\n4. Poor performance - This happens if the engine is not working correctly.",
+ "if_ignored": "- In the next few days/weeks, the problem may get worse, causing more noticeable issues.\n- Long-term, the vehicle may experience more serious damage, leading to more expensive repairs.\n- The repair cost could increase significantly if the problem is not addressed early.\n- There may be safety concerns if the issue affects the vehicle's performance or handling.",
+ "quick_checks": "- Check for any visible leaks or damage under the hood.\n- Look for any warning lights on the dashboard.\n- Inspect the power steering system for leaks or damage.\n- Have a qualified mechanic scan the vehicle for more detailed information.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves a standardized powertrain code that requires a diagnostic rule for these codes and vehicle support. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "Parts: Unknown\nLabor: Unknown\nTotal at independent shop: Unknown\nTotal at dealer: Unknown",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues such as steering failures, electrical system problems, drive axle issues, and problems with the idler tensioner pulley. This information was retrieved from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-022",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nissanusa.com%2Fcontent%2Fdam%2FNissan%2Fus%2Fvehicles%2Faltima%2Fl33%2F1_minor_change%2Faltimaarchive%2F2011%2F2011-white-altima-sedan.jpg.ximg.l_full_m.smart.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2A00",
+   "description": "Standardized powertrain code; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": null,
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2A00. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2A00"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 204
+}

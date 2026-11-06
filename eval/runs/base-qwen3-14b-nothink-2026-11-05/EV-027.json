@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0340"
+ ],
+ "vehicle": "2003 Nissan MURANO",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2003 Nissan MURANO is showing code P0340. This means the car\u2019s computer has detected a problem with the camshaft position sensor circuit. The vehicle's own readings are not available, so we cannot see what the engine or other systems are doing in real time. This code is not enough on its own to know what is wrong, and more information would be needed to be sure.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This is a warning that the car\u2019s computer has detected a problem.\n2. The car may stall or lose power while driving - This can happen if the engine timing is not working properly.\n3. The ABS light may come on - This can happen if the computer is detecting other issues that affect the braking system.\n4. The car may be hard to restart after stalling - This can happen if the engine is not getting the right signals from the camshaft sensor.",
+ "if_ignored": "- In the next few days/weeks, the car may stall again, which could be dangerous if it happens while driving.\n- Long-term, the engine may not run properly, leading to more serious problems and higher repair costs.\n- If the camshaft sensor is not working, the engine could be damaged over time.\n- There are safety concerns if the car stalls suddenly, especially on highways or in traffic.",
+ "quick_checks": "- Check the camshaft position sensor for damage or loose connections.\n- Look for any signs of corrosion or damage to the wiring connected to the sensor.\n- Ensure the sensor is properly seated in its housing.\n- If you are not sure, take the car to a mechanic who can test the sensor with the right tools.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to test and replace the camshaft position sensor. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary. This is important because the car could stall unexpectedly, which is unsafe.",
+ "repair_cost": "- Parts: $50 - $150\n- Labor: $100 - $300\n- Total at independent shop: $150 - $450\n- Total at dealer: $200 - $600",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the engine stalling, the ABS light coming on, and problems with the subframe rusting. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-027",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fau7o.io%2Ftwin-stage%2Fmurano%2Fknown-issues%2Fbase-2003-sl-midnight-blue-transparent-v2.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0340",
+   "description": "Camshaft Position Sensor 'A' Circuit (Bank 1 or Single Sensor)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0340. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0340"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 209
+}

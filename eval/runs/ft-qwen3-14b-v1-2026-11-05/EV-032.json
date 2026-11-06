@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P245B"
+ ],
+ "vehicle": "2019 Ford F-150 REGULAR CAB",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2019 Ford F-150 REGULAR CAB is showing code P245B. It belongs to the auxiliary emission controls group (parts that help the truck meet emissions rules), but Ford sets its exact meaning and we have not verified it. This scan came from an NHTSA complaint narrative, so no live data (real-time sensor readings) was captured. No automated analysis exists for this code, so its seriousness and impact cannot be judged.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the truck's computer stored this code.\n2. Possibly no change in driving - this code concerns emissions parts.\n3. Failed emissions inspection - an active emissions code can cause this.\n4. Rougher running or hesitation - if an emissions part is failing.",
+ "if_ignored": "Because the code's meaning is unverified, we cannot say what will happen. An emissions fault can make the truck fail inspection and may cause further, costlier damage. If the truck runs worse or the light flashes, stop driving.",
+ "quick_checks": "No recommended checks list was produced for this code. To settle it, a shop should look up Ford's definition of P245B and read the code with a scan tool that can access Ford's own data.",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's meaning is unverified and finding the fault needs a scan tool that can access Ford's data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic read the code properly before relying on the truck.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed diagnosis of P245B and a quote from a shop.",
+ "known_issues": "The NHTSA Complaints Database lists these owner complaints for this vehicle: a broken left front coil spring, faulty cam phasers with sputtering and vibration, an uncontrolled shift with transmission temperature rising, transmission failure involving a sleeve or bushing, and jerking and stalling with a transmission sensor replaced.",
+ "owner_reports": "The NHTSA Complaints Database reports: a broken left front coil spring; faulty cam phasers, sputtering and vibration, with spark plugs replaced but the problem persisting; an uncontrolled shift and loss of power; transmission failure; and jerking, stalling and a transmission sensor replaced.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-032",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12312%2F2019-Ford-F150%2520Regular%2520Cab-front_12312_032_2400x1800_YZ_nologo.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P245B",
+   "description": "Standardized powertrain code, in the auxiliary emission controls group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P245B. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P245B"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 81
+}

@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0016"
+ ],
+ "vehicle": "2004 Kia AMANTI",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2004 Kia AMANTI is showing code P0016. This code means the engine\u2019s computer detected a mismatch between the crankshaft and camshaft positions, which could be caused by faulty sensors, timing issues, or worn parts. The vehicle is running at 720 RPM with no speed, coolant at 195\u00b0F, and 22% engine load. The computer calculated a 1.0% difference in timing between the engine\u2019s two banks at idle, which is within normal limits. No automated analysis exists yet for this code, so the exact cause is unclear.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light flickering on and off \u2013 The computer detects timing issues but can\u2019t pinpoint the exact cause.\n2. Rough idling or hesitation \u2013 A mismatch in timing might cause uneven engine performance.\n3. Sudden acceleration or stalling \u2013 Other owners reported similar issues, though not directly linked to this code.\n4. Electrical problems \u2013 Some complaints mention electrical failures, but this may be unrelated to the timing issue.",
+ "if_ignored": "The engine might misfire or fail to start if timing issues worsen. Long-term, this could damage the engine or increase repair costs. Electrical problems reported by other owners could escalate, though they are not directly tied to this code.",
+ "quick_checks": "- Have a mechanic inspect the camshaft and crankshaft position sensors.\n- Check the timing belt or chain for wear, as a misalignment could trigger this code.\n- Verify if the throttle body was replaced previously, as one owner reported this as a fix.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to diagnose sensors and timing components. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within 1-2 weeks to avoid potential engine damage.",
+ "repair_cost": "Parts: $100 - $300 (sensors or timing components).\nLabor: $200 - $500 (independent shop).\nTotal at independent shop: $300 - $800.\nTotal at dealer: $450 - $1,200 (30-50% higher).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA Complaints Database (api.nhtsa.gov) reports:\n1. Uncontrolled acceleration and stalling.\n2. Electrical fires and brake failure.\n3. Electrical system failures causing the car to shut off.\n4. Engine shutdown on the highway with no restart.\n5. Electrical issues leading to the vehicle not starting.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-089",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fplatform.cstatic-images.com%2Fin%2Fv2%2Fstock_photos%2F22a0825c-d1d3-4bd1-bc06-0bed5e7111d0%2Ff7befa2b-496b-4475-83cc-388d7fbd4cb5.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0016",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0016. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0016"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 404
+}

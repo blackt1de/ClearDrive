@@ -1,0 +1,135 @@
+{
+ "codes": [
+  "P0304",
+  "P0351"
+ ],
+ "vehicle": "2019 Nissan ALTIMA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "STOP",
+ "safety_meaning": "High Urgency - Immediate Attention Required",
+ "safety_description": "Continuing to drive could cause permanent damage to your engine, transmission, or other major components. This could turn a $500 repair into a $5,000+ repair.",
+ "safety_action": "Go to a mechanic immediately or have vehicle towed",
+ "dont_panic": "Your 2019 Nissan ALTIMA is showing code P0304. Cylinder 4 is misfiring (not burning its fuel properly). Code P0351 means a fault in the ignition coil's electrical circuit. The misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F (operating temperature). No automated analysis exists yet for P0351. This needs attention soon.",
+ "likely_causes": "1. The misfire is confined to one cylinder (P0304). The ignition coil for that cylinder, or its spark plug, is the likely fault. The ignition coil sends the spark that lights the fuel. Evidence: freezeframes[P0304] (a snapshot from when the code set).",
+ "symptoms": "1. Shaking or rough running at idle - one cylinder is not firing evenly.\n2. Weaker acceleration - one cylinder is producing less power.\n3. Check engine light on or flashing - the computer detected the misfire.\n4. Worse fuel economy - unburned fuel is being wasted.",
+ "if_ignored": "Unburned fuel from the misfire reaches the catalytic converter (the exhaust part that cleans emissions). It can overheat and be destroyed, turning an ignition repair into a converter replacement. A rough-running engine may also hesitate when you need power.",
+ "quick_checks": "1. Have a mechanic swap the ignition coil for P0304 with a neighbouring cylinder and rescan. If the code follows the coil, the coil is the fault.\n2. Have them inspect that cylinder's spark plug.\n3. Have them compare fuel injector operation against the other cylinders.",
+ "diy_fix": "This repair is NOT recommended for DIY because the misfire and coil circuit fault need testing with diagnostic equipment, and swapping parts may not show the real fault. A professional mechanic should handle this.",
+ "urgency": "Do not drive except straight to a mechanic, or have it towed. The misfire is at operating temperature, so the converter is at risk of damage.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A shop quote after the coil and spark plug checks would be needed to give figures.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for Continental tires cured too long, a fuel pump lock ring that may not be fully engaged, a low pressure fuel tube retainer clip that may not be locked, a brake switch bracket in the incorrect location, and back-up camera software.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of the heated seat burning the lower back, the back up camera image going dark, the active grille shutter failing with DTC P059F, and the engine seizing with oil leaking onto the spark plugs.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-076",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13157%2F2019-Nissan-Altima-front_13157_032_1815x722_KAD_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0304",
+   "description": "Cylinder 4 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0351",
+   "description": "Ignition Coil 'A' Primary/Secondary Circuit Malfunction",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "misfire_triage",
+   "conclusion": "The misfire is confined to one cylinder (P0304), which points at a component specific to that cylinder rather than anything shared by the whole engine.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Swap the ignition coil for P0304 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+    "Inspect that cylinder's spark plug",
+    "Compare fuel injector operation against the other cylinders"
+   ],
+   "evidence": [
+    {
+     "pointer": "freeze_frames[P0304]",
+     "restatement": "the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0351. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Swap the ignition coil for P0304 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+  "Inspect that cylinder's spark plug",
+  "Compare fuel injector operation against the other cylinders"
+ ],
+ "safety": {
+  "verdict": "stop_driving",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0304) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0304, P0351"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "The misfire occurred while the engine was working hard or fully warm. Raw fuel entering a hot catalytic converter overheats and destroys it, which turns an ignition repair into a converter replacement (heuristic).",
+    "raises_to": "stop_driving",
+    "evidence": [
+     {
+      "pointer": "freeze_frames[P0304].coolant_temp_f",
+      "restatement": "the misfire was recorded with coolant at 195\u00b0F, i.e. at operating temperature (threshold 180\u00b0F, heuristic)"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 125
+}

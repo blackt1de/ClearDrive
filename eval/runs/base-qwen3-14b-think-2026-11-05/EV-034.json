@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2015 Jeep COMPASS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2015 Jeep COMPASS is showing code P0335 (Crankshaft Position Sensor 'A' Circuit). This code means the car's computer detected a problem with the sensor that tracks the crankshaft's position, which is needed to time the engine's fuel and spark. The vehicle's own readings (engine speed, coolant temperature, etc.) are unavailable, so we can't confirm the issue's severity. A past complaint reported the car stalled at 40 MPH, and the same code was found, but no live data or repair details were captured.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Stalling or difficulty starting the engine - The sensor failure can disrupt the engine's timing.\n2. Check engine light on - The computer triggers this when it detects a fault.\n3. Rough idling or hesitation - The engine may misfire due to incorrect timing.\n4. Noisy or erratic engine behavior - The sensor's signal might be intermittent.",
+ "if_ignored": "The car could stall unexpectedly, which is dangerous, especially at higher speeds. Over time, the engine might suffer damage from incorrect timing. Repair costs could rise if other components (like the ignition system) are affected.",
+ "quick_checks": "- Inspect the crankshaft position sensor wiring and connections for damage or looseness.\n- Check for corrosion or debris near the sensor.\n- Use a multimeter to test the sensor's voltage (if you have one; otherwise, see a mechanic).",
+ "diy_fix": "This repair is NOT recommended for DIY because the sensor is in a hard-to-reach area, and testing it requires specialized tools. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic soon, especially if the car has stalled before. This is not an emergency, but the issue could worsen.",
+ "repair_cost": "- Parts: $50 - $150 (sensor replacement).\n- Labor: $100 - $300 (at an independent shop).\n- Total at independent shop: $150 - $450.\n- Total at dealer: $200 - $600 (higher labor rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "One owner reported stalling at 40 MPH with code P0335 (source: NHTSA Complaints Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-034",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9853%2F2015-Jeep-Compass-front_9853_032_2400x1800_PSC.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 349
+}

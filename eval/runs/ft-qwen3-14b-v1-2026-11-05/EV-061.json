@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P129F"
+ ],
+ "vehicle": "2022 GMC SIERRA 1500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2022 GMC SIERRA 1500 is showing code P129F. This is a manufacturer-specific code (its meaning is set by GMC) in the fuel and air metering group (the system that controls fuel delivery). Its exact meaning has not been verified for this make. This scan came from an NHTSA complaint narrative, so no live data was captured. No automated analysis exists yet for this code, so we cannot say how serious it is.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Rough or uneven running - fuel delivery may be affected.\n3. Hesitation when accelerating - the engine may get the wrong fuel amount.\n4. Stalling or hard starting - the fuel supply may be disrupted.",
+ "if_ignored": "Because the code's meaning is unverified, we cannot predict what happens next. Fuel and air metering faults can cause poor running and higher fuel use. If the fault is real, it may worsen and cost more to repair later. Safety risk cannot be judged without more data.",
+ "quick_checks": "No recommended checks list was produced for this scan. The step that would settle it is having a shop with GMC service information read the exact meaning of P129F. That shop should also capture live data with a scan tool.",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's meaning is unverified and needs manufacturer service information to read. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so no safety level was assigned. Have the code read soon, and stop driving if it runs badly.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs the code's exact meaning and a diagnosis first. Ask a shop for a quote after reading the code with manufacturer information.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the accessory sport bar high-mounted brake light, daytime running lights not deactivating, transmission control valve failure on diesel engines, front grille deflector attachments fracturing, and connecting rod and crankshaft defects on the 6.2L V8 gas engine.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of limp mode (reduced power), an engine replaced at 7214 miles then again at 39057 miles, a 6.2 engine ticking loudly and consuming oil before a new engine, a front grill deflector breaking the wiper, and the truck failing to accelerate with shudder and hard shifts.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-061",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2022-GMC-Sierra_1500-SLT-GAZ-51601_cc2400_032_GAZ.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P129F",
+   "description": "Manufacturer-specific powertrain code, structurally in the fuel and air metering (injector circuit) group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering (injector circuit)",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P129F. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P129F"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 110
+}

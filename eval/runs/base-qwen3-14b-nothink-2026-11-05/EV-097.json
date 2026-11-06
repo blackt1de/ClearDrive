@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0505"
+ ],
+ "vehicle": "2018 Volkswagen GOLF GTI",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2018 Volkswagen GOLF GTI is showing code P0505. This code means the engine's idle air control system is not working properly, which can affect how the engine runs when it's not moving. The engine speed is 720 RPM, and the vehicle is not moving, which is normal for idle. The engine is at operating temperature (195\u00b0F), and the engine load is 22%. There is no information about the vehicle's mileage. This code does not currently make driving unsafe.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The engine may idle roughly or unevenly. - This can happen if the idle air control system is not working correctly.\n2. The engine may stall when stopped. - This can occur if the air flow to the engine is not properly controlled.\n3. The check engine light may be on. - This is a standard warning that a problem has been detected.\n4. The engine may run less smoothly than usual. - This can happen if the air flow is not properly managed.",
+ "if_ignored": "If you ignore this, the engine may not idle smoothly, and it could potentially stall when stopped. Over time, the issue could worsen, making the engine harder to start or run. This could lead to more expensive repairs later. There are no immediate safety concerns, but it is not advisable to leave the issue unresolved for a long time.",
+ "quick_checks": "- Check the idle air control valve for dirt or blockage.\n- Inspect the wiring and connections to the idle air control system for damage or looseness.\n- Look for any signs of vacuum leaks around the intake manifold.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves engine components that require specialized tools and knowledge to diagnose and fix properly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic look at it soon to prevent the issue from getting worse.",
+ "repair_cost": "Parts: $100 - $300\nLabor: $150 - $400\nTotal at independent shop: $250 - $700\nTotal at dealer: $350 - $1000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the engine (Volkswagen Wastegate Turbo Failure), structure (gear shift cover trim peeling), fuel/propulsion system (gas tank filling issues and fuel leaks), and steering (peeling trim on the steering wheel). This information was retrieved from the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-097",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12601%2F2018-Volkswagen-Golf%2520GTI-front_12601_032_1830x823_K8K8_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0505",
+   "description": "Idle Air Control System Malfunction",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0505. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0505"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 279
+}

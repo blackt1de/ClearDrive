@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0236"
+ ],
+ "vehicle": "2015 Ford ESCAPE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2015 Ford ESCAPE is showing code P0236. This code means the car's computer is seeing a problem with the boost sensor in the turbocharger or supercharger, which is used to measure how much air is being forced into the engine. The vehicle\u2019s own readings could not be checked because the data like engine speed, coolant temperature, and others was not available. This means the problem cannot be fully understood without more information from the car. It is not clear yet if this is a serious issue, but more checks are needed to find out.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This happens when the car's computer detects a problem.\n2. The car may feel less powerful - This can happen if the turbocharger or sensor is not working correctly.\n3. The car may use more fuel - A faulty sensor can cause the engine to run inefficiently.\n4. A strange noise from the engine area - This could be a sign of a problem with the turbocharger or related parts.",
+ "if_ignored": "- In the next few days or weeks, the car may feel less powerful or have trouble starting.\n- Long-term, the engine could be damaged if the problem is not fixed, which would be more expensive to repair.\n- There may be no direct safety risk, but it could affect how well the car performs and how much fuel it uses.",
+ "quick_checks": "- Check if the turbocharger or sensor is visibly damaged.\n- Look for any leaks around the turbocharger or intake system.\n- Inspect the wiring and connections to the boost sensor for damage or looseness.\n- Have a mechanic use a diagnostic tool to read more data from the car\u2019s computer.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and knowledge to diagnose and fix the turbocharger or sensor issue. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's best to have a mechanic check it soon to avoid more expensive repairs later.",
+ "repair_cost": "Parts: $200 - $600\nLabor: $150 - $400\nTotal at independent shop: $350 - $1000\nTotal at dealer: $450 - $1200 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2015 Ford Escape have reported issues with the rear-view camera being distorted, blank, or showing a message that it is unavailable. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-038",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10228%2F2015-Ford-Escape-front_10228_032_1818x878_UG_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0236",
+   "description": "Turbocharger/Supercharger Boost Sensor 'A' Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0236. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0236"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 220
+}

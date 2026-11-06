@@ -1,0 +1,135 @@
+{
+ "codes": [
+  "P0304",
+  "P0351"
+ ],
+ "vehicle": "2019 Nissan ALTIMA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "STOP",
+ "safety_meaning": "High Urgency - Immediate Attention Required",
+ "safety_description": "Continuing to drive could cause permanent damage to your engine, transmission, or other major components. This could turn a $500 repair into a $5,000+ repair.",
+ "safety_action": "Go to a mechanic immediately or have vehicle towed",
+ "dont_panic": "Your 2019 Nissan ALTIMA is showing code P0304, which means cylinder 4 is not firing properly, causing the engine to misfire. The engine was running at 2400 RPM and 45% load with coolant at 195\u00b0F, which is fully warm. The misfire could damage the catalytic converter if not fixed. This is serious because unburned fuel from the misfire can overheat the converter, leading to expensive repairs. The vehicle is not reporting mileage, so we cannot see how long this has been happening.",
+ "likely_causes": "1. The misfire is confined to one cylinder (P0304), which points at a component specific to that cylinder rather than anything shared by the whole engine. The evidence is that the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F.",
+ "symptoms": "1. Rough idling or hesitation when accelerating - The misfire makes the engine run unevenly.\n2. A check engine light on the dashboard - The car's computer detects the misfire and turns on the light.\n3. Increased fuel consumption - The engine is not burning fuel efficiently.\n4. Unusual engine noise - You may hear a knocking or pinging sound from the engine.",
+ "if_ignored": "- In the next few days or weeks, the catalytic converter could be damaged, which would require a costly replacement.\n- Long-term, the engine may suffer more damage, leading to even more expensive repairs.\n- The cost could go from a few hundred dollars to over $2000 if the catalytic converter is ruined.\n- There is a safety risk if the misfire causes the engine to fail while driving.",
+ "quick_checks": "- Swap the ignition coil for P0304 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault\n- Inspect that cylinder's spark plug\n- Compare fuel injector operation against the other cylinders",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to test ignition coils, inspect spark plugs, and check fuel injectors. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary. This is a serious issue that needs immediate attention to prevent further damage.",
+ "repair_cost": "- Parts: $100 - $300 (depending on whether the coil, spark plug, or fuel injector is faulty)\n- Labor: $150 - $300 (at an independent shop)\n- Total at independent shop: $250 - $600\n- Total at dealer: $350 - $900 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2019 Nissan Altima have reported issues with the heated seat causing burns, the backup camera malfunctioning, the active grille shutter failing, and the engine seizing due to internal failure. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-076",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13157%2F2019-Nissan-Altima-front_13157_032_1815x722_KAD_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0304",
+   "description": "Cylinder 4 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0351",
+   "description": "Ignition Coil 'A' Primary/Secondary Circuit Malfunction",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "misfire_triage",
+   "conclusion": "The misfire is confined to one cylinder (P0304), which points at a component specific to that cylinder rather than anything shared by the whole engine.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Swap the ignition coil for P0304 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+    "Inspect that cylinder's spark plug",
+    "Compare fuel injector operation against the other cylinders"
+   ],
+   "evidence": [
+    {
+     "pointer": "freeze_frames[P0304]",
+     "restatement": "the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0351. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Swap the ignition coil for P0304 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+  "Inspect that cylinder's spark plug",
+  "Compare fuel injector operation against the other cylinders"
+ ],
+ "safety": {
+  "verdict": "stop_driving",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0304) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0304, P0351"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "The misfire occurred while the engine was working hard or fully warm. Raw fuel entering a hot catalytic converter overheats and destroys it, which turns an ignition repair into a converter replacement (heuristic).",
+    "raises_to": "stop_driving",
+    "evidence": [
+     {
+      "pointer": "freeze_frames[P0304].coolant_temp_f",
+      "restatement": "the misfire was recorded with coolant at 195\u00b0F, i.e. at operating temperature (threshold 180\u00b0F, heuristic)"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 258
+}

@@ -1,0 +1,111 @@
+{
+ "codes": [
+  "P0016",
+  "P0017"
+ ],
+ "vehicle": "2012 Chevrolet TRAVERSE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2012 Chevrolet TRAVERSE is showing code P0016. This code means the engine\u2019s crankshaft and camshaft are out of sync, which can affect how the engine runs. The vehicle\u2019s own readings (like RPM, coolant temperature, or engine load) are unavailable, so we can\u2019t see how the engine is behaving in real time. These codes are not yet fully understood by the diagnostic system, and no live data was captured to help pinpoint the issue. The problem might be minor or serious, but we can\u2019t tell without more checks.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine misfires or rough idling \u2013 The timing between the crankshaft and camshaft is off, causing uneven combustion.\n2. Difficulty starting the engine \u2013 A timing issue can prevent the engine from firing properly.\n3. Reduced power or acceleration \u2013 Poor synchronization can lower engine efficiency.\n4. Illuminated check engine light \u2013 This is the primary indicator of the problem.",
+ "if_ignored": "The engine could misfire or stall unexpectedly, which might cause damage over time. Long-term, the timing issue could lead to severe engine wear or failure, which would be expensive to repair. There\u2019s no direct safety risk from these codes alone, but ignoring them could create a more urgent problem later.",
+ "quick_checks": "- Have a mechanic inspect the timing belt or chain for wear or damage.\n- Check the camshaft and crankshaft position sensors for faults.\n- Use a diagnostic tool to retrieve freeze frame data or Mode 06 information if available.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves engine timing components that require specialized tools and expertise. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2013 don\u2019t drive more than necessary. These codes need immediate attention to avoid potential engine damage.",
+ "repair_cost": "Parts: $200 - $600 (depending on whether the timing belt/chain or sensors are faulty)\nLabor: $300 - $800 (complex repairs may take longer)\nTotal at independent shop: $500 - $1,400\nTotal at dealer: $600 - $1,800 (higher labor rates)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle reported issues like swaying, rattling noises, electrical fires, and problems with the shifter. These complaints came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-031",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2012-Chevrolet-Traverse-LS-58U-7558_cc2400_032_58U.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0016",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0017",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0016, P0017. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0016, P0017"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 346
+}

@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2445"
+ ],
+ "vehicle": "2018 Toyota TUNDRA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2018 Toyota TUNDRA is showing code P2445. This code is part of the auxiliary emission controls group, but its exact meaning is not verified here. The vehicle\u2019s own data (like engine speed, coolant temperature, or fuel trims) is unavailable, so we can\u2019t pinpoint the issue. The scan only captured the trouble code, and no live data or freeze frame was recorded. This means we don\u2019t have enough details to know if the problem is urgent or minor.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine stalling while driving (as reported by another owner) - This could be related to fuel delivery or electrical issues.\n2. Unusual smells or smoke from the tailpipe - A sign of emission system problems.\n3. Warning lights on the dashboard - The check engine light or other indicators may stay on.\n4. Reduced engine performance - The vehicle might feel less responsive or have trouble accelerating.",
+ "if_ignored": "Without more data, it\u2019s hard to say exactly what could happen, but unresolved emission system issues might lead to failed emissions tests, decreased fuel efficiency, or more serious mechanical problems over time. There\u2019s no immediate safety risk from the code itself, but ignoring it could cost more to fix later.",
+ "quick_checks": "- Look for visible leaks under the vehicle (oil, coolant, or fuel).\n- Check if the check engine light stays on or flashes.\n- Listen for unusual noises from the engine or exhaust.\n- Note if the engine stalls unexpectedly while driving.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves diagnostic systems and components that require specialized tools and knowledge. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. While it\u2019s not an immediate safety hazard, resolving it sooner could prevent further issues.",
+ "repair_cost": "Parts: $0 - $500 (depends on the specific component involved).\nLabor: $100 - $300 (at an independent shop).\nTotal at independent shop: $100 - $800.\nTotal at dealer: $150 - $1,200 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database:\n1. Power steering rack and pinion leaks (not covered by a recall for this VIN).\n2. Front upper grille hood scoop detaching during highway speeds.\n3. Airbag system issues with no prior crash.\n4. Upper grille trim assembly failure due to mounting clip issues.\n5. Engine stalling while driving, hard to restart.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-044",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12277%2F2018-Toyota-Tundra%2520CrewMax-front_12277_032_1861x822_8T0_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2445",
+   "description": "Standardized powertrain code, in the auxiliary emission controls group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2445. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2445"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 359
+}

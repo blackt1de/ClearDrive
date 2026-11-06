@@ -1,0 +1,128 @@
+{
+ "codes": [
+  "P0102",
+  "P0171"
+ ],
+ "vehicle": "2003 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2003 Honda PILOT is showing code P0102. This means the mass airflow sensor is sending a signal that is lower than expected, which can affect how the engine mixes fuel and air. The engine is running lean (too much air, not enough fuel) across all driving conditions, which suggests a problem with fuel delivery or the airflow sensor. The engine is at operating temperature, and the fuel trim adjustments are both positive, meaning the engine is adding more fuel to compensate. No other measurements were available to check for other issues.",
+ "likely_causes": "1. The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases). Evidence: total fuel trim at idle is +15.0% on bank 1, total fuel trim under load is +17.0% on bank 1.",
+ "symptoms": "1. The engine may feel sluggish or less powerful than usual \u2013 because it's not getting the right mix of fuel and air.\n2. The check engine light may be on \u2013 because the computer detected the lean condition.\n3. The car may use more fuel than normal \u2013 because it's adding extra fuel to compensate.\n4. The car may hesitate or stumble under acceleration \u2013 because the fuel-air mixture is not balanced.",
+ "if_ignored": "In the next few days or weeks, the engine may continue to run inefficiently, which can lead to higher fuel costs. Over time, the problem could worsen, possibly causing damage to the engine or other components. The cost of repairs could increase if the issue is not addressed early. There is no immediate safety risk, but ignoring the problem may lead to more expensive repairs later.",
+ "quick_checks": "- Check fuel pressure against specification \u2013 this can be done with a fuel pressure gauge, or a mechanic can do it.\n- Inspect the mass airflow sensor for contamination \u2013 look for dirt or debris on the sensor, or have a mechanic check it.\n- Check the fuel filter service history \u2013 if the fuel filter hasn't been replaced in a long time, it may be clogged.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to check fuel pressure and inspect the mass airflow sensor, which may need professional equipment or expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic check the fuel pressure and the mass airflow sensor as soon as possible.",
+ "repair_cost": "Parts: $100 - $300 (for a new mass airflow sensor or fuel filter).\nLabor: $100 - $200 (for a mechanic to check and replace parts).\nTotal at independent shop: $200 - $500.\nTotal at dealer: $250 - $600 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the odometer showing incorrect mileage, door actuators failing, transmission failure, difficulty shifting into gear, and random engine stalling. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-072",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Fimages%2F2003-honda-pilot-ex-120-69a9dc2055df1.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure against specification",
+    "Inspect the mass airflow sensor for contamination",
+    "Check the fuel filter service history"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +15.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +17.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Check fuel pressure against specification",
+  "Inspect the mass airflow sensor for contamination",
+  "Check the fuel filter service history"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102, P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 254
+}

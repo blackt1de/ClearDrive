@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P2135"
+ ],
+ "vehicle": "2010 Chevrolet MALIBU",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Chevrolet MALIBU is showing code P2135. This means the car's computer saw that the throttle position sensor (which reports how far the engine's air valve is open) and the pedal position sensor (which reports how far the accelerator is pressed) gave disagreeing voltage readings. This came from an NHTSA complaint narrative, so no live data was captured. No automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Reduced power - the computer may limit engine response to protect itself.\n3. Uneven acceleration - the two sensors disagree on how much the pedal is pressed.\n4. Hesitation when pressing the pedal - the computer may doubt the pedal reading.",
+ "if_ignored": "A disagreement between these sensors can make the car feel weak or unresponsive. Over time it may get worse and could cause sudden loss of power in traffic, which is a safety concern. We cannot say how much more expensive it could get without a confirmed cause.",
+ "quick_checks": "No recommended checks list was produced for this scan. A mechanic should read live data from both the throttle position sensor and the pedal position sensor with a scan tool, then inspect both sensors and their wiring.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and confirming it needs a scan tool that reads live sensor data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so we cannot give a safety level. Have a mechanic read live data soon.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed cause from a mechanic's diagnosis, then a quote from an independent shop or dealer.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for a driver frontal air bag inflator that may explode, wiring harness work at the BCM (body control module), replacement intermediate steering shafts, and transmission shift cable end tabs that may fracture.",
+ "owner_reports": "The NHTSA Complaints Database includes a mileage discrepancy, an ESC light with hard steering, a gear shift indicator showing drive when the car failed to move, no brake lights, and LIMP Mode with \"Service Traction\" that the dealer diagnosed as high resistance in the BCM harness.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-020",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2010_CHEVROLET_MALIBU_LTZ%2520SEDAN%25204D_SILVER_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 69
+}

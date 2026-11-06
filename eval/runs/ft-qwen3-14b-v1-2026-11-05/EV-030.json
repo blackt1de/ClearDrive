@@ -1,0 +1,103 @@
+{
+ "codes": [
+  "P144A"
+ ],
+ "vehicle": "2013 Ford FOCUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2013 Ford FOCUS is showing code P144A. This is a manufacturer-specific code (one whose meaning Ford defines) in the auxiliary emission controls group (parts that manage exhaust gases). Its exact meaning has not been verified for this make. This scan came from an NHTSA complaint, so only the code is known. No live data (readings taken while the engine runs) was captured, and no automated analysis exists for this code yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the car's computer stored this code.\n2. Possibly nothing else - many emission faults cause no driving change.\n3. Rougher running or hesitation - possible if an emission part is misbehaving.\n4. Failed emissions test - the code relates to exhaust control.",
+ "if_ignored": "Because the code's meaning is unverified, we cannot say how serious this is. An emission fault left alone can worsen and cause a failed inspection. A safety risk could not be judged because no live data was captured.",
+ "quick_checks": "No recommended checks list was produced for this code. A shop with Ford service information should read P144A exactly. Ask them to capture live data and freeze frame (a snapshot of conditions when the code set).",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's meaning must first be read with manufacturer service information, and no cause has been identified. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have a shop read the code before deciding how much to drive.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs the code's exact meaning from a shop with Ford service information, plus a confirmed cause.",
+ "known_issues": "ClearDrive local KB (not engine-specific): the PowerShift dual-clutch automatic transmission has major reliability issues - shuddering, slipping and failure are common. Manual transmission models are fine. NHTSA Recalls Database: Canister Purge Valve recalls with Powertrain Control Module reprogramming.",
+ "owner_reports": "NHTSA Complaints Database: owners report transmission failure with loss of motive power, a failed Canister Purge Valve (Safety Recall 26S40) and wiring damage, throttle wiring corrosion with loss of power, a Powertrain Control Module reprogramming recall, and a hatchback latch recall.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-030",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8399%2F2013-Ford-Focus-front_8399_032_2400x1800_YZ_nologo.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P144A",
+   "description": "Manufacturer-specific powertrain code, structurally in the auxiliary emission controls group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P144A. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P144A"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 79
+}

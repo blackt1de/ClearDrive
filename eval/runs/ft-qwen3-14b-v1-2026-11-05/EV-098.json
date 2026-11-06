@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0562"
+ ],
+ "vehicle": "2002 Audi S4",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2002 Audi S4 is showing code P0562. This code means the car's computers saw too low a voltage in the electrical system (the voltage that runs everything in the car). This scan's computed values showed these readings at idle: engine speed 720 RPM, coolant temperature 195 F, engine load 22.0%. No automated analysis exists yet for P0562, so this scan did not narrow the cause. This code is not an immediate danger, but it needs checking.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Dim or flickering lights - low voltage can starve electrical parts.\n3. Slow starting or hard starting - the starter motor needs good voltage.\n4. Rough running or stalling - the engine computer works poorly on low voltage.",
+ "if_ignored": "Low voltage can get worse over time. Over the coming weeks you may see more electrical problems, and the car could stall or refuse to start. A stall in traffic is a safety risk. How much more it could cost cannot be estimated without a confirmed cause.",
+ "quick_checks": "This scan produced no list of recommended checks for this code. To settle it, a mechanic should measure the battery voltage and the charging voltage with a meter. They should also look for loose or corroded battery terminals and check the charging system.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs electrical testing equipment. A professional mechanic should handle this.",
+ "urgency": "This can wait a while, but have a mechanic check it soon. Go sooner if lights dim or the car stalls.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed cause from a mechanic's diagnosis, plus parts and labour quotes for that repair.",
+ "known_issues": "The NHTSA Recalls Database lists a recall for certain 2000-2002 A4 and S4 vehicles with Non-Azide Driver Air Bag Inflators (NADI) that may absorb moisture. Dealers replace the driver frontal airbag inflator free of charge.",
+ "owner_reports": "The NHTSA Complaints Database has several complaints about the instrument panel display on the 2002 Audi S4. Owners describe it failing to light, showing missing or faded pixels, or showing lines. One mentions an odor similar to electrical smoke. Several say they have not yet taken the car to a dealer.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-098",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.edmunds.com%2Fassets%2Fm2%2Ffor-sale%2Fb8-WAUXD68D41A072860%2Fimg-1-600x400.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0562",
+   "description": "System Voltage Low",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0562. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0562"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 147
+}

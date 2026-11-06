@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P1604"
+ ],
+ "vehicle": "2020 Subaru CROSSTREK",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2020 Subaru CROSSTREK is showing code P1604. This is a manufacturer-specific code (one defined by Subaru, not the industry standard), and its exact meaning has not been verified for this make. The code's group is the computer output circuit or control module (the car's computers), so it likely concerns a signal these computers send. This scan came from a complaint narrative, so no live readings were captured, and no automated analysis exists yet for P1604.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Hesitation or stalling when starting - possible if startability is involved.\n3. Rough or uneven running - a fault in an output circuit can affect parts.\n4. Possibly nothing else - some codes set without obvious symptoms.",
+ "if_ignored": "The specific fault is not yet known, so we cannot predict exactly what happens next. A fault in a computer output circuit can affect parts that rely on that signal, and a problem left alone can worsen and cost more to fix. Stalling in traffic would be a safety concern.",
+ "quick_checks": "No recommended checks list was produced for this scan. The step that would settle it is to have a shop with manufacturer service information read the exact meaning of P1604 on your car. Note any stalling or starting trouble to tell them.",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's exact meaning must first be read with manufacturer service information, and output circuit faults need diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "This scan could not measure enough to judge urgency, so no safety level was assigned. Get the code read soon, and stop driving if it stalls.",
+ "repair_cost": "Cost figures were not available for this vehicle. A shop would need to identify the exact fault before quoting. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Complaints Database entry refers to Subaru Safety Recall WRE-21 (NHTSA Campaign 21V825000). It covers 2018\u20132019 models and describes a shorted Cylinder 3 ignition coil that physically melted. The complaint owner's Crosstrek was not covered by this recall.",
+ "owner_reports": "The NHTSA Complaints Database lists one owner complaint. It describes a sudden loss of motive power and a stall caused by a blown ignition fuse, with P1604 (Startability Malfunction) stored. The inspection confirmed the Cylinder 3 ignition coil had shorted and melted.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-058",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13994%2F2020-Subaru-Crosstrek-front_13994_032_1850x864_J8U_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P1604",
+   "description": "Manufacturer-specific powertrain code, structurally in the computer output circuit or control module group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "computer output circuit or control module",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P1604. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P1604"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 107
+}

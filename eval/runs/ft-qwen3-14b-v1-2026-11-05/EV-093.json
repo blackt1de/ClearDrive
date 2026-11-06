@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2019 Subaru FORESTER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2019 Subaru FORESTER is showing code P0335. This means the engine computer found a problem in the circuit of the crankshaft position sensor (a part that tracks how fast the engine is turning). The scan recorded engine speed 720 RPM, coolant temperature 195 F, and at operating temperature. No automated analysis exists yet for this code, so the cause was not narrowed down. It is not an emergency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Hard or slow starting - the computer needs this sensor signal.\n3. Stalling or rough running - the signal may drop out.\n4. Less power or worse fuel economy - the computer may use backup settings.",
+ "if_ignored": "A faulty signal can cause stalling or a no-start, which is a safety concern in traffic. Over time, a car that stalls could leave you stranded. We cannot say how costs might grow because the cause is not yet known.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should read the crankshaft position sensor signal with a scan tool and inspect its wiring and connector.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed, and testing the sensor circuit needs diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "This can wait a while, but get it checked soon. If the engine stalls or starts poorly, stop driving and have it towed.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A quote needs the cause confirmed first. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering rear stabilizer bracket bolts that may loosen and detach (WRD-21), an aluminum Positive Crankcase Ventilation (PCV) valve that can separate, causing loss of power, and an EPS unit connector that may short circuit.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of wheel studs breaking or stripping, airbags not deploying in a collision, the vehicle accelerating independently with adaptive cruise control engaged, swerving when braking with a loose trailing arm, and Electric Power Steering (EPS) warning light activation with loss of steering assist.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-093",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12846%2F2019-Subaru-Forester-front_12846_032_1854x888_D4S_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 142
+}

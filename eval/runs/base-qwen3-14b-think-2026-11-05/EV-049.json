@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2020 Hyundai TUCSON",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2020 Hyundai TUCSON is showing code P0420. This means the catalytic converter is not working efficiently enough to meet emissions standards. The vehicle\u2019s own readings (like coolant temperature, engine speed, or fuel trims) were not available to confirm how bad the issue is. The code could be caused by a faulty converter, but without more data, it\u2019s unclear how serious the problem is. Other owners have reported similar codes linked to oil heating issues and emissions problems.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on dashboard - The vehicle\u2019s computer detects a problem with emissions.\n2. Smell of burning or metallic odor - Could indicate overheating or damage to the exhaust system.\n3. Reduced engine power - A failing converter can restrict exhaust flow.\n4. Increased fuel consumption - Poor converter efficiency may force the engine to work harder.",
+ "if_ignored": "In the short term, the check engine light may stay on, and emissions tests could fail. Long-term, the catalytic converter might fail completely, leading to expensive repairs. If oil heating issues are present (as reported by other owners), there could be a risk of fire from damaged exhaust components.",
+ "quick_checks": "- Have a mechanic check the catalytic converter with a scan tool (Mode 06) to see its efficiency.\n- Inspect the exhaust system for oil leaks or signs of overheating.\n- Check for recalls related to the brake system (NHTSA recall for HECU corrosion).",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to test the catalytic converter and access the exhaust system, which involves high heat and complex components. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The issue could worsen if left unaddressed, but it\u2019s not urgent enough to stop driving immediately.",
+ "repair_cost": "Parts: $500 - $1,000 (catalytic converter replacement).\nLabor: $300 - $600 (depending on shop).\nTotal at independent shop: $800 - $1,600.\nTotal at dealer: $1,000 - $2,000 (30-50% higher than independent shops).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA complaints:\n1. Oil heating issues causing exhaust system damage and check engine lights.\n2. A dealer update (9C2 Theta 2) linked to sputtering and tailpipe noise, though the dealer deemed it \u201cnormal.\u201d",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-049",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13599%2F2020-Hyundai-Tucson-front_13599_032_2400x1800_TW3.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "catalyst_assessment",
+   "reason": "On-board monitor results for the catalyst were not available, so how close the converter is to its limit could not be measured \u2014 that is the difference between a marginal reading and a failed converter: mode06 was not captured",
+   "missing": [
+    "Mode 06 catalyst monitor test result"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0420"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 364
+}

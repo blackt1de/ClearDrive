@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0607"
+ ],
+ "vehicle": "2006 Toyota MATRIX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2006 Toyota MATRIX is showing code P0607. This code means there is a problem with the engine control module, which is the computer that runs the engine. The vehicle did not report any live data like engine speed, coolant temperature, or vehicle speed, which makes it hard to know exactly what is wrong. The code was not narrowed down by the scan, and no live data or other diagnostic information was captured. This means we can't be sure what is causing the problem yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This happens when the car's computer detects a problem.\n2. The car might not run smoothly - This can happen if the engine control module is not working correctly.\n3. The car might stall or have trouble starting - This can happen if the engine control module is not sending the right signals.\n4. The car might not respond well to acceleration - This can happen if the engine control module is not working properly.",
+ "if_ignored": "If you ignore this, the car might continue to have trouble running smoothly, and it might get harder to start or even stall. Over time, the problem could get worse and lead to more expensive repairs. It might also affect the car's performance and fuel efficiency. There are no immediate safety concerns, but it's best to have it checked to avoid more problems.",
+ "quick_checks": "- Check for any visible damage or loose connections to the engine control module.\n- Ensure the battery is fully charged and the terminals are clean.\n- Look for any signs of corrosion or damage to the wiring harness connected to the engine control module.\n- Have a professional mechanic use a diagnostic scanner to check for more detailed information about the code.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the engine control module, which requires special tools and expertise to diagnose and replace. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic check it out as soon as possible to avoid more serious issues.",
+ "repair_cost": "Parts: $500 - $1000\nLabor: $200 - $400\nTotal at independent shop: $700 - $1400\nTotal at dealer: $800 - $1600 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners have reported issues with air bags, rusted suspension parts, and problems with the electrical system and air bag sensors. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-009",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fi.redd.it%2F8o072yhi8ejb1.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0607",
+   "description": "Control Module Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "computer_output",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0607. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0607"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 191
+}

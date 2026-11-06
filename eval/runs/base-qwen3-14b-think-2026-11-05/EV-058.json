@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P1604"
+ ],
+ "vehicle": "2020 Subaru CROSSTREK",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2020 Subaru CROSSTREK is showing code P1604. This code means there\u2019s a problem with the vehicle\u2019s computer system related to starting or running the engine. The vehicle\u2019s own measurements, like engine speed, coolant temperature, and mileage, are not available, so we can\u2019t see real-time data. A past complaint reported a blown ignition fuse and a melted ignition coil in Cylinder 3, which caused the engine to stall. However, the recall covering this issue only applies to 2018\u20132019 models, not yours.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Sudden loss of power or stalling \u2013 The engine may stop working unexpectedly.\n2. Check engine light on \u2013 The vehicle\u2019s computer detects a problem.\n3. Burning smell \u2013 If the ignition coil melted, you might notice a smell of burning plastic or wires.\n4. Electrical issues \u2013 Fuses or wiring related to the ignition system could fail.",
+ "if_ignored": "- In the next few days/weeks, the engine could stall again, risking being stranded.\n- Long-term, repeated electrical failures might damage other components or increase fire risk.\n- Repairs could become more expensive if the problem worsens.\n- Safety concerns exist if the ignition coil continues to overheat.",
+ "quick_checks": "- Check for visible damage to the ignition coil (look for melting or burning).\n- Inspect the ignition fuse in the vehicle\u2019s fuse box.\n- Look for signs of burning or melting near the engine.\n- If you lack tools or knowledge, take the vehicle to a mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to diagnose and replace the ignition coil safely. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2013 don\u2019t drive more than necessary. The issue could pose a fire risk or cause the engine to fail unexpectedly.",
+ "repair_cost": "- Parts: $200\u2013$400 (ignition coil, fuse, or related components).\n- Labor: $200\u2013$400 (at an independent shop).\n- Total at independent shop: $400\u2013$800.\n- Total at dealer: $500\u2013$1,000 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "A complaint from the NHTSA Complaints Database (api.nhtsa.gov) reports a 2020 Subaru Crosstrek experiencing a blown ignition fuse and melted ignition coil, leading to a stall and code P1604.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-058",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13994%2F2020-Subaru-Crosstrek-front_13994_032_1850x864_J8U_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P1604",
+   "description": "Manufacturer-specific powertrain code, structurally in the computer output circuit or control module group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "computer output circuit or control module",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P1604. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P1604"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 373
+}

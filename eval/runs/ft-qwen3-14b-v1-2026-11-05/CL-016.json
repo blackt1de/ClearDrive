@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2011 GMC SIERRA 2500",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your scan found no trouble codes, so your truck's computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes normal air without a turbocharger or supercharger), which keeps it simpler to maintain. Because it depends on drawing in clean air, have the engine air filter checked at each service. Keep up with routine servicing and scan again if a warning light appears.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls:\n- front passenger air bag inflator modules, with dealers replacing them free of charge\n- a fire extinguisher that may become clogged\n- a trailer harness that may cause the melting of fusible links on trucks with an auxiliary battery, fixed by replacing the jumper harness\n\nThe NHTSA Complaints Database lists:\n- 3 power train complaints, one describing a Transmission Control Module (the module that runs the transmission) that was defective\n- 2 structure complaints\n- 2 electrical system complaints about remote hacking\n- 1 dashboard cracking complaint",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-016",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nfiempire.com%2Fimagetag%2F436%2Fmain%2Fl%2FUsed-2011-GMC-Sierra-2500-HD-Crew-Cab-Denali-Pickup-4D-6-12-ft-1681507346.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 167
+}

@@ -1,0 +1,130 @@
+{
+ "codes": [
+  "P0172",
+  "P0303"
+ ],
+ "vehicle": "2017 Honda CR-V",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2017 Honda CR-V is showing code P0172 (System Too Rich, Bank 1) and code P0303 (Cylinder 3 Misfire Detected). Code P0172 means the engine is getting too much fuel, which can harm the catalytic converter. Code P0303 means that cylinder 3 is not firing properly, which can cause rough running or loss of power. The vehicle did not provide enough data to tell exactly what is wrong, such as engine speed or fuel trim readings. However, the misfire code is a concern because it could lead to more serious problems if not fixed.",
+ "likely_causes": "1. A faulty fuel injector (could be leaking or not working properly)\n2. A malfunctioning oxygen sensor (which controls the fuel mixture)\n3. A vacuum leak (which can cause the engine to run too rich)",
+ "symptoms": "1. The engine may run roughly or hesitate when accelerating\n2. You may notice a decrease in fuel efficiency\n3. The check engine light may stay on or come back on after being reset\n4. The vehicle may feel less powerful when driving",
+ "if_ignored": "- In the next few days or weeks, the catalytic converter could be damaged, which is expensive to replace\n- Over time, the engine could suffer more serious damage from the misfire, such as internal wear or even engine failure\n- The cost of repairs could increase significantly if the problem worsens\n- There is a safety risk if the misfire causes the engine to stall while driving",
+ "quick_checks": "- Check for any visible fuel leaks or damaged fuel injectors (look under the hood)\n- Inspect the oxygen sensor for signs of damage or dirt\n- Look for any disconnected or damaged vacuum hoses under the hood",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex engine components, requires special diagnostic tools, and may require professional expertise to properly diagnose and fix. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. Don\u2019t drive more than necessary until it\u2019s checked.",
+ "repair_cost": "- Parts: $200 - $600 (depending on what is wrong)\n- Labor: $200 - $500 (depending on the shop)\n- Total at independent shop: $400 - $1100\n- Total at dealer: $500 - $1400 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of similar vehicles have reported issues such as cylinder head gasket failure, fuel injector failure, electronic power steering defects, and fuel supply pipe disconnection. These reports came from the NHTSA Complaints Database and NHTSA Recalls Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-050",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F11795%2F2017-Honda-CR-V-side_11795_001_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0172",
+   "description": "System Too Rich (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0303",
+   "description": "Cylinder 3 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0172) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0303) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0172, P0303"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0172, P0303"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 232
+}

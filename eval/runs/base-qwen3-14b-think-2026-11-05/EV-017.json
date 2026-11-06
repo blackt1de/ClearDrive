@@ -1,0 +1,122 @@
+{
+ "codes": [
+  "P2101",
+  "P2111",
+  "P2135"
+ ],
+ "vehicle": "2012 Ford TRANSIT CONNECT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2012 Ford TRANSIT CONNECT is showing code P2101 (Throttle Actuator Control Motor Circuit Range/Performance), P2111 (Standardized powertrain code), and P2135 (Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation). These codes suggest a problem with the throttle system or sensors that monitor accelerator pedal position. The vehicle\u2019s own readings (engine speed, coolant temperature, etc.) are unavailable, so the scan cannot confirm specifics. No live data or freeze frame was captured, which limits understanding. The issue is not immediately dangerous but needs investigation.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Hesitation or lag when accelerating \u2013 (the throttle system may not respond properly to pedal input).\n2. The check engine light staying on \u2013 (the vehicle\u2019s computer detected a fault).\n3. Unusual behavior when pressing the accelerator \u2013 (miscommunication between the pedal and throttle).\n4. The vehicle not reaching expected speeds \u2013 (throttle actuator or sensor malfunction).",
+ "if_ignored": "- In the next few days/weeks: The throttle system could worsen, leading to poor acceleration or stalling.\n- Long-term: Engine damage from improper air-fuel mixture, or increased risk of sudden throttle failure.\n- Cost: Repairs could become more expensive if the issue spreads to related systems.\n- Safety: If the throttle fails while driving, it could cause loss of control.",
+ "quick_checks": "- Have a mechanic inspect the throttle body and associated sensors for physical damage or loose connections.\n- Check wiring between the throttle pedal and engine control unit for fraying or corrosion.\n- Use a diagnostic tool to retrieve freeze frame data or Mode 06 information (not available in this scan).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves electrical systems and sensors that require specialized tools and expertise. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2013 don\u2019t drive more than necessary. These codes could indicate a system that needs urgent attention to avoid safety risks.",
+ "repair_cost": "- Parts: $200\u2013$500 (throttle actuator, sensors, or wiring).\n- Labor: $100\u2013$300 (dependent on shop).\n- Total at independent shop: $300\u2013$800.\n- Total at dealer: $400\u2013$1,200 (30\u201350% higher than independent shops).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA Complaints Database:\n1. Water entering through door seals caused seat belts to become damp.\n2. Fuel tank melting due to exhaust heat caused leaks.\n3. Defective seat belt buckle design risked injury.\n4. Windshield wiper arms failed (linked to recall 12V374000).\n5. Tires showed sidewall dips possibly from manufacturing defects.\nFrom NHTSA Recalls Database:\n- Windshield wiper arms may detach due to poor riveting (recall 12V374000).",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-017",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.kullanimkilavuzu.com.tr%2Fthumbs%2Fproducts%2Fl%2F54779-ford-transit-connect-2012.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2101",
+   "description": "Throttle Actuator Control Motor Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  },
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2101, P2111, P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2101, P2111, P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 332
+}

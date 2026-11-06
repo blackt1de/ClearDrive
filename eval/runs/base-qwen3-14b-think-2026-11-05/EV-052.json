@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P1500"
+ ],
+ "vehicle": "2014 Ford EXPEDITION",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2014 Ford EXPEDITION is showing code P1500. This code is related to the vehicle\u2019s speed control, idle control, or auxiliary inputs, but its exact meaning is not verified for this vehicle. The scan did not capture live data, freeze frame, or fuel trim information, which would help pinpoint the issue. No engine speed, coolant temperature, or other key measurements were available from the vehicle. The code itself does not confirm a serious problem, but without more data, it\u2019s unclear what is causing it.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Sudden downshifts at highway speeds, causing the engine RPM to spike and the vehicle to decelerate rapidly.\n2. The speedometer dropping to zero while the vehicle is still moving, with the \"miles to empty\" indicator showing zero.\n3. The vehicle shifting erratically between gears, sometimes getting stuck in first gear.\n4. The service engine light coming on, along with the tire indicator or other dashboard warnings.",
+ "if_ignored": "- In the short term, the transmission could fail unexpectedly, risking loss of control while driving.\n- Long-term, ignoring the issue could lead to costly repairs or major transmission damage.\n- The cost could rise significantly if the problem worsens, as repairs may require specialized tools or parts.\n- There is a safety risk if the vehicle\u2019s speed control or transmission fails while driving.",
+ "quick_checks": "- Verify if the vehicle has a known transmission defect (check NHTSA recall 26S28).\n- Inspect the transmission fluid for leaks or contamination.\n- Check for loose or damaged wiring near the speed sensor or transmission.\n- Confirm if the issue occurs consistently under specific driving conditions.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized diagnostic tools and expertise to interpret the P1500 code. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2014 don\u2019t drive more than necessary. The lack of data and the nature of the code suggest a potential safety risk that needs immediate attention.",
+ "repair_cost": "Parts: $0 - $500 (depends on the actual cause).\nLabor: $200 - $1,000 (varies by shop and complexity).\nTotal at independent shop: $200 - $1,500.\nTotal at dealer: $300 - $2,000 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database, other owners reported issues with the transmission (including sudden downshifts and gear problems), tire blisters, and a recall-related transmission defect (Safety Recall 26S28).",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-052",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9155%2F2014-Ford-Expedition-front_9155_032_1861x908_RR_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P1500",
+   "description": "Manufacturer-specific powertrain code, structurally in the vehicle speed control, idle control, and auxiliary inputs group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "vehicle speed control, idle control, and auxiliary inputs",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P1500. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P1500"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 367
+}

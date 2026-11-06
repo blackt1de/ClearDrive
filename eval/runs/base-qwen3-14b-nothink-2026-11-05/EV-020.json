@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P2135"
+ ],
+ "vehicle": "2010 Chevrolet MALIBU",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Chevrolet MALIBU is showing code P2135. This code means there's a problem with the throttle or gas pedal sensors, which tell the car's computer how much you're pressing the pedal. The car can't tell if the sensors are working properly together. The vehicle did not provide any live data or measurements, so we don't know how bad the problem is or what's causing it. It's not clear if this is a serious issue or just a sensor glitch.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on \u2013 This is the main sign that the car's computer has detected a problem.\n2. The car might not respond smoothly to the gas pedal \u2013 The sensors could be sending mixed signals to the engine.\n3. The car might hesitate or jerk when accelerating \u2013 This can happen if the sensors are not working correctly.\n4. The car might go into LIMP Mode \u2013 This is a safety feature that limits performance if a serious issue is detected.",
+ "if_ignored": "- In the next few days or weeks, the car might have trouble accelerating smoothly or might not respond to the gas pedal at all.\n- Long-term, the problem could cause more serious issues with the engine or transmission.\n- Repair costs could increase if the problem gets worse and requires more complex fixes.\n- There is a risk to safety if the car doesn't respond properly to the gas pedal, especially in traffic or on the highway.",
+ "quick_checks": "- Check the gas pedal for any physical damage or loose connections.\n- Look for any visible damage or wear on the throttle body or sensor wires.\n- Inspect the wiring harness for the throttle sensors for any signs of fraying or damage.\n- Have a professional mechanic use a diagnostic tool to read live data from the sensors and check for inconsistencies.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special diagnostic tools and expertise to read sensor data and interpret the results. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2013 don\u2019t drive more than necessary. This is a code that indicates a sensor problem, and without proper diagnosis, it could lead to more serious issues.",
+ "repair_cost": "- Parts: $200 - $500 (depending on the specific sensor or component that needs replacing)\n- Labor: $100 - $300 (depending on the shop and complexity of the repair)\n- Total at independent shop: $300 - $800\n- Total at dealer: $400 - $1,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the electrical system, including problems with the odometer, the ESC light, and the vehicle going into LIMP Mode. Some have also reported issues with the transmission and brake lights. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-020",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2010_CHEVROLET_MALIBU_LTZ%2520SEDAN%25204D_SILVER_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 202
+}

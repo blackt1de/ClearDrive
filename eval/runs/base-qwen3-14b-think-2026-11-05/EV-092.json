@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0340"
+ ],
+ "vehicle": "2007 Subaru OUTBACK",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2007 Subaru OUTBACK is showing code P0340. This means the camshaft position sensor (which tells the engine computer where the camshaft is) isn't sending the right signal. The engine is running at 720 RPM with coolant at 195\u00b0F, and the engine load is 22%. The vehicle is operating at normal temperature, but the code suggests a problem with the sensor or its wiring. No measurement crossed a safety threshold, so driving is not immediately risky.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2014 the engine may not sync properly with the camshaft.\n2. The check engine light staying on \u2014 the computer detected a fault.\n3. Decreased fuel efficiency \u2014 improper timing can waste fuel.\n4. Stalling at low speeds \u2014 if the sensor fails completely, the engine may misfire.",
+ "if_ignored": "The engine may misfire, reducing power and increasing emissions. Over time, the engine could suffer more damage, and repair costs might rise. However, there is no immediate safety risk.",
+ "quick_checks": "No specific quick checks are available for this code. A professional diagnosis is recommended.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic to diagnose the sensor and wiring.",
+ "repair_cost": "Parts: $100\u2013$200. Labor: $150\u2013$300. Total at independent shop: $250\u2013$500. Total at dealer: $350\u2013$600.",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners reported issues with airbags, brake lines, and CV boots, but these are not directly related to the P0340 code. The NHTSA recalls mention airbag inflators and electrical system issues, but no specific data links them to this code.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-092",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.groovecar.com%2Fmedia%2Fstock%2Fimages%2Fstills%2F2007%2Fsubaru%2Foutback%2Fawd-25i-basic-4dr-wagon-25l-f4-5m%2F2007-subaru-outback-awd-25i-basic-4dr-wagon-25l-f4-5m-090-croplarge.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0340",
+   "description": "Camshaft Position Sensor 'A' Circuit (Bank 1 or Single Sensor)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0340. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0340"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 407
+}

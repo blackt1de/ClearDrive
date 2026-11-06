@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0606"
+ ],
+ "vehicle": "2001 Volvo S60",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2001 Volvo S60 is showing code P0606. This code means there is a problem with the engine control module (ECM), which is the computer that controls the engine. The vehicle is running at idle with the engine speed at 720 RPM, the coolant temperature at 195 degrees Fahrenheit, and the engine load at 22%. The vehicle is not moving, and the engine is not under heavy load. The code does not immediately indicate a serious problem, but it needs to be checked.",
+ "likely_causes": "1. Faulty engine control module (ECM) \u2013 the computer that controls the engine may be malfunctioning.\n2. Wiring issues \u2013 damaged or loose wiring to the ECM could be causing the problem.\n3. Power supply issues \u2013 a problem with the voltage or power supply to the ECM.",
+ "symptoms": "1. The check engine light is on \u2013 this is a common sign that a trouble code has been stored.\n2. The engine may run roughly or hesitate \u2013 especially when the engine is cold or under load.\n3. The vehicle may have trouble starting \u2013 the ECM may not be sending the correct signals to start the engine.\n4. The engine may not perform as well as usual \u2013 you may notice a decrease in power or acceleration.",
+ "if_ignored": "In the next few days or weeks, the problem may get worse, leading to more serious engine issues. Long-term, the ECM could fail completely, which would make the engine unable to run properly. This could lead to expensive repairs and even engine damage. The cost of repairs could be much higher if the problem is not addressed early. There are no immediate safety concerns, but it is important to have the issue checked to prevent further problems.",
+ "quick_checks": "- Check the engine control module (ECM) for any visible damage or loose connections.\n- Inspect the wiring harness connected to the ECM for any signs of damage, corrosion, or loose connections.\n- Check the battery and its connections for proper voltage and tightness. If you are unsure, take the vehicle to a professional mechanic.\n- Use a diagnostic tool to check for any other trouble codes that may be related to the ECM.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves specialized tools and knowledge of automotive electronics. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It is important to have the issue checked by a qualified mechanic to prevent further problems.",
+ "repair_cost": "Parts: $500 - $1,000\nLabor: $200 - $400\nTotal at independent shop: $700 - $1,400\nTotal at dealer: $900 - $1,600",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the fuel system, including fuel leaks from the fuel pump and tank, and a strong gas smell inside the car. They also reported problems with the electrical system, such as the airbag warning light staying on and issues with the headlights. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-101",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F02q3%2F267342%2F2001-volvo-s60-t5-photo-6370-s-original.jpg%3Ffill%3D1%3A1%26resize%3D1200%3A%2A",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0606",
+   "description": "ECM/PCM Processor",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "computer_output",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0606. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0606"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 283
+}

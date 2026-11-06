@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0301"
+ ],
+ "vehicle": "2017 Hyundai ELANTRA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2017 Hyundai ELANTRA is showing code P0301. This means cylinder 1 (one of the chambers where fuel burns to make power) is misfiring, so its fuel is not burning properly. This scan came from an NHTSA complaint narrative, so only the code is known. No live data or freeze frame (a snapshot of conditions when the fault happened) was captured. It is not an emergency, but it needs attention.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Shaking or rough running at idle - one cylinder is not firing evenly.\n2. Hesitation when accelerating - the engine is down on power.\n3. Check engine light on or flashing - the computer detected the misfire.\n4. Worse fuel economy - unburned fuel is being wasted.",
+ "if_ignored": "Unburned fuel from a misfire reaches the catalytic converter (the exhaust part that cleans emissions). Over weeks, this can damage it and turn a smaller repair into a converter repair. A worsening misfire can also cause hesitation in traffic.",
+ "quick_checks": "No recommended checks list was provided for this scan. The checks that would settle it need a scan tool, so ask a mechanic to:\n1. Read the freeze frame for the misfire.\n2. Record live data while the engine runs.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs a scan tool to read the freeze frame and live data. A professional mechanic should handle this.",
+ "urgency": "Schedule service within 1-2 weeks. Short trips are fine until then.",
+ "repair_cost": "Cost figures were not available for this vehicle. A mechanic first needs to confirm the cause, then you can get quotes. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering a damaged Electronic Power Steering (EPS) connector, a driver's frontal air bag inflator end seal, and a brake booster that may fail, causing loss of power brake assist.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of engine internal failure with metallic debris in the oil and a loud knocking noise, multiple failed ignition coils, and sudden oil burn-through followed by engine failure.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-042",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F11080%2F2017-Hyundai-Elantra-front_11080_032_2400x1800_N4B_nologo.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0301",
+   "description": "Cylinder 1 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0301) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 91
+}

@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0012",
+  "P0017"
+ ],
+ "vehicle": "2016 Chevrolet EQUINOX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2016 Chevrolet EQUINOX is showing code P0012. The camshaft (the part that opens the engine's valves) is running later than the engine computer expects. It also shows P0017, meaning the camshaft and crankshaft (the rotating shaft) signals do not line up. These codes came from an NHTSA complaint narrative, so no live data was captured and no cause could be narrowed down. This is worth checking soon.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these timing codes.\n2. Rough or shaky idle - the valve timing is off target.\n3. Less power when accelerating - late camshaft timing reduces engine efficiency.\n4. Hard starting or stalling - the computer cannot line up engine timing.",
+ "if_ignored": "Timing problems can get worse. Over the coming weeks the engine may run roughly or lose power. Long term, a timing fault can lead to serious internal engine damage and a far costlier repair. The scan could not measure enough to judge how urgent this is.",
+ "quick_checks": "No recommended checks list was produced for this scan. A mechanic should use a scan tool to capture live data and freeze frame (a snapshot of conditions when the code set) and compare the camshaft and crankshaft signals.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and timing faults need diagnostic equipment to diagnose. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so no safety level was assigned. Have a mechanic diagnose it soon.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs the confirmed cause from a mechanic's diagnosis, plus parts and labour quotes from a shop.",
+ "known_issues": "ClearDrive local KB (not engine-specific): the 2.4L engine has known issues with timing chain wear and excessive oil consumption. GM issued extended warranty for some. NHTSA Recalls Database: recall 46600, certification labels may have incorrect tire/rim size and cold tire pressure information.",
+ "owner_reports": "NHTSA Complaints Database: one owner reports a broken timing chain guide causing catastrophic engine failure on the highway. Another reports excessive crankcase pressure with PCV service and oil leaks. Others report a blank display, a transmission slipping into gear, and wipers failing in heavy rain.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-051",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10689%2F2016-Chevrolet-Equinox-front_10689_032_2400x1800_G1W.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0012",
+   "description": "'A' Camshaft Position - Timing Over-Retarded (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0017",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0012, P0017. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0012, P0017"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 100
+}

@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2111"
+ ],
+ "vehicle": "2010 Ford FUSION",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Ford FUSION is showing code P2111. This code is part of the fuel and air metering group, but its exact meaning is not defined in our database \u2014 only its structure is known. The vehicle\u2019s own readings (like engine speed, coolant temperature, or mileage) are unavailable, so we cannot see what the engine or other systems are doing in real time. This limits our ability to diagnose the issue directly. The code could relate to a sensor, fuel delivery, or airflow problem, but without more data, we cannot be sure.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine hesitation or rough idling \u2014 (could signal a fuel or air metering issue)\n2. Check engine light staying on \u2014 (code P2111 is stored in the system)\n3. Reduced fuel efficiency \u2014 (if air or fuel delivery is disrupted)\n4. Stalling or difficulty starting \u2014 (if sensors are not providing accurate data)",
+ "if_ignored": "- In the next few days/weeks, the engine may run unevenly or misfire, making driving uncomfortable.\n- Long-term, unaddressed issues could damage the catalytic converter or other emission-related components, increasing repair costs.\n- If the code is linked to a failing sensor, it might cause the engine to run inefficiently, raising fuel costs.\n- Safety concerns are unclear due to missing data, but brake and steering issues reported by other owners suggest that unrelated systems could also be at risk.",
+ "quick_checks": "- Get a diagnostic scan with live data to see if other codes or sensor readings are present.\n- Check for visible leaks under the vehicle (fuel, coolant, or oil) that might indicate a related issue.\n- Inspect the air filter and fuel filter for clogs or damage.\n- If you have access to a scan tool, retrieve freeze frame data to see what conditions were present when the code was set.",
+ "diy_fix": "This repair is NOT recommended for DIY because (it requires specialized diagnostic tools and expertise to interpret sensor data accurately). A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. While the code may not be urgent, missing data means we cannot rule out serious issues.",
+ "repair_cost": "- Parts: $200 - $500 (sensor or component replacement)\n- Labor: $150 - $300 (depending on complexity)\n- Total at independent shop: $350 - $800\n- Total at dealer: $450 - $1,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database:\n- Brake issues (ABS pump failure, mushy brakes, brake fluid leaks).\n- Power steering faults (electronic power steering failure, \"Power Steering Fault\" warnings).\n- Airbag and inflator module recalls (though not directly linked to P2111).\n- Intermittent brake failures and ABS/Traction control warnings.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-019",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Frgbhalokits.com%2Fcdn%2Fshop%2Ffiles%2FFord-Fusion-Multicolor-Halo-Kit-2010-2012.png%3Fv%3D1753216827%26width%3D2048",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2111. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2111"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 334
+}

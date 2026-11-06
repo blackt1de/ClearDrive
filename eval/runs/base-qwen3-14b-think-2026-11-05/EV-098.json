@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0562"
+ ],
+ "vehicle": "2002 Audi S4",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2002 Audi S4 is showing code P0562. This code means the car\u2019s electrical system is getting less power than it needs, possibly from the battery or alternator. The engine is running at 720 RPM with no vehicle speed, coolant at 195\u00b0F, and engine load at 22%. The engine is at operating temperature, and the fuel trim differences between engine banks are small (3% and 2% respectively). No other measurements are missing except mileage. This is not an immediate safety risk but needs attention.",
+ "likely_causes": "1. Totaltrimbank1atidlepct = 3.0 (fuel mixture adjustment for bank 1).\n2. Totaltrimbank2atidlepct = 2.0 (fuel mixture adjustment for bank 2).\n3. Bankasymmetryatidlepct = 1.0 (difference in fuel mixture between banks).",
+ "symptoms": "1. Dim or flickering dashboard lights (electrical system struggling).\n2. Battery warning light on the dashboard (low voltage).\n3. Electrical components (like radio or AC) working intermittently.\n4. Slow cranking when starting the car (weak battery or alternator).",
+ "if_ignored": "- In the next few days/weeks: The battery might fail, leaving you stranded.\n- Long-term: The alternator could overheat or fail, causing more expensive repairs.\n- Cost could rise if the battery is old or the alternator is damaged.\n- No immediate safety risk, but sudden electrical failure is possible.",
+ "quick_checks": "1. Check battery voltage with a multimeter (should read 12.6V when off, 13.7\u201314.7V when running).\n2. Test alternator output (should be 13.7\u201314.7V when engine is running).\n3. Inspect battery terminals for corrosion or loose connections.\n4. Look for frayed or damaged wiring near the battery or alternator.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools (multimeter, load tester) and knowledge to safely test the alternator and battery. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t delay. Check the battery and alternator as soon as possible.",
+ "repair_cost": "- Parts: $100\u2013$300 (battery or alternator).\n- Labor: $100\u2013$200 (independent shop).\n- Total at independent shop: $200\u2013$500.\n- Total at dealer: $260\u2013$650 (30\u201350% higher).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA Complaints Database reports multiple issues with the instrument panel on 2002 Audi S4s, including flickering lights, faded pixels, and complete failure. These are separate from the P0562 code but indicate common electrical system problems in this model.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-098",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.edmunds.com%2Fassets%2Fm2%2Ffor-sale%2Fb8-WAUXD68D41A072860%2Fimg-1-600x400.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0562",
+   "description": "System Voltage Low",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0562. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0562"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 413
+}

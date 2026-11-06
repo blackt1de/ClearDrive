@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0441",
+  "P04F1"
+ ],
+ "vehicle": "2019 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2019 Honda PILOT is showing code P0441. This code means there is a problem with the evaporative emission control system, specifically with the flow of gas vapors during the purge process. The vehicle\u2019s own readings could not be measured, so we do not have enough data to know how serious the issue is. The other code, P04F1, is a standardized powertrain code, but we do not have its exact meaning. This means we cannot say for sure what is wrong, but it is not related to the engine failing completely or causing immediate danger.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - This happens when the vehicle\u2019s computer detects a problem.\n2. A smell of fuel - This could happen if there is a leak in the evaporative system.\n3. The engine may run less efficiently - This could cause a decrease in fuel economy or power.\n4. The vehicle may not pass an emissions test - This happens if the evaporative system is not working correctly.",
+ "if_ignored": "- In the next few days/weeks, the vehicle may continue to run normally but could fail an emissions test.\n- Long-term, the problem could worsen and lead to more expensive repairs.\n- The cost could increase if the issue causes damage to other parts of the system.\n- There is no immediate safety concern, but it is important to have the issue diagnosed to prevent further problems.",
+ "quick_checks": "- Check for any visible leaks in the evaporative system, such as the gas cap or hoses.\n- Ensure the gas cap is tightened properly.\n- Look for signs of fuel smell near the vehicle.\n- Have a professional mechanic scan the vehicle again with more detailed data.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the evaporative emission control system, which requires specialized tools and knowledge to diagnose and fix correctly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It is best to have a mechanic look at it as soon as possible to determine the exact cause and prevent further issues.",
+ "repair_cost": "- Parts: $100 - $500 (depending on what is faulty)\n- Labor: $100 - $300 (depending on the complexity of the repair)\n- Total at independent shop: $200 - $800\n- Total at dealer: $300 - $1,200 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2019 Honda PILOT have reported issues such as the vehicle going into limp mode, fuel-injector problems, a \"Transmission Temp Too Hot\" warning, and issues with the forward collision avoidance system. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-047",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13030%2F2019-Honda-Pilot-front_13030_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0441",
+   "description": "Evaporative Emission Control System Incorrect Purge Flow",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P04F1",
+   "description": "Standardized powertrain code, in the auxiliary emission controls group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0441, P04F1. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0441, P04F1"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 229
+}

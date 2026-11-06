@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2716"
+ ],
+ "vehicle": "2006 Toyota COROLLA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2006 Toyota COROLLA is showing code P2716. This code is related to the transmission but we don't know its exact meaning because it's not in our list of defined codes. The vehicle did not provide any live data, like engine speed or temperature, which would help understand the problem better. There is no information about what is wrong with the car, so we can't say for sure what the issue is.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The car may not shift gears smoothly or may hesitate when accelerating. - This can happen if the transmission is not working properly.\n2. The check engine light may stay on. - This is a common sign that the car's computer has detected a problem.\n3. The car may feel sluggish or have trouble maintaining speed. - This can be caused by issues with the transmission or engine.\n4. You might hear unusual noises from the transmission area. - This can happen if there is a mechanical issue inside the transmission.",
+ "if_ignored": "- In the next few days/weeks, the car might have trouble shifting gears, which could make driving uncomfortable or unsafe.\n- Long-term, ignoring the issue could lead to more serious damage to the transmission or engine, which would be more expensive to fix.\n- The cost could increase significantly if the problem worsens, and there could be safety concerns if the car's performance is affected.",
+ "quick_checks": "- Check if the transmission fluid is at the correct level and not contaminated. If you don't have the right tools, have a mechanic check it.\n- Look for any signs of leaks under the car, especially near the transmission.\n- Ensure the battery is fully charged and the connections are clean.\n- Try resetting the check engine light by disconnecting the battery for a few minutes.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the transmission, which requires special tools and expertise. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "Parts: $500 - $1500\nLabor: $300 - $1000\nTotal at independent shop: $800 - $2500\nTotal at dealer: $1000 - $3000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners have reported issues with the airbags not deploying properly, the airbag warning light staying on, and problems with the seat belts. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-011",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.sbacdn.com%2Fevoximageupload-blob%2Ftoyota%2Fcorolla%2F2006%2Fce%2Fexterior%2Fexterior_ce_sedan-3297_st0640_048.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2716",
+   "description": "Standardized powertrain code, in the transmission group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2716. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2716"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 193
+}

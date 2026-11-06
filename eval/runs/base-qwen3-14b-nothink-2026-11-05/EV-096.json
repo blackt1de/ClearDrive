@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0401"
+ ],
+ "vehicle": "2009 Volkswagen ROUTAN",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2009 Volkswagen ROUTAN is showing code P0401. This means the car's system is not getting enough exhaust gas to recirculate back into the engine, which can affect how the engine runs. The engine is at idle (720 RPM), and the coolant is warm (195\u00b0F), which is normal. The engine is not under heavy load (22% load), and the intake air is warm (82\u00b0F). The vehicle is not moving, and the engine is operating at its normal temperature. No specific cause for the code was found in the scan.",
+ "likely_causes": "",
+ "symptoms": "1. The engine may feel rough or hesitate when idling - This can happen if the exhaust gas recirculation (EGR) system is not working properly.\n2. The check engine light may stay on - This is the car's way of telling you there is a problem.\n3. The car may be harder to start - If the EGR system is not working, the engine might not start as smoothly.\n4. You may hear unusual noises from the engine - This can happen if the EGR valve is not opening or closing correctly.",
+ "if_ignored": "The problem may not get worse right away, but over time it could cause the engine to run less efficiently. This might lead to higher fuel use or more emissions. In the long run, it could cause more serious issues with the engine. The cost of fixing it could go up if other parts are affected. There are no immediate safety concerns, but it's best to get it checked to avoid more expensive repairs later.",
+ "quick_checks": "- Check the EGR valve for blockage or damage.\n- Inspect the EGR system hoses and connections for leaks or cracks.\n- Ensure the EGR valve is functioning properly by testing it with a scan tool.\n- Look for any signs of carbon buildup in the EGR system.\n- If these checks are not possible, take the car to a professional mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex engine systems that require special tools and expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have it checked by a mechanic soon to prevent potential issues from developing.",
+ "repair_cost": "Parts: $100 - $300\nLabor: $150 - $400\nTotal at independent shop: $250 - $700\nTotal at dealer: $350 - $1000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners have reported issues with the electrical system, including malfunctioning wiper blades, blinking dash lights, moving seats, and problems with the seatbelt and door locks. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-096",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff2%2F2009_Volkswagen_Routan_SE.jpg%2F1280px-2009_Volkswagen_Routan_SE.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Dthumbnail",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0401",
+   "description": "Exhaust Gas Recirculation Flow Insufficient Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0401. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0401"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 278
+}

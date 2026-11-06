@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P1500"
+ ],
+ "vehicle": "2014 Ford EXPEDITION",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2014 Ford EXPEDITION is showing code P1500. Ford sets the exact meaning of this code, and we have not verified it. Its structure suggests the speed control, idle control or auxiliary inputs group. This scan came from an NHTSA complaint narrative, so no live data (real-time sensor readings) was captured. No automated analysis exists yet for this code, so we cannot say how serious it is.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Unsteady idle or unusual cruise control - this code's group covers those.\n3. Nothing different at all - some stored codes cause no noticeable change.\n4. Rough or erratic gear changes - the group includes vehicle speed control.",
+ "if_ignored": "Because the code's exact meaning is unverified, we cannot predict what happens next. A fault in the speed control or idle control group can worsen and affect how the truck drives. A simple fix could become a bigger repair. Safety risk cannot be judged without more data.",
+ "quick_checks": "No recommended checks list was provided for this scan. The check that would settle it is to have a shop with Ford service information read P1500 exactly. They can then test the speed control, idle control and auxiliary inputs group. Until then, note when any symptoms happen.",
+ "diy_fix": "This repair is NOT recommended for DIY because the exact meaning of P1500 is not verified and reading it needs manufacturer service information. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Book a diagnostic visit soon, and stop driving if the truck behaves abnormally.",
+ "repair_cost": "No parts, labour or repair cost figures were available for this vehicle. A price needs the exact meaning of P1500, which a shop with Ford service information can determine.",
+ "known_issues": "The NHTSA complaints database includes an owner report of a transmission Lead Frame defect on the Triton 5.4. That owner paid $1842.00 to fix it, which they said was not covered by recall 26V237 or Safety Recall 26S28.",
+ "owner_reports": "The NHTSA Complaints Database lists owner complaints about:\n- tire blisters on Cooper Discoverer AT tires\n- a sudden downshift at highway speed, raising engine RPMs\n- shifting into 1st gear, random gear changes, and the speedometer dropping to zero\n- a minor side impact repair",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-052",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9155%2F2014-Ford-Expedition-front_9155_032_1861x908_RR_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P1500",
+   "description": "Manufacturer-specific powertrain code, structurally in the vehicle speed control, idle control, and auxiliary inputs group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "vehicle speed control, idle control, and auxiliary inputs",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P1500. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P1500"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 101
+}

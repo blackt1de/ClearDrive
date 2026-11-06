@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2001 Ford F-350",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Good news: the scan found no trouble codes, so your truck's computer is not reporting any problems. Your engine is naturally aspirated (it breathes ordinary air, with no turbocharger or supercharger), which generally makes it simpler and less expensive to maintain. Keeping the air filter clean helps it run smoothly. Stay on top of routine checks, and you are in a good position.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls:\n- the speed control deactivation switch may overheat on trucks with speed control\n- certain CEquent 90 degree 7-way right angle adaptors may not operate the trailer lights properly\n- the wiper motor gear case cover switch may malfunction and overheat\n- the front outboard seat belt buckle may not fully latch\n- on certain F-350 short wheelbase trucks, the fuel filler pipe may not be properly grounded\n\nThe NHTSA Complaints Database lists owner complaints about the electrical system (2), seat belts (2), engine (1), service brakes (1) and steering (1).",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-001",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nfiempire.com%2Fimagetag%2F1408%2Fmain%2Fl%2FUsed-2001-Ford-F350-Super-Duty-Regular-Cab-Long-Bed-1755626206.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 152
+}

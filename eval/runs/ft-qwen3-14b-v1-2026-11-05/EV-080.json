@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2021 Jeep WRANGLER UNLIMITED",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2021 Jeep WRANGLER UNLIMITED is showing code P0420. This means the catalytic converter (the exhaust part that cleans harmful gases) on bank 1 (one side of the engine) is not cleaning as well as the computer expects. The catalyst monitor measured 0.9 against a manufacturer limit of 0.5. This is not a borderline reading. No other readings were missing.",
+ "likely_causes": "1. The converter is well past its limit. It is genuinely worn out, and this reading does not clear itself. The converter cleans exhaust gases. Evidence: the catalyst monitor measured 0.9 against a manufacturer limit of 0.5.",
+ "symptoms": "1. Check engine light on - the computer flagged the converter's performance.\n2. Often nothing else - this fault may not change how it drives.\n3. Failed emissions test - the converter is not cleaning exhaust enough.\n4. Rotten-egg smell from exhaust - a weak converter can cause this.",
+ "if_ignored": "The converter keeps wearing out, and an emissions inspection may fail. A failing converter can also block exhaust flow, which weakens acceleration. A small fault earlier in the exhaust system could worsen and cost more to fix.",
+ "quick_checks": "1. Get a replacement quote. Ask the shop to confirm no upstream fault (a problem before the converter) remains. This needs a scan tool, so a mechanic should do it.",
+ "diy_fix": "This repair is NOT recommended for DIY because the converter sits under the vehicle and needs lifting. A professional mechanic should handle this.",
+ "urgency": "Schedule service within 1-2 weeks. Short trips are fine. Go sooner if the check engine light starts flashing or the car loses power.",
+ "repair_cost": "Part prices and labour times were not available for this vehicle. A shop quote is needed. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "From the NHTSA Complaints Database: an owner complaint states the dealership replaced a PIM (a part of the electrical system). Another reports a cracked oil cooler on the Wrangler JL, including the 3.6 L engine. No recall or service bulletin was retrieved.",
+ "owner_reports": "From the NHTSA Complaints Database: one owner reports the fuel pump cavitates and dies at idle or under power, with fuel leaking from the fuel tank vent. Others report loss of power, a charging port that smoked and had charred pins, and a cracked oil cooler.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-080",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12792%2F2021-Jeep-Wrangler%2520Unlimited-front_12792_032_1886x940_PYV_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "catalyst_assessment",
+   "conclusion": "The converter is well past its limit, not borderline. This reading does not clear itself and the converter is genuinely worn out.",
+   "confidence": "high",
+   "basis": "manufacturer_limit",
+   "next_checks": [
+    "Get a replacement quote; confirm no upstream fault remains"
+   ],
+   "evidence": [
+    {
+     "pointer": "mode06[21]",
+     "restatement": "the catalyst monitor measured 0.9 against a manufacturer limit of 0.5"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Get a replacement quote; confirm no upstream fault remains"
+ ],
+ "safety": {
+  "verdict": "caution",
+  "basis": "manufacturer_limit",
+  "reasons": [
+   {
+    "rule": "manufacturer_limit_exceeded",
+    "statement": "A measurement is past a limit supplied by the vehicle itself, not a rule of thumb: The converter is well past its limit, not borderline. This reading does not clear itself and the converter is genuinely worn out.",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "mode06[21]",
+      "restatement": "the catalyst monitor measured 0.9 against a manufacturer limit of 0.5"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 129
+}

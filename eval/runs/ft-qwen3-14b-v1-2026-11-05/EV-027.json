@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0340"
+ ],
+ "vehicle": "2003 Nissan MURANO",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2003 Nissan MURANO is showing code P0340. This means the engine computer found a problem in the circuit of the camshaft position sensor (a sensor that tells the computer where the engine's valves are). This scan came from an NHTSA complaint narrative, so no live data was captured, and no automated analysis exists yet for this code. We cannot yet judge how serious it is.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer logged the fault.\n2. Hard or slow starting - the computer struggles to time the engine.\n3. Rough running or stalling - fuel and spark timing may be off.\n4. Less power when accelerating - the computer may limit the engine.",
+ "if_ignored": "A circuit fault like this can get worse. The engine could stall or refuse to start, which is a safety risk in traffic. A breakdown may need a tow, and waiting can turn a sensor or wiring repair into a bigger bill.",
+ "quick_checks": "No recommended checks list was produced for this scan. A mechanic should read live data with a scan tool and inspect the camshaft position sensor and its wiring. You can note whether the car stalls, starts hard or runs roughly to tell them.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been narrowed down, and testing the sensor circuit needs a scan tool and electrical test equipment. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency. Have a mechanic check it soon, and go straight to one if the car stalls or starts hard.",
+ "repair_cost": "Cost figures were not available for this vehicle. A quote needs a confirmed diagnosis of the sensor or its wiring and a local shop's labour rates. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "NHTSA Recalls Database: the circuit board for the crank position sensor or cam position sensor may have an improper solder joint. Dealers replace the sensors. Also recalled: intake air ducts separating from the resonator, rear seat belt webbing, and a fuel tank puncture risk.",
+ "owner_reports": "NHTSA Complaints Database: owners report loss of power, stalling and the ABS and check engine lights on. One reports the engine going into a \"fall safe\" condition that limits speed. Others report a rotten or disconnected rear subframe and excessive rusting.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-027",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fau7o.io%2Ftwin-stage%2Fmurano%2Fknown-issues%2Fbase-2003-sl-midnight-blue-transparent-v2.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0340",
+   "description": "Camshaft Position Sensor 'A' Circuit (Bank 1 or Single Sensor)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0340. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0340"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 76
+}

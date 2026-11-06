@@ -1,0 +1,525 @@
+{
+ "h1": {
+  "macro_f1": 0.4125,
+  "top1_accuracy": 0.3039,
+  "per_label": {
+   "vacuum_intake_leak": {
+    "precision": 0.1429,
+    "recall": 0.1429,
+    "f1": 0.1429,
+    "support": 7,
+    "tp": 1,
+    "fp": 6,
+    "fn": 6
+   },
+   "fuel_delivery": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667,
+    "support": 10,
+    "tp": 5,
+    "fp": 0,
+    "fn": 5
+   },
+   "maf_sensor": {
+    "precision": 0.5833,
+    "recall": 0.6364,
+    "f1": 0.6087,
+    "support": 11,
+    "tp": 7,
+    "fp": 5,
+    "fn": 4
+   },
+   "ignition_component": {
+    "precision": 1.0,
+    "recall": 0.625,
+    "f1": 0.7692,
+    "support": 8,
+    "tp": 5,
+    "fp": 0,
+    "fn": 3
+   },
+   "fuel_injector": {
+    "precision": 0.5,
+    "recall": 0.25,
+    "f1": 0.3333,
+    "support": 8,
+    "tp": 2,
+    "fp": 2,
+    "fn": 6
+   },
+   "catalytic_converter": {
+    "precision": 1.0,
+    "recall": 0.7143,
+    "f1": 0.8333,
+    "support": 7,
+    "tp": 5,
+    "fp": 0,
+    "fn": 2
+   },
+   "oxygen_sensor": {
+    "precision": 0.7143,
+    "recall": 0.625,
+    "f1": 0.6667,
+    "support": 8,
+    "tp": 5,
+    "fp": 2,
+    "fn": 3
+   },
+   "evap_system": {
+    "precision": 1.0,
+    "recall": 0.4286,
+    "f1": 0.6,
+    "support": 7,
+    "tp": 3,
+    "fp": 0,
+    "fn": 4
+   },
+   "valve_timing_air_aux": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 8,
+    "tp": 0,
+    "fp": 0,
+    "fn": 8
+   },
+   "air_fuel_metering_other": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 9,
+    "tp": 0,
+    "fp": 1,
+    "fn": 9
+   },
+   "ignition_system_sensor": {
+    "precision": 1.0,
+    "recall": 0.375,
+    "f1": 0.5455,
+    "support": 8,
+    "tp": 3,
+    "fp": 0,
+    "fn": 5
+   },
+   "emissions_control_other": {
+    "precision": 1.0,
+    "recall": 0.1667,
+    "f1": 0.2857,
+    "support": 6,
+    "tp": 1,
+    "fp": 0,
+    "fn": 5
+   },
+   "idle_speed_auxiliary": {
+    "precision": 1.0,
+    "recall": 0.1667,
+    "f1": 0.2857,
+    "support": 6,
+    "tp": 1,
+    "fp": 0,
+    "fn": 5
+   },
+   "control_module": {
+    "precision": 0.3333,
+    "recall": 0.1429,
+    "f1": 0.2,
+    "support": 7,
+    "tp": 1,
+    "fp": 2,
+    "fn": 6
+   },
+   "transmission": {
+    "precision": 1.0,
+    "recall": 0.1429,
+    "f1": 0.25,
+    "support": 7,
+    "tp": 1,
+    "fp": 0,
+    "fn": 6
+   }
+  },
+  "cases": 102
+ },
+ "h4": {
+  "hit_rate": 0.0333,
+  "threshold": 0.5,
+  "null_baselines": {
+   "system_level": 0.0,
+   "part_level": 0.3333
+  },
+  "hits": [
+   {
+    "case_id": "CL-001",
+    "hit": false
+   },
+   {
+    "case_id": "CL-002",
+    "hit": false
+   },
+   {
+    "case_id": "CL-003",
+    "hit": false
+   },
+   {
+    "case_id": "CL-004",
+    "hit": false
+   },
+   {
+    "case_id": "CL-005",
+    "hit": false
+   },
+   {
+    "case_id": "CL-006",
+    "hit": false
+   },
+   {
+    "case_id": "CL-007",
+    "hit": false
+   },
+   {
+    "case_id": "CL-008",
+    "hit": false
+   },
+   {
+    "case_id": "CL-009",
+    "hit": false
+   },
+   {
+    "case_id": "CL-010",
+    "hit": false
+   },
+   {
+    "case_id": "CL-011",
+    "hit": false
+   },
+   {
+    "case_id": "CL-012",
+    "hit": false
+   },
+   {
+    "case_id": "CL-013",
+    "hit": false
+   },
+   {
+    "case_id": "CL-014",
+    "hit": false
+   },
+   {
+    "case_id": "CL-015",
+    "hit": false
+   },
+   {
+    "case_id": "CL-016",
+    "hit": false
+   },
+   {
+    "case_id": "CL-017",
+    "hit": false
+   },
+   {
+    "case_id": "CL-018",
+    "hit": false
+   },
+   {
+    "case_id": "CL-019",
+    "hit": false
+   },
+   {
+    "case_id": "CL-020",
+    "hit": false
+   },
+   {
+    "case_id": "CL-021",
+    "hit": false
+   },
+   {
+    "case_id": "CL-022",
+    "hit": true
+   },
+   {
+    "case_id": "CL-023",
+    "hit": false
+   },
+   {
+    "case_id": "CL-024",
+    "hit": false
+   },
+   {
+    "case_id": "CL-025",
+    "hit": false
+   },
+   {
+    "case_id": "CL-026",
+    "hit": false
+   },
+   {
+    "case_id": "CL-027",
+    "hit": false
+   },
+   {
+    "case_id": "CL-028",
+    "hit": false
+   },
+   {
+    "case_id": "CL-029",
+    "hit": false
+   },
+   {
+    "case_id": "CL-030",
+    "hit": false
+   }
+  ]
+ },
+ "run_id": "base-qwen3-14b-nothink-2026-11-05",
+ "arm": "model",
+ "latency": {
+  "n": 132,
+  "mean": 10.15,
+  "p50": 11.0,
+  "p95": 14.21
+ },
+ "unmapped_predictions": [
+  {
+   "case_id": "EV-001",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-002",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-003",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-004",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-005",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-006",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-007",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-008",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-009",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-010",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-011",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-012",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-013",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-014",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-015",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-016",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-017",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-019",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-020",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-021",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-022",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-023",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-024",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-025",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-026",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-027",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-028",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-029",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-030",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-031",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-032",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-033",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-034",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-035",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-036",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-037",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-038",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-039",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-040",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-044",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-045",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-046",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-047",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-048",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-051",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-052",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-053",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-054",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-059",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-061",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-071",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-075",
+   "likely_causes": "1. The misfire is confined to one cylinder (P0302), which points at a component specific to that cylinder rather than anything shared by the whole engine. The evidence is that the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F."
+  },
+  {
+   "case_id": "EV-076",
+   "likely_causes": "1. The misfire is confined to one cylinder (P0304), which points at a component specific to that cylinder rather than anything shared by the whole engine. The evidence is that the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F."
+  },
+  {
+   "case_id": "EV-077",
+   "likely_causes": "1. The misfire is confined to one cylinder (P0302), which points at a component specific to that cylinder rather than anything shared by the whole engine. The misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F."
+  },
+  {
+   "case_id": "EV-089",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-090",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-095",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-097",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-100",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  },
+  {
+   "case_id": "EV-102",
+   "likely_causes": "The available evidence does not narrow this down to a specific cause."
+  }
+ ],
+ "missing_responses": []
+}

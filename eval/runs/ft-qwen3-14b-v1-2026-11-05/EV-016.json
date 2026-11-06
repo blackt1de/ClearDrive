@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P2111",
+  "P2135"
+ ],
+ "vehicle": "2009 Ford ESCAPE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2009 Ford ESCAPE is showing code P2111. This code belongs to the fuel and air metering group, but its exact meaning is set by the manufacturer and we have not verified it. Code P2135 means the throttle (the valve letting air in) and pedal position sensors are sending voltage readings that do not agree. These codes came from an NHTSA complaint narrative, so no live data was captured. No automated analysis exists yet for these codes.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these codes.\n2. Weak or uneven acceleration - the engine may limit power for safety.\n3. Sudden power loss - the throttle and pedal signals disagree.\n4. Nothing unusual at all - some cars run normally with these codes.",
+ "if_ignored": "A disagreement between throttle and pedal signals can cause unpredictable acceleration or sudden loss of power, which is a safety concern in traffic. A small wiring or sensor fault left alone may lead to a costlier repair later.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should read live throttle and pedal position data with a scan tool (a computer that reads the car's sensors). They should also inspect the wiring and connectors for these sensors.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool that reads live data. A professional mechanic should handle this.",
+ "urgency": "This scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic check it soon, and do not drive if power drops.",
+ "repair_cost": "Cost figures were not available for this vehicle. A confirmed cause from a mechanic's diagnosis and a quote from a local shop are needed for accurate parts and labour prices.",
+ "known_issues": "The NHTSA Recalls Database lists a recall for a steering torque sensor that may not properly detect driver steering input, affecting 2008-2011 Ford Escape vehicles built August 18, 2006, through September 11, 2010. It also lists recalls for aftermarket front wheel bearings and aftermarket seat covers.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of the steering wheel failing to turn in the intended direction, with one diagnosed as a failed bar-yaw angle sensor. Owners also report the power steering failure warning light illuminating, a fuel smell with fuel leaking underneath, and the vehicle completely dying while driving.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-016",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2009_FORD_ESCAPE_HYBRID%2520SPORT%2520UTILITY%25204D_BLACK_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  },
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2111, P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2111, P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 65
+}

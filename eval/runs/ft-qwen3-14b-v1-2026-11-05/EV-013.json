@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P2195"
+ ],
+ "vehicle": "2007 Ford RANGER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2007 Ford RANGER is showing code P2195. It means the oxygen sensor (a part in the exhaust that measures leftover oxygen) at Bank 1, Sensor 1 is reporting a lean signal (too much air for the fuel). This came from an NHTSA complaint narrative, so no live data, freeze frame, fuel trims or Mode 06 were captured. No automated analysis exists for this code yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Rough or uneven idle - a lean mixture burns less smoothly.\n3. Hesitation when accelerating - too little fuel for the air.\n4. Possibly nothing else - the light may be the only sign.",
+ "if_ignored": "A lean condition can cause misfires (cylinders failing to fire properly) and extra engine heat. Over time it can damage the catalytic converter (the exhaust cleaning part), a much costlier repair. The scan could not measure enough to judge safety.",
+ "quick_checks": "This scan produced no list of recommended checks. To settle it, a mechanic should use a scan tool to read live data, freeze frame, fuel trims and Mode 06 (the computer's own test results).",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and confirming it needs a scan tool reading live data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic read live data before relying on the truck.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed cause from a mechanic's live data check, plus parts and labour quotes for that repair.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for the driver's side air bag inflator, which may explode due to propellant degradation. It also lists recalls for the passenger frontal air bag inflator, including in Zone A and Ranger vehicles originally sold or ever registered in certain states.",
+ "owner_reports": "The NHTSA Complaints Database has air bag complaints. Owners describe receiving air bag recall notifications, waiting for repairs, and a loss of power steering assist with the air bag warning light on at approximately 245,000 miles. One owner reports electronics problems after air bag work.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-013",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7c%2F2007_Ford_Ranger_Thunder_TDCI_Automatic_3.0_Front.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Doriginal",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2195",
+   "description": "O2 Sensor Signal Stuck Lean (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2195. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2195"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 62
+}

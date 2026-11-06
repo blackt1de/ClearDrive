@@ -1,0 +1,109 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2010 Ford F-250 SUPERCAB",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2010 Ford F-250 SUPERCAB is showing code P0171. This means the engine is getting too little fuel mixed with air, which can happen if there is a leak in the air system. The vehicle's readings show the engine is running lean (not enough fuel) at idle, with a fuel trim of +18.0% on bank 1, and slightly lean under load, with a fuel trim of +4.0% on bank 1. The engine is operating at normal temperature (195\u00b0F). There is no evidence of serious issues that would make driving unsafe right now.",
+ "likely_causes": "1. Air is entering the engine after the mass airflow sensor. This can happen if there is a leak in the intake system, such as a cracked hose or a loose connection. The pattern of fuel trim changes (18.0% at idle and 4.0% under load) fits this cause.",
+ "symptoms": "1. The check engine light is on. - This is a warning that the engine is not running as it should.\n2. The engine may feel less powerful, especially when accelerating. - This can happen if the air-fuel mixture is not balanced.\n3. The vehicle may idle roughly or hesitate when driving. - This can be caused by the engine trying to compensate for the lean mixture.\n4. You may hear a hissing sound from the intake system. - This could indicate a vacuum leak.",
+ "if_ignored": "If you ignore this issue, the engine may continue to run inefficiently, which could lead to increased fuel consumption and potential damage to the catalytic converter over time. In the long term, this could cause more expensive repairs. The cost of fixing the issue now is likely less than if it worsens. There is no immediate safety risk, but the problem should be addressed to prevent further issues.",
+ "quick_checks": "- Inspect the intake boot between the airflow sensor and the throttle body. Look for cracks or looseness.\n- Check PCV hoses and the intake manifold gasket for cracks or loose fittings.\n- Check that the oil filler cap and dipstick seal properly. If you are unsure, ask a mechanic to help.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves inspecting and possibly replacing parts of the intake system that require specialized tools and knowledge. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic check the intake system as soon as possible.",
+ "repair_cost": "Parts: $100 - $300 (depending on the specific part that needs repair or replacement)\nLabor: $150 - $400 (depending on the shop and the complexity of the repair)\nTotal at independent shop: $250 - $700\nTotal at dealer: $350 - $1,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the fuel system, steering, and electrical system, according to the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-065",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nfiempire.com%2Fimagetag%2F197%2Fmain%2Fl%2FUsed-2010-Ford-F250-Super-Duty-Super-Cab-Lariat-Pickup-4D-8-ft-1663274319.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "Air is entering the engine after the mass airflow sensor. A fixed-size leak is a large share of the small airflow at idle and a small share of the large airflow under load, which is exactly the pattern here.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the intake boot between the airflow sensor and the throttle body",
+    "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+    "Check that the oil filler cap and dipstick seal properly"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +18.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +4.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the intake boot between the airflow sensor and the throttle body",
+  "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+  "Check that the oil filler cap and dipstick seal properly"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 247
+}

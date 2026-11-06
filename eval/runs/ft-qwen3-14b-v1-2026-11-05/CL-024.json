@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2018 Subaru CROSSTREK",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Good news: the scan found no trouble codes, so your car's computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes normal air, with no turbocharger or supercharger), which keeps it simpler to maintain. Because it depends on a steady flow of clean air, have the air filter checked at each service. Keep up with routine care and scan again if a warning light appears.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "NHTSA Recalls Database:\n- A PCV valve (which vents engine oil vapour) may come apart. This can cause a loss of power while driving.\n- Rear stabilizer bracket bolts may loosen and detach.\n- The ECM (engine computer) may keep powering the ignition coil after shutoff, causing a short circuit.\n- An incorrect floor mat retention bracket may allow the floor mat to interfere with the accelerator or brake pedal.\n\nNHTSA Complaints Database:\n- Unexpected acceleration while braking, hitting a pole.\n- Wheel studs shearing off from mismatched threads.\n- A blown-out ignition coil causing loss of power at highway speeds.\n- Heat stopping working.\n- A stall in traffic after ignition coils and spark plugs were replaced.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-024",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F17q3%2F685270%2F2018-subaru-crosstrek-first-drive-review-car-and-driver-photo-686194-s-original.jpg%3Fcrop%3D0.588xw%3A0.963xh%3B0.138xw%2C0%26resize%3D1200%3A%2A",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 175
+}

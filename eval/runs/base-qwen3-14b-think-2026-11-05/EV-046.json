@@ -1,0 +1,122 @@
+{
+ "codes": [
+  "P0016",
+  "P0017",
+  "P0335"
+ ],
+ "vehicle": "2016 Chevrolet EQUINOX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2016 Chevrolet EQUINOX is showing code P0016 (Crankshaft Position - Camshaft Position Correlation, Bank 1 Sensor A), P0017 (same issue for Sensor B), and P0335 (Crankshaft Position Sensor 'A' Circuit). These codes suggest a problem with the engine's timing system or sensor circuits. The vehicle's own measurements like engine speed, coolant temperature, and mileage are unavailable, so we can\u2019t confirm the exact issue. The codes are generic and not narrowed down by the scan, but other owners have reported timing chain failures, oil leaks, and electrical issues.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine misfires or hesitation during acceleration - (the timing system may not be synchronized).\n2. Check engine light staying on - (the vehicle\u2019s computer detected a fault).\n3. Unusual engine noise (like a ticking sound) - (could indicate timing chain or oil pressure issues).\n4. Oil leaks under the car - (possibly from the timing cover or seals, as reported by other owners).",
+ "if_ignored": "- In the next few days/weeks, the engine might misfire, stall, or lose power, making driving unsafe.\n- Long-term, the timing chain could break, causing catastrophic engine failure (as reported by other owners).\n- Repairs could become more expensive if the issue worsens, especially if oil leaks damage other components.\n- Safety risks include sudden engine failure while driving, which could lead to loss of control.",
+ "quick_checks": "1. Inspect the crankshaft position sensor and wiring for damage or loose connections.\n2. Check for oil leaks around the timing cover or front of the engine.\n3. Verify the camshaft position sensors and their wiring.\n4. Consult a mechanic to scan for additional codes or check timing chain tension.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex engine components, requires specialized tools, and may need computer programming. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don\u2019t drive more than necessary. These codes could indicate a serious timing or sensor issue that needs immediate attention.",
+ "repair_cost": "Parts: $200 - $1000 (depending on whether sensors, timing components, or oil leaks are involved).\nLabor: $300 - $800 (complex repairs may take several hours).\nTotal at independent shop: $500 - $1800.\nTotal at dealer: $650 - $2400 (dealers charge 30-50% more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA complaints, other 2016 Equinox owners reported:\n- Timing chain failure causing engine damage (source: NHTSA Complaints Database).\n- Excessive crankcase pressure leading to oil leaks (source: NHTSA Complaints Database).\n- Electrical system failures (like blank displays) (source: NHTSA Complaints Database).\n- Transmission slipping and seatbelt issues (source: NHTSA Complaints Database).\n- Wiper failure during heavy rain (source: NHTSA Complaints Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-046",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10689%2F2016-Chevrolet-Equinox-front_10689_032_2400x1800_G1W.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0016",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0017",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0016, P0017, P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0016, P0017, P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 361
+}

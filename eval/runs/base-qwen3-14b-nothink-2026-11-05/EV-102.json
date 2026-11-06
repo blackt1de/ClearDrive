@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0601"
+ ],
+ "vehicle": "2016 Volvo XC90 T6",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2016 Volvo XC90 T6 is showing code P0601. This code means there is a problem with the engine control module\u2019s memory, which is like the brain of the engine. The vehicle is running at idle with the engine speed at 720 RPM and the coolant temperature at 195 degrees Fahrenheit, which is normal. The engine load is 22%, and the intake air temperature is 82 degrees Fahrenheit. The vehicle is not showing any signs of serious issues right now, but the code needs to be checked.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light may be on \u2013 This happens when the engine control module detects a problem.\n2. No immediate performance issues \u2013 The engine is running normally at idle.\n3. No unusual noises or smells \u2013 There is no indication of a serious problem from the engine.\n4. The vehicle may not start sometimes \u2013 If the control module is failing, it could cause starting issues.",
+ "if_ignored": "- In the next few days/weeks: The vehicle may continue to run normally, but the check engine light will stay on.\n- Long-term: The problem could worsen, leading to more serious issues with the engine control module.\n- Cost: Repairs could become more expensive if the problem is not fixed early.\n- Safety concerns: There are no immediate safety risks, but ignoring the code could lead to more serious issues over time.",
+ "quick_checks": "- Check the engine control module for any visible damage or loose connections.\n- Ensure the battery is fully charged and the connections are secure.\n- Look for any signs of water or moisture near the control module.\n- Check for any recent repairs or modifications that might have affected the control module.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves the engine control module, which requires special tools and expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It\u2019s best to have a mechanic check the code as soon as possible.",
+ "repair_cost": "- Parts: $500 - $1,000\n- Labor: $300 - $600\n- Total at independent shop: $800 - $1,600\n- Total at dealer: $1,000 - $2,000",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "1. Component: ENGINE \u2013 Issue: A coolant leak from a cracked plastic coolant bypass pipe. (Source: NHTSA Complaints Database)\n2. Component: ENGINE \u2013 Issue: Piston ring failure due to oil consumption, leading to engine power loss. (Source: NHTSA Complaints Database)\n3. Component: UNKNOWN OR OTHER \u2013 Issue: AC evaporator leak. (Source: NHTSA Complaints Database)\n4. Component: ENGINE \u2013 Issue: Sudden loss of power due to a piston ring defect. (Source: NHTSA Complaints Database)\n5. Component: POWER TRAIN \u2013 Issue: Failure of the eRAD system in the T8 PHEV model. (Source: NHTSA Complaints Database)",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-102",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2016-Volvo-XC90-T6_AWD_Momentum-492-10557_cc2400_032_492.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0601",
+   "description": "Internal Control Module Memory Check Sum Error",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "computer_output",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0601. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0601"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 284
+}

@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0012",
+  "P0017"
+ ],
+ "vehicle": "2016 Chevrolet EQUINOX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2016 Chevrolet EQUINOX is showing code P0012 (\u2018A\u2019 Camshaft Position - Timing Over-Retarded (Bank 1)) and P0017 (Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)). These codes mean the engine\u2019s timing is misaligned, possibly due to a faulty sensor or worn parts. The vehicle\u2019s own readings (like engine speed, coolant temperature, or mileage) are unavailable, so the scan can\u2019t confirm the exact issue. The codes are generic and don\u2019t point to a specific part yet, but they suggest a problem with how the engine\u2019s timing system is working.",
+ "likely_causes": "1. Faulty camshaft or crankshaft position sensor (measured evidence: codes P0012, P0017).\n2. Worn or broken timing chain guide (retrieved context: known issue with 2.4L engine timing chain wear).\n3. Excessive oil consumption or PCV system failure (retrieved context: complaints about oil leaks and PCV issues).",
+ "symptoms": "1. Engine hesitation or rough idling - (timing misalignment disrupts fuel/air mixture).\n2. Check engine light staying on - (codes trigger the light until fixed).\n3. Unusual engine noise (timing chain slack or wear) - (metallic ticking or rattling).\n4. Oil leaks near the timing cover or front main seal - (PCV system failure or worn seals).",
+ "if_ignored": "- In the next few days/weeks: The engine may misfire, stall, or lose power, making driving unsafe.\n- Long-term: Timing chain failure could cause catastrophic engine damage (e.g., bent valves, piston damage), leading to expensive repairs.\n- Cost could rise sharply if oil leaks damage other components or if the timing chain breaks while driving.\n- Safety risk: Engine failure while driving could cause loss of steering, braking, or power, increasing accident risk.",
+ "quick_checks": "1. Inspect the timing chain for wear or slack (needs a mechanic\u2019s tools).\n2. Check for oil leaks under the engine (look for dark spots near the timing cover).\n3. Rescan for codes with a professional scanner (current scan lacks live data).",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools (e.g., timing chain tensioner, alignment tools) and expertise to avoid damaging the engine. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don\u2019t drive more than necessary. These codes could signal a serious issue that needs immediate attention.",
+ "repair_cost": "- Parts: $200 - $600 (timing chain, sensors, seals).\n- Labor: $300 - $800 (depending on complexity).\n- Total at independent shop: $500 - $1,400.\n- Total at dealer: $700 - $2,000 (higher labor rates).",
+ "known_issues": "The 2.4L engine has known issues with timing chain wear and excessive oil consumption (source: ClearDrive local KB).",
+ "owner_reports": "1. Electrical system issues (display going blank) - (NHTSA Complaints Database).\n2. Transmission slipping and seatbelt retraction problems - (NHTSA Complaints Database).\n3. PCV system failure causing oil leaks - (NHTSA Complaints Database).\n4. Timing chain guide failure leading to engine damage - (NHTSA Complaints Database).\n5. Wiper failure during heavy rain - (NHTSA Complaints Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-051",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10689%2F2016-Chevrolet-Equinox-front_10689_032_2400x1800_G1W.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0012",
+   "description": "'A' Camshaft Position - Timing Over-Retarded (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0017",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0012, P0017. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0012, P0017"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 366
+}

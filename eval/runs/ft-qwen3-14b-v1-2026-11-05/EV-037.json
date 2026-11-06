@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2135"
+ ],
+ "vehicle": "2010 Chevrolet EQUINOX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Chevrolet EQUINOX is showing code P2135. The engine computer found that the signals from two throttle/pedal position sensors (parts that report how far the gas pedal or the air valve is open) did not agree. This came from an NHTSA complaint narrative, so only the code is known. No live data was captured, and no automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Reduced power - the computer may limit throttle opening to protect itself.\n3. Pedal feeling unresponsive - the signals may disagree when you press it.\n4. Uneven or hesitant acceleration - the computer may not trust one sensor.",
+ "if_ignored": "A sensor disagreement can lead to sudden power loss, which is risky when merging or overtaking. Over time, an unresolved fault can hide new problems behind the same warning light. Cost figures were not available for this vehicle.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should use a scan tool to compare the live readings from both throttle/pedal position sensors while the car is driven.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool that reads live sensor data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have it checked soon, and stop driving if power drops.",
+ "repair_cost": "Parts, labour and total cost figures were not available for this vehicle. A mechanic's diagnosis is needed to identify the faulty part, and then a shop quote can give real numbers.",
+ "known_issues": "ClearDrive local KB (keyed on make/model/year only): the 2.4L engine has known issues with timing chain wear and excessive oil consumption. GM issued extended warranty for some. NHTSA Recalls Database: electronic park lock lever, power front seat height adjuster bolt, center instrument panel software.",
+ "owner_reports": "NHTSA Complaints Database: one owner reports the vehicle lunged forward at 15 MPH, then caught fire. Another reports rough idling and stalling at a stop, blaming the high-pressure fuel pump. Others report power loss, TCM shift issues and the windshield wipers mechanism popping.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-037",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2010_CHEVROLET_EQUINOX_LTZ%2520SPORT%2520UTILITY%25204D_WHITE_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 86
+}

@@ -1,0 +1,120 @@
+{
+ "codes": [
+  "P0172",
+  "P291F"
+ ],
+ "vehicle": "2017 Honda CR-V",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2017 Honda CR-V is showing code P0172. This means the engine is getting too much fuel, which can cause problems like poor fuel economy or engine damage. The vehicle's own readings could not be measured, so we don't know exactly what's happening. The other code, P291F, is not fully understood yet, but it's related to the powertrain. There is not enough information to know for sure what's wrong, but it's not immediately dangerous.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Poor fuel economy - The engine may be using more fuel than normal.\n2. Rough idling - The engine might run unevenly when stopped.\n3. Check engine light - The light will stay on until the issue is fixed.\n4. Stalling - The engine might shut off unexpectedly, especially when idling.",
+ "if_ignored": "- In the next few days/weeks, the engine may run less efficiently, and you may notice more problems with the check engine light.\n- Long-term, the engine could suffer damage from running too rich, which might require expensive repairs.\n- The cost could increase significantly if the issue worsens, and there may be safety concerns if the engine fails while driving.",
+ "quick_checks": "- Check the fuel filter and fuel injectors for signs of damage or clogging.\n- Inspect the air filter to make sure it is not dirty or clogged.\n- Look for any leaks in the fuel system.\n- Have a professional mechanic check the fuel trim readings and scan for more codes.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to diagnose and fix the fuel system properly. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "- Parts: $200 - $600\n- Labor: $200 - $400\n- Total at independent shop: $400 - $1000\n- Total at dealer: $500 - $1200",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the fuel injectors, cylinder head gaskets, and electrical systems. Some have also reported problems with the electronic power steering system and fuel supply pipe. These reports came from the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-033",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F11795%2F2017-Honda-CR-V-side_11795_001_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0172",
+   "description": "System Too Rich (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P291F",
+   "description": "Standardized powertrain code, in the transmission or control module group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "transmission or control module",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0172) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P291F. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0172, P291F"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 215
+}

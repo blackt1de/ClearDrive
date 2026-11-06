@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2716"
+ ],
+ "vehicle": "2006 Toyota COROLLA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2006 Toyota COROLLA is showing code P2716. It is a standardized code in the transmission group (the system that sends engine power to the wheels). Its exact meaning is set by Toyota, and we have not verified it. This scan came from an NHTSA complaint narrative, so only the code is known. No live data (real-time sensor readings) was captured, and no automated analysis exists for this code yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the car's computer stored this code.\n2. Harsh, late or slipping gear changes - possible with transmission faults.\n3. Car feels stuck in one gear - a protective mode some transmissions use.\n4. Nothing unusual at all - some codes cause no noticeable change.",
+ "if_ignored": "Because the meaning is unconfirmed, we cannot say what happens next. Transmission faults left alone can worsen and make repairs more expensive. If shifting feels wrong or the car seems stuck in one gear, stop driving and get it checked.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should look up Toyota's definition of P2716. They should then connect a professional scan tool to the car and capture live data and freeze frame (a snapshot of readings when the code set).",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's meaning is unverified and diagnosing it needs a manufacturer-level scan tool. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so we cannot give a safety level. Have a mechanic read the code properly soon.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed diagnosis of what P2716 means on this car, plus parts and labour quotes from a shop.",
+ "known_issues": "The NHTSA Recalls Database lists air bag recalls covering certain Corolla vehicles. They involve the front passenger airbag inflator, which may not unfold as designed under high temperature. One of these recalls advises owners not to drive until the remedy is completed.",
+ "owner_reports": "The NHTSA Complaints Database lists several air bag complaints. Owners report the air bag warning light staying on and air bags failing to deploy in a frontal collision. It also lists a middle back seat belt buckle that is unlatching and false latching.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-011",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.sbacdn.com%2Fevoximageupload-blob%2Ftoyota%2Fcorolla%2F2006%2Fce%2Fexterior%2Fexterior_ce_sedan-3297_st0640_048.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2716",
+   "description": "Standardized powertrain code, in the transmission group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2716. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2716"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 60
+}

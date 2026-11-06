@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0171",
+  "P0174"
+ ],
+ "vehicle": "2005 Ford F-150",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2005 Ford F-150 is showing code P0171. It also shows P0174. Both mean the engine is getting too much air for its fuel (running lean) on banks 1 and 2 (the two sides of the engine). This scan came from an NHTSA complaint narrative, so no live data, freeze frame (a snapshot taken when the fault occurred) or fuel trims (the computer's fuel corrections) were captured. Without fuel trims, the cause could not be narrowed.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these codes.\n2. Rough or uneven idle - too little fuel makes burning uneven.\n3. Hesitation when accelerating - a lean mixture can weaken power.\n4. Occasional stalling - the engine may misfire (fail to burn fuel properly).",
+ "if_ignored": "A lean mixture can cause misfires and stalling. Over time it can damage the catalytic converter (the exhaust part that cleans emissions), which makes repairs costlier. The safety risk could not be judged because coolant temperature and fuel trims were not captured.",
+ "quick_checks": "No recommended checks list was provided for this scan. The diagnosis named the missing evidence. To settle it, a mechanic should read fuel trims at idle and under load with a scan tool. That is the only way to find the cause.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs a scan tool that reads live fuel trims. A professional mechanic should handle this.",
+ "urgency": "This scan could not measure enough to judge urgency. Book a mechanic to read fuel trims so the risk can be properly assessed.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs the cause identified first, plus parts and labour data for this exact truck.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for a clockspring jumper wire that may chafe the driver frontal air bag lower horn plate. It also lists aftermarket replacement lamps, headlamps and fuel filters not meeting federal standards.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of brakes failing to engage with an engine compartment fire, a frame corroded with major holes, the vehicle rolling backwards with a melted shifter cable and failing to start, an airbag light, and rear door handles failing.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-005",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcarfax-vrs.imgix.net%2F2005-Ford-F-150-EX-100447603-24.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0174",
+   "description": "System Too Lean (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0171, P0174) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171, P0174"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 54
+}

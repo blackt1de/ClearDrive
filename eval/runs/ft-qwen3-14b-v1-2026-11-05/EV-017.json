@@ -1,0 +1,122 @@
+{
+ "codes": [
+  "P2101",
+  "P2111",
+  "P2135"
+ ],
+ "vehicle": "2012 Ford TRANSIT CONNECT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2012 Ford TRANSIT CONNECT is showing code P2101. The engine computer found the throttle motor (the part that opens the air valve) not responding as expected. P2135 means the throttle and pedal sensors (which measure airflow and accelerator pressure) report conflicting voltages. P2111 is a standard code whose exact meaning we have not verified. These codes came from an NHTSA complaint narrative, so no live data was captured.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these codes.\n2. Reduced power - the computer may limit throttle opening.\n3. Hesitation when accelerating - the throttle and pedal signals disagree.\n4. Sudden power loss - the computer may protect itself.",
+ "if_ignored": "Throttle faults can lead to sudden power loss or a stuck-open throttle, which is a safety concern in traffic. Over time, a wiring fault can worsen and make the repair bigger. We cannot estimate how much more expensive it could get without a diagnosis.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should read live throttle and pedal sensor data with a scan tool and test the throttle motor circuit. You can note whether power feels limited or the light returns after clearing.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool that reads live throttle data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Get it checked soon, and stop driving if power drops.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A mechanic would need to confirm the cause before giving a quote. Dealers usually charge more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists a recall for certain 2011-2012 Transit Connect vehicles. The wiper arms may not be adequately riveted, so they may not clear the windshield properly or may detach. Dealers replace the driver and passenger side wiper arm and blade assemblies free of charge.",
+ "owner_reports": "The NHTSA Complaints Database lists owner reports of front door seals letting water in, damp seat belts and a melted fuel tank leaking fuel from exhaust heat. Other reports cover windshield wiper arms failing to operate, a backseat seat belt buckle, and tire sidewall dips.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-017",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.kullanimkilavuzu.com.tr%2Fthumbs%2Fproducts%2Fl%2F54779-ford-transit-connect-2012.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2101",
+   "description": "Throttle Actuator Control Motor Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  },
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2101, P2111, P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2101, P2111, P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 66
+}

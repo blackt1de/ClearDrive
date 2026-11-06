@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0441",
+  "P04F1"
+ ],
+ "vehicle": "2019 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2019 Honda PILOT is showing code P0441. This means the evaporative emission system (parts that trap fuel vapour and send it to the engine to burn) is not moving the vapour as expected. The second code, P04F1, is a standard emission code whose exact meaning Honda sets, and we have not verified it. These codes came from an NHTSA complaint. No live data was captured, so nothing could be narrowed down.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these codes.\n2. Fuel smell near the car - vapour may escape unburned.\n3. Rough or uneven idle - extra vapour can upset the fuel mixture.\n4. Failed emissions inspection - stored codes usually cause a fail.",
+ "if_ignored": "The car will likely keep running, but the warning light stays on and can hide new faults. Over time, a fuel vapour leak could worsen and the car could fail an emissions inspection. We cannot judge safety because the scan lacked coolant temperature.",
+ "quick_checks": "No recommended checks list was produced for these codes. To settle it, have a shop read P04F1 with Honda's definition, test the evaporative system for leaks and vapour flow, and record live data.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and finding it needs a professional scan tool and evaporative system testing. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency. Book a diagnostic visit soon rather than guessing.",
+ "repair_cost": "Cost figures were not available for this vehicle. A confirmed cause from a proper diagnosis, plus parts and labour pricing for this car, would be needed to give a range.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for: incorrect instrument panel control module software that can hide rearview camera information; central network software that can delay the rearview camera image; a hood latch striker that may separate; Continental tires cured too long; and a low-pressure fuel pump that may fail.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of: limp mode with P0369; a P219A fuel-injector code; a \"Transmission Temp Too Hot\" warning; a front camera fault with \"Collision Migration Failure\"; and a U 3000\u201349 camera code.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-047",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13030%2F2019-Honda-Pilot-front_13030_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0441",
+   "description": "Evaporative Emission Control System Incorrect Purge Flow",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P04F1",
+   "description": "Standardized powertrain code, in the auxiliary emission controls group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0441, P04F1. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0441, P04F1"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 96
+}

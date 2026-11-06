@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2135"
+ ],
+ "vehicle": "2010 Chevrolet EQUINOX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Chevrolet EQUINOX is showing code P2135. This code means there is a problem with the throttle or pedal position sensors, which tell the engine how much gas to use based on how far down the accelerator is pressed. The vehicle\u2019s own readings could not be measured, so we don\u2019t know how bad the issue is or what is causing it. This code is not necessarily a serious problem, but it needs to be checked to be sure.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The car may not respond smoothly when you press the accelerator. - This can happen if the sensors are not working correctly.\n2. The engine may feel sluggish or hesitate when you try to speed up. - This can happen if the throttle position sensor is not sending the right signals.\n3. The check engine light may be on. - This is a general warning that there is a problem with the engine system.\n4. The car may stall or run roughly at a stop. - This can happen if the sensors are not working properly.",
+ "if_ignored": "- In the next few days/weeks, the car may have trouble accelerating or may stall, which could be dangerous if it happens while driving.\n- Long-term, the problem could get worse, making the car harder to drive and possibly causing more expensive repairs.\n- It could get more expensive to fix later because the problem may cause damage to other parts of the engine.\n- There are safety concerns if the car loses power unexpectedly, especially in traffic.",
+ "quick_checks": "- Check the throttle pedal and its wiring for damage or loose connections.\n- Look for any signs of corrosion or wear on the throttle position sensor.\n- Check the wiring harness for the sensors for any damage or frayed wires.\n- If you have a multimeter, test the voltage at the throttle position sensor to see if it is within the expected range.\n- If you don\u2019t have the tools or knowledge, take the car to a mechanic who can check the sensors and wiring.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves electrical components and specialized tools. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "- Parts: $100 - $300\n- Labor: $150 - $400\n- Total at independent shop: $250 - $700\n- Total at dealer: $350 - $900 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2010 Chevrolet EQUINOX have reported issues with the engine stalling, the vehicle catching fire, problems with the high-pressure fuel pump, powertrain issues, and windshield wiper problems. This information was retrieved from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-037",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2010_CHEVROLET_EQUINOX_LTZ%2520SPORT%2520UTILITY%25204D_WHITE_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 219
+}

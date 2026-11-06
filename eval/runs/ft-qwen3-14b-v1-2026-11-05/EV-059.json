@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0128"
+ ],
+ "vehicle": "2020 Chevrolet BLAZER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2020 Chevrolet BLAZER is showing code P0128. It means the engine computer saw the coolant (the liquid that carries engine heat) staying below the temperature the thermostat (a valve that holds coolant back until the engine warms up) should reach. This scan came from an NHTSA complaint, so no live readings were captured. No automated analysis exists for this code yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Temperature gauge not moving off cold - the gauge relies on coolant temperature.\n2. Cooling fan running constantly - the fan may run to compensate for low temperature.\n3. Weak or warm cabin air - the AC may stop blowing cold.\n4. Check engine light on - the computer stored this code.",
+ "if_ignored": "An engine that runs too cool can use more fuel and wear faster. A faulty thermostat can also cause the gauge not to warn you of real overheating, which can seriously damage the engine and make the repair much more expensive.",
+ "quick_checks": "No recommended checks list was produced for this scan. As a general step, with the engine cold, check the coolant level and the coolant temperature gauge. Then have a mechanic read live coolant temperature with a scan tool while the engine warms up.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed, and replacing parts by guesswork could waste money. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure coolant temperature, so urgency cannot be judged. Have it checked soon, and stop driving if the gauge reads hot.",
+ "repair_cost": "Prices for parts and labour were not available for this vehicle. A confirmed cause and a quote from a local shop would be needed to give figures.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering certain Continental tires, the Roof-Rail Air Bag (RRAB) inflator diffuser, and the start/stop accumulator endcap, which may have missing bolts.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of a malfunctioning thermostat and engine temperature coolant sensor disabling the temperature gauge, air conditioner and causing limp mode. Others report the radiator and thermostat being replaced, a check engine light with the engine running hot, and the cooling fan running continuously.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-059",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13738%2F2020-Chevrolet-Blazer-front_13738_032_1841x867_GPJ_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0128",
+   "description": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0128. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0128"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 108
+}

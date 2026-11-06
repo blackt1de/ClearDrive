@@ -1,0 +1,110 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2003 Chevrolet CAVALIER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2003 Chevrolet CAVALIER is showing code P0171. The engine computer sees too much air for the fuel on bank 1 (one side of the engine). Evidence: total fuel trim at idle is +14.0% on bank 1. Under load it is +17.0%. The engine ran at operating temperature. No measurement crossed a safety threshold. This is not an emergency.",
+ "likely_causes": "1. The engine is running lean across the whole load range. This points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak. The fuel system sends fuel to the engine, and the airflow sensor measures incoming air. Evidence: total fuel trim at idle is +14.0% on bank 1.",
+ "symptoms": "1. Rough or shaky idle - too little fuel makes burning uneven.\n2. Hesitation when accelerating - the engine lacks fuel for extra load.\n3. Check engine light on - the computer flagged the lean condition.\n4. Possibly nothing at all - mild lean conditions can feel normal.",
+ "if_ignored": "Over the coming weeks, a lean engine can misfire (fail to burn fuel properly). Long term, running lean can overheat engine parts and damage the catalytic converter (exhaust cleaner), which makes repairs more expensive. Hesitation when merging is a safety concern.",
+ "quick_checks": "1. Have a mechanic check fuel pressure against specification. This needs a fuel pressure gauge.\n2. Look at the mass airflow sensor for contamination (dirt or debris). It sits after the air filter.\n3. Ask a shop to check the fuel filter service history.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause is not yet confirmed, and checking fuel pressure needs a gauge that most home mechanics lack. A professional mechanic should handle this.",
+ "urgency": "This can wait weeks, but book a check soon. If the engine starts running worse or misfires, go sooner.",
+ "repair_cost": "Parts and labour prices for this vehicle were not available. A mechanic must first confirm the cause. Once it is known, get quotes from an independent shop and a dealer.",
+ "known_issues": "NHTSA Recalls Database: Dorman intermediate steering shafts, sold under OE Solutions and NAPA, are recalled. Dealers inspect rear lamp bulb socket assemblies for inadequate bulb and socket contact. NHTSA Complaints Database: one owner reports a loose steering wheel with tilt pins gone.",
+ "owner_reports": "NHTSA Complaints Database: owners report a loose steering wheel, inoperative gauges, and a car that stalled, which the mechanic called a bad fuel pump. One reports a check engine light returning after replacing the air intake temp sensor and wiring harness connections. Others report fuel sending unit and instrument cluster problems.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-066",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F35%2F2003_Chevrolet_Cavalier_coupe_--_NHTSA.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Doriginal",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure against specification",
+    "Inspect the mass airflow sensor for contamination",
+    "Check the fuel filter service history"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +14.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +17.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Check fuel pressure against specification",
+  "Inspect the mass airflow sensor for contamination",
+  "Check the fuel filter service history"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 115
+}

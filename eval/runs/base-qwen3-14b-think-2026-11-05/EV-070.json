@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0101"
+ ],
+ "vehicle": "2012 Toyota FJ CRUISER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2012 Toyota FJ CRUISER is showing code P0101. This means the engine\u2019s air flow sensor (which measures how much air enters the engine) is not working properly. The vehicle is at idle (engine speed 720 RPM, vehicle speed 0 mph), and the engine load is 22% with coolant at 195\u00b0F. The sensor\u2019s readings are slightly off, but not enough to make driving unsafe. The exact cause of the code is not fully verified, so we can\u2019t say for sure what\u2019s wrong yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on \u2013 This happens when the computer detects a problem.\n2. The engine may idle roughly or hesitate \u2013 The sensor\u2019s incorrect readings can disrupt fuel delivery.\n3. Reduced fuel efficiency \u2013 The engine might not mix air and fuel properly.\n4. Stalling when idling \u2013 Poor air flow data could cause the engine to misfire.",
+ "if_ignored": "In the next few days/weeks, the engine might run less smoothly, and fuel economy could drop. Long-term, the sensor could fail completely, leading to more expensive repairs. There\u2019s no immediate safety risk, but ignoring it might make the problem worse.",
+ "quick_checks": "- Check for vacuum leaks around the intake manifold (look for cracked hoses or loose connections).\n- Clean the air flow sensor with electronics cleaner (avoid touching the sensor\u2019s wires).\n- Inspect the wiring to the sensor for damage or corrosion.\n- Use a scan tool to check if the code returns after clearing it (this requires a mechanic).",
+ "diy_fix": "Beginner\nTools: Soft brush, electronics cleaner, gloves\nSteps:\n1. Locate the air flow sensor near the air filter box.\n2. Disconnect the electrical connector and remove the sensor.\n3. Use a soft brush and cleaner to gently remove dirt or debris from the sensor.\n4. Reinstall the sensor and reconnect the wiring.\nTime: 15-30 minutes.\nNote: If the issue persists, a mechanic should check for vacuum leaks or sensor replacement.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. If the check engine light stays on or you notice rough idling, schedule a visit sooner.",
+ "repair_cost": "Parts: $100\u2013$200 (air flow sensor replacement if needed).\nLabor: $150\u2013$300 (at an independent shop).\nTotal at independent shop: $250\u2013$500.\nTotal at dealer: $350\u2013$700 (higher labor rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database: Some owners reported rust damage to the frame, fuel tank, and body, but these issues are unrelated to the P0101 code. Other complaints included recalls for tire placards, headlight bulbs, seat belt anchorage, and brake kits.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-070",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2012-Toyota-FJ_Cruiser--058-7741_cc2400_032_058.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0101",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0101. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0101"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 385
+}

@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0261",
+  "P0611"
+ ],
+ "vehicle": "2005 Ford F-250 SD",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2005 Ford F-250 SD is showing code P0261. It belongs to the fuel and air metering (injector circuit) group, but Ford sets its exact meaning and we have not verified it. It also shows P0611, in the computer output or control module group, whose meaning is similarly unverified. These codes came from an NHTSA complaint, so no live data was captured, and no automated analysis exists for them yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these codes.\n2. Rough running or hesitation - possible if fuel delivery is affected.\n3. Hard starting or stalling - possible if the computer controls are faulty.\n4. Nothing unusual - some faults only show up as stored codes.",
+ "if_ignored": "Because the codes' meanings are unverified, we cannot say exactly what will happen. Injector circuit and control module faults can get worse, affect how the engine runs, and may lead to stalling. Stalling while driving is a safety risk.",
+ "quick_checks": "No recommended checks list was provided for these codes. To settle it, a mechanic needs a scan tool that reads the manufacturer's definitions for P0261 and P0611, plus live data and freeze frame (a snapshot of conditions when the code set).",
+ "diy_fix": "This repair is NOT recommended for DIY because the codes' meanings are unverified and diagnosing them needs a manufacturer-level scan tool. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature was missing. Have a mechanic read the codes soon.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A confirmed diagnosis and a quote from a shop are needed before any estimate can be given.",
+ "known_issues": "The NHTSA Recalls Database lists a recall for 6.0L diesel trucks: stalling without warning, fixed by upgrading the fuel injection control module (FICM) wire harness or installing a new injection control pressure (ICP) sensor connector. It also lists recalls for stabilizer kits, tail light switches, and welded lift blocks.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of stalling without warning and failure to restart, a loose steering wheel, turn signals stopping when braking, and rear brake calipers dragging and smoking. It also includes a tire shimmy followed by a blowout.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-012",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fdsspics.com%2Fdealerpics%2F2719_V20220610111308.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0261",
+   "description": "Standardized powertrain code, in the fuel and air metering (injector circuit) group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering (injector circuit)",
+   "caveat": "This code is standardized but absent from our definition table."
+  },
+  {
+   "code": "P0611",
+   "description": "Standardized powertrain code, in the computer output circuit or control module group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "computer output circuit or control module",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0261, P0611. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0261, P0611"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 61
+}

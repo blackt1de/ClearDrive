@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0601"
+ ],
+ "vehicle": "2016 Volvo XC90 T6",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2016 Volvo XC90 T6 is showing code P0601. It means a control module (one of the car's computers) failed a memory self-check. The code came from the engine, but our copy of the standard definition has not yet been verified. This scan recorded engine speed 720 RPM, coolant temperature 195 F and engine at operating temperature. No automated analysis exists for P0601, so we cannot narrow the cause.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this fault.\n2. Rough running or hesitation - the module may misread its own settings.\n3. Hard starting or no start - a faulty module may misbehave at startup.\n4. Stalling - the computer controls fuel and spark, so errors can disrupt them.",
+ "if_ignored": "A memory fault in a control module may stay the same, get worse or cause stalling or a no-start, possibly while driving. Stalling in traffic is a safety concern. Costs could rise if the module needs reprogramming or replacing.",
+ "quick_checks": "No recommended checks list was produced for this scan. A shop should read all codes with a scan tool that can test the module's power and ground (wiring connections). They should also check for software updates.",
+ "diy_fix": "This repair is NOT recommended for DIY because it may need reprogramming or replacing a control module with a professional scan tool. A professional mechanic should handle this.",
+ "urgency": "This can wait weeks, but have a mechanic read the module soon. Go sooner if the car runs roughly or stalls.",
+ "repair_cost": "Parts, labour and total costs were not available for this vehicle. A shop would need to confirm whether the module needs reprogramming or replacing before quoting.",
+ "known_issues": "The NHTSA Complaints Database includes owner complaints about a crack in the Plastic Coolant Bypass Pipe, failed piston rings from an oil consumption issue, an AC evaporator leak, and sudden power loss tied to the piston ring defect.",
+ "owner_reports": "From the NHTSA Complaints Database: one owner reports a coolant leak from a cracked Plastic Coolant Bypass Pipe. Others report piston ring failure and sudden power loss, with one noting eight engine repairs. One reports an AC evaporator leak. Another reports an eRAD (Electric Rear Axle Drive) failure on a T8 PHEV.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-102",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2016-Volvo-XC90-T6_AWD_Momentum-492-10557_cc2400_032_492.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0601",
+   "description": "Internal Control Module Memory Check Sum Error",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "computer_output",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0601. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0601"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 151
+}

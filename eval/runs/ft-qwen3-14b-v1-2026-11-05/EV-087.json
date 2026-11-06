@@ -1,0 +1,104 @@
+{
+ "codes": [
+  "P0456"
+ ],
+ "vehicle": "2022 Hyundai TUCSON",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2022 Hyundai TUCSON is showing code P0456. This means the evaporative emissions system (the parts that trap fuel vapour from the tank) has a very small leak and is not holding pressure. The only evidence is: evaporative code present: P0456. No measurement crossed a safety threshold, and this leak does not affect how the car drives.",
+ "likely_causes": "1. A very small evaporative emissions leak. This system captures fuel vapour and should hold pressure, but it is not. Evidence: evaporative code present: P0456.",
+ "symptoms": "1. Check engine light on - the system detected the leak.\n2. No change in driving - this leak does not affect performance.\n3. Possible faint fuel smell - vapour may escape through the leak.\n4. Failed emissions inspection - the warning light counts against it.",
+ "if_ignored": "The light will stay on, which can hide a new, more serious fault. The car should drive normally, but the leak keeps the light on. No cost figures were available for a future repair.",
+ "quick_checks": "1. Remove the fuel cap and refit it firmly. Drive for a few days, then have the codes rescanned.\n2. Look at the rubber seal on the fuel cap for cracks or hardening.",
+ "diy_fix": "Beginner, for the fuel cap checks only. No tools are needed. Refit the cap firmly, inspect its seal, and rescan after a few days. Time estimates were not available. Finding a hidden leak needs shop equipment.",
+ "urgency": "This can wait weeks, but the light stays on. If it returns after the cap checks, see a mechanic.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A shop would need to find the leak first, then quote the repair.",
+ "known_issues": "NHTSA Recalls Database: Integrated Central Control Unit (ICU) software may be incompatible, causing inoperative headlights and/or taillights. Roof moldings may detach. On optional Mobis tow hitch wiring harnesses, water entry may cause trailer lighting failure or a short circuit.",
+ "owner_reports": "NHTSA Complaints Database: airbags did not deploy in a forward collision. A Tucson Hybrid lost power because the gas engine would not turn on, traced to a broken Hybrid Starter Generator (HSG) drive belt tensioner spring. Wipers broke in a downpour. Sunroof glass shattered. Wiper blades froze.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-087",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.carpro.com%2Fhubfs%2F2022-hyundai-tucson-calypso-red-1.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0456",
+   "description": "Evaporative Emission Control System Leak Detected (Very Small Leak)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "evap_leak_class",
+   "conclusion": "This is an evaporative emissions leak classified as very small. The system that captures fuel vapour is not holding pressure. It does not affect how the car drives and it is not a safety issue, but it will keep the light on.",
+   "confidence": "high",
+   "basis": "structural",
+   "next_checks": [
+    "Remove and refit the fuel cap firmly, then drive a few days and rescan",
+    "Inspect the fuel cap seal for cracks or hardening"
+   ],
+   "evidence": [
+    {
+     "pointer": "dtc_codes",
+     "restatement": "evaporative code present: P0456"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Remove and refit the fuel cap firmly, then drive a few days and rescan",
+  "Inspect the fuel cap seal for cracks or hardening"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0456"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 136
+}

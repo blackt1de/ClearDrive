@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0301"
+ ],
+ "vehicle": "2016 Honda ODYSSEY",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2016 Honda ODYSSEY is showing code P0301 (Cylinder 1 Misfire Detected). This means the engine is not firing properly in cylinder 1, which can cause rough running and unburned fuel to reach the catalytic converter. The vehicle's own readings (engine speed, coolant temperature, etc.) were unavailable, so we don\u2019t know when or under what conditions the misfire occurred. The code was not tied to a specific event like load or temperature, which limits our ability to pinpoint the cause. However, other owners reported similar issues linked to oil-fouled spark plugs and piston ring deterioration.",
+ "likely_causes": "1. Oil-fouled spark plugs (replaced in complaints but not fixed long-term).\n2. Deteriorated piston rings in cylinders 1-3 (linked to a 2021 repair and 2025 recall).",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2013 due to uneven combustion.\n2. Check-engine light flashing \u2013 indicates a misfire that could damage the catalytic converter.\n3. Reduced power or poor fuel economy \u2013 from incomplete combustion.\n4. A gasoline smell \u2013 unburned fuel escaping into the exhaust.",
+ "if_ignored": "- In the next few weeks, the catalytic converter could overheat and fail (costing $1,000\u2013$3,000 to replace).\n- Long-term, piston ring issues may lead to engine oil burning, severe engine damage, or a complete engine rebuild.\n- Costs will rise sharply if the catalytic converter is damaged.\n- No immediate safety risk, but driving with a misfire increases the risk of sudden stalling.",
+ "quick_checks": "- Inspect spark plugs for oil contamination (look for black, wet deposits).\n- Check for oil leaks around the engine (could indicate piston ring failure).\n- Verify if the vehicle has a recall for piston ring issues (see retrieved info).",
+ "diy_fix": "This repair is NOT recommended for DIY because (1) diagnosing the root cause requires specialized tools like a scope for spark plug analysis, and (2) replacing piston rings or repairing catalytic converter damage needs professional expertise. A mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The misfire could worsen, and the catalytic converter damage is costly to repair.",
+ "repair_cost": "- Parts: $100\u2013$300 (spark plugs, oil change if needed).\n- Labor: $200\u2013$500 (at independent shop).\n- Total at independent shop: $300\u2013$800.\n- Total at dealer: $400\u2013$1,200 (higher labor rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA complaints mention recurring misfires linked to oil-fouled spark plugs (source: NHTSA Complaints Database). One owner had piston ring failure in cylinders 1-3, leading to a $4,598 repair (source: NHTSA Complaints Database). A 2025 recall addressed piston ring deterioration in this model (source: NHTSA Recalls Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-057",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10654%2F2016-Honda-Odyssey-front_10654_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0301",
+   "description": "Cylinder 1 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0301) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 372
+}

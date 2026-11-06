@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0202"
+ ],
+ "vehicle": "2003 Jeep LAREDO",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2003 Jeep LAREDO is showing code P0202. This means the engine computer saw a problem in the electrical circuit for the fuel injector (the part that sprays fuel into the engine) for cylinder 2, or a break in that circuit. Our copy of this definition has not yet been checked against the official standard. The scan recorded engine speed, coolant temperature and engine load, and confirmed the engine was at operating temperature. No automated analysis exists for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough or uneven idle - one cylinder may not get fuel.\n2. Hesitation when accelerating - the engine is down on power.\n3. Check engine light on - the computer stored this fault.\n4. Worse fuel economy - the engine may run less efficiently.",
+ "if_ignored": "Over the coming days or weeks, the engine may run rougher and lose power, which matters when merging. Long term, an unburned cylinder can cause misfires that may damage the catalytic converter (exhaust cleaner), a much costlier repair. No cost figures were available.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should use a scan tool to test the cylinder 2 injector wiring and connector, and compare the injector circuit's test results with the manufacturer's specifications.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been narrowed down, and testing the injector circuit needs diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. If the engine starts running worse, go sooner.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A mechanic would first need to confirm whether the injector or its wiring is at fault before quoting. Dealers usually charge more than independent shops.",
+ "known_issues": "The NHTSA Complaints Database lists owner complaints for this vehicle about the suspension (a \"death wobble\"), air bags not deploying in a crash, an air bag warning light remaining illuminated after repair, turn signals failing, and the driver's seat frame breaking.",
+ "owner_reports": "From the NHTSA Complaints Database: one owner reports a \"death wobble\" that started at about 40 mph and stayed after front tires were replaced, alignment done and tie rod and steering arm replaced. Two report air bags not deploying or the air bag warning light staying on. One reports turn signals failing. One reports the driver's seat frame breaking.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-078",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.biscayneauto.com%2Fgalleria_images%2F184%2F184_main_l.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0202",
+   "description": "Injector Circuit/Open - Cylinder 2",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0202. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0202"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 127
+}

@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0A7A"
+ ],
+ "vehicle": "2004 Toyota PRIUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Toyota PRIUS is showing code P0A7A. This code is part of the standardized powertrain code system, but its exact meaning is not known from our table and is set by Toyota. The vehicle did not report any live data, such as engine speed, coolant temperature, or vehicle speed, which are needed to understand what might be wrong. Because of this, we cannot say for sure what the code means or how serious it is. However, the vehicle is still running, and there are no immediate signs of danger from the information we have.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Warning lights on the dashboard - These lights may come on to show that there is a problem with the car's systems.\n2. The car may not drive smoothly - If the engine or powertrain is having trouble, you might feel a change in how the car responds to the accelerator.\n3. The car may stall - If the engine stops working suddenly, the car may shut off while you're driving.\n4. The dashboard may go dark - If the electrical system is having problems, the lights and gauges may not work, making it hard to know how fast you're going or how much fuel is left.",
+ "if_ignored": "If you ignore this, the car might continue to have problems with the engine or powertrain, which could lead to more expensive repairs later. Over time, this could cause the car to break down completely or become unsafe to drive. It might also be harder to fix if the problem gets worse, which could increase the cost of repairs. There is no immediate safety risk based on the information we have, but it's best to get it checked to avoid more serious issues.",
+ "quick_checks": "- Check if any other warning lights are on.\n- Look for any unusual noises or smells coming from the engine.\n- Check the dashboard for any other signs of problems.\n- Contact a Toyota dealer or a qualified mechanic to get a more detailed diagnosis.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves a standardized powertrain code that requires specialized diagnostic tools and expertise to interpret. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to get it checked by a qualified mechanic to understand what the code means and to prevent any possible long-term issues.",
+ "repair_cost": "The cost of repairs cannot be estimated because the exact cause of the code is not known. Parts and labor costs will depend on what is found to be wrong with the car. At an independent shop, costs could range from $200 to $1,000 or more. At a dealer, the cost could be 30-50% higher.",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the electrical system, including problems with the odometer, digital dashboard, and drive selector. They have also reported issues with the brakes, power steering, and engine overheating. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-003",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F03q4%2F267348%2F2004-toyota-prius-road-test-review-car-and-driver-photo-9350-s-original.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0A7A",
+   "description": "Standardized powertrain code; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": null,
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0A7A. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0A7A"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 185
+}

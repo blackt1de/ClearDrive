@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0606"
+ ],
+ "vehicle": "2001 Volvo S60",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2001 Volvo S60 is showing code P0606 (ECM/PCM Processor). This means the engine control module (computer) may not be processing signals correctly. The vehicle is running at idle (720 RPM, 0 mph) with coolant at 195\u00b0F, which is normal for operating temperature. The engine load is low (22%), and the fuel system is not showing immediate danger. The code\u2019s exact meaning is not fully verified, but no measurements crossed a safety threshold.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine hesitation or rough idle \u2013 The ECM may not adjust fuel/air mix properly.\n2. Warning lights flickering \u2013 Electrical signals to sensors or modules could be unstable.\n3. Difficulty starting \u2013 The ECM might fail to trigger ignition or fuel delivery.\n4. Unusual smell of fuel \u2013 Separately reported by other owners (not directly linked to P0606).",
+ "if_ignored": "- In the next few days/weeks: The ECM could fail completely, causing the engine to stall or stop working.\n- Long-term: Persistent issues might damage other systems (e.g., fuel injectors, sensors).\n- Cost: Repairs could become more expensive if secondary damage occurs.\n- Safety: If the ECM fails while driving, it could lead to sudden loss of power or control.",
+ "quick_checks": "1. Check for loose or corroded wiring near the ECM (under the hood or near the firewall).\n2. Inspect the fuel system for leaks (smell of gas, wet spots under the car).\n3. Rescan for codes using a professional OBD-II scanner to confirm P0606 and check for additional codes.\n4. Have a mechanic test the ECM\u2019s power supply and ground connections.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to diagnose the ECM and access to Volvo-specific software for reprogramming. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic who can test the ECM and inspect the fuel system for leaks.",
+ "repair_cost": "- Parts: $500\u2013$1,000 (ECM replacement, if needed).\n- Labor: $200\u2013$400 (at an independent shop).\n- Total at independent shop: $700\u2013$1,400.\n- Total at dealer: $900\u2013$1,800 (higher labor rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners reported fuel leaks (NHTSA Complaints Database), airbag warning lights, and electrical issues (NHTSA Complaints Database). A recall exists for airbag inflators in some 2001\u20132003 S60 models (NHTSA Recalls Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-101",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F02q3%2F267342%2F2001-volvo-s60-t5-photo-6370-s-original.jpg%3Ffill%3D1%3A1%26resize%3D1200%3A%2A",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0606",
+   "description": "ECM/PCM Processor",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "computer_output",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0606. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0606"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 416
+}

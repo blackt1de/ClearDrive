@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2005 Hyundai ELANTRA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "No trouble codes were found, so your car's computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes normal air, with no turbocharger or supercharger), which is generally simpler and less expensive to maintain. Because it depends on a steady flow of clean air, have the air filter checked at each service. Stay on schedule with routine maintenance.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls:\n- A malfunctioning stop lamp switch (brake light switch) that may keep the brake lights on. Dealers replace the switch free of charge.\n- The right front seat's occupant classification system (OCS) may misclassify a child restraint seat as an adult. Dealers reprogram the OCS electronic control unit (ECU) free of charge.\n- Cracks in the threaded inner ball joints of the steering gearbox assembly. Dealers replace the assemblies free of charge, and owners were instructed not to drive the vehicles.\n\nThe NHTSA Complaints Database includes owner reports of a front driver-side suspension problem, rotted front and rear subframe/suspension crossmembers, an air bag warning light, and a brake light that stayed on.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-017",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzAtzfqHM9_0%2Fmaxresdefault.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 168
+}

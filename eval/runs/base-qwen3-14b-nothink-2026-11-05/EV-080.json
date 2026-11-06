@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2021 Jeep WRANGLER UNLIMITED",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2021 Jeep WRANGLER UNLIMITED is showing code P0420. This means the catalytic converter is not working as efficiently as it should, which can affect how well the car handles emissions and fuel efficiency. The vehicle\u2019s own readings show that the converter is well past its limit, with a measurement of 0.9 against a manufacturer limit of 0.5. This is not a temporary issue and suggests the converter is worn out. The vehicle is currently at operating temperature (195\u00b0F coolant), and the engine is running at idle (720 RPM).",
+ "likely_causes": "1. The catalytic converter is worn out and not functioning properly. This is supported by the evidence that the catalyst monitor measured 0.9 against a manufacturer limit of 0.5.",
+ "symptoms": "1. A noticeable decrease in fuel efficiency. - The catalytic converter is not processing exhaust gases efficiently, which can lead to more fuel being used.\n2. A sulfur or rotten egg smell coming from the exhaust. - This can happen when the catalytic converter is not working properly and unburned fuel is being released.\n3. The check engine light staying on or coming back on. - This is a common indicator that there is a problem with the emissions system.\n4. A rough idle or hesitation when accelerating. - This can occur if the catalytic converter is restricting exhaust flow, causing the engine to run less smoothly.",
+ "if_ignored": "In the next few days or weeks, the catalytic converter may become even more damaged, leading to more expensive repairs. Long-term, the car may fail emissions tests or experience reduced performance. The cost of replacing the catalytic converter could be much higher if it is not addressed early. There are no immediate safety concerns, but ignoring the issue could lead to more serious problems over time.",
+ "quick_checks": "- Get a replacement quote; confirm no upstream fault remains.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and expertise to properly diagnose and replace the catalytic converter. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The issue is not urgent, but it should not be ignored for too long.",
+ "repair_cost": "Parts: $500 - $1,000\nLabor: $300 - $600\nTotal at independent shop: $800 - $1,600\nTotal at dealer: $1,000 - $2,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners have reported issues with the fuel pump cavitating and dying while at idle or under power on the highway, electrical system problems including loss of power and issues with the PIM, and a charging port that became extremely hot and damaged due to electrical arcing. There were also reports of the oil cooler cracking and the vehicle experiencing loss of power after a hybrid battery recall. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-080",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12792%2F2021-Jeep-Wrangler%2520Unlimited-front_12792_032_1886x940_PYV_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "catalyst_assessment",
+   "conclusion": "The converter is well past its limit, not borderline. This reading does not clear itself and the converter is genuinely worn out.",
+   "confidence": "high",
+   "basis": "manufacturer_limit",
+   "next_checks": [
+    "Get a replacement quote; confirm no upstream fault remains"
+   ],
+   "evidence": [
+    {
+     "pointer": "mode06[21]",
+     "restatement": "the catalyst monitor measured 0.9 against a manufacturer limit of 0.5"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Get a replacement quote; confirm no upstream fault remains"
+ ],
+ "safety": {
+  "verdict": "caution",
+  "basis": "manufacturer_limit",
+  "reasons": [
+   {
+    "rule": "manufacturer_limit_exceeded",
+    "statement": "A measurement is past a limit supplied by the vehicle itself, not a rule of thumb: The converter is well past its limit, not borderline. This reading does not clear itself and the converter is genuinely worn out.",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "mode06[21]",
+      "restatement": "the catalyst monitor measured 0.9 against a manufacturer limit of 0.5"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 262
+}

@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2010 Kia SPORTAGE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2010 Kia SPORTAGE is showing code P0335. This means the car\u2019s computer detected a problem with the crankshaft position sensor circuit, which tells the engine when the crankshaft is rotating. The engine is running at 720 RPM with no vehicle speed, and coolant is at 195\u00b0F (normal operating temperature). The engine load is 22%, and intake air is 82\u00b0F. The scan found no immediate danger, but the code is stored. No automated analysis exists for this code yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine hesitation or rough idle \u2013 The sensor may not be sending accurate timing signals.\n2. Check engine light staying on \u2013 The computer stored the code but no urgent fault was detected.\n3. Stalling when idling \u2013 Poor sensor data could disrupt fuel/air mixture.\n4. Reduced power \u2013 The engine may not be operating at full efficiency.",
+ "if_ignored": "In the short term, the car may run normally but could misfire or stall unexpectedly. Long-term, the engine might suffer from uneven fuel burning, increasing emissions and wear. Repair costs could rise if other components are damaged. No immediate safety risk is present.",
+ "quick_checks": "- Check the crankshaft position sensor wiring and connections for corrosion or damage.\n- Inspect the sensor itself for physical damage or loose mounting.\n- Verify the sensor\u2019s electrical resistance with a multimeter (ask a mechanic if unsure).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves electrical diagnostics and requires specialized tools to test the sensor circuit. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within 1-2 weeks to avoid potential engine issues.",
+ "repair_cost": "Parts: $100\u2013$300 (sensor and related components).\nLabor: $150\u2013$400 (dependent on shop).\nTotal at independent shop: $250\u2013$700.\nTotal at dealer: $300\u2013$850 (higher due to dealer markup).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA complaints mention unresolved recalls (23V652000) related to brakes and hydraulic systems, but no specific reports about P0335. Source: NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-091",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2010_KIA_SPORTAGE_LX%2520SPORT%2520UTILITY%25204D_RED_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 406
+}

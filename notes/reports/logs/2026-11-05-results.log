@@ -44,3 +44,17 @@ tokenizer.ggml.normalizer.nfc, tokenizer.ggml.clean_spaces, general.sampling.*; 
 all models unloaded.
 Second attempt (nothing else resident): clean 5/5 and coded 5/5 sections ok, 0 truncated,
 median 289 / 596 tokens (notes/reports/probes/ft-smoke-2026-11-05/).
+
+=== OFFICIAL RUNS, 5090, backend d9ebb11, driver: one backend per condition via scripts/local_ollama.py,
+    /health host checked == 127.0.0.1, all Ollama models unloaded first; eval_run.py then eval_score.py
+- ft-qwen3-14b-v1-2026-11-05 (cleardrive-qwen-ft, think off) 23:00-23:30Z: 132 calls, 0 failed,
+  0 truncated; macro-F1 0.2328, top-1 0.1569, H4 0.400. Fine-tuned touch 1 of 2.
+- base-qwen3-14b-nothink-2026-11-05 (cleardrive-qwen, think off) 23:30-23:52Z: 0 failed, 0 truncated;
+  macro-F1 0.4125, top-1 0.3039, H4 0.0333.
+- base-qwen3-14b-think-2026-11-05 (cleardrive-qwen, think default) 23:52-00:39Z: 0 failed,
+  2 truncated (CL-004, CL-018; 1.5%, gate PASS); macro-F1 0.3893, top-1 0.2451, H4 0.2667.
+  First base thinking-on run to pass the truncation gate.
+- The FT -> base model switch at 23:30Z loaded without the two-model crash.
+- eval_stats.py: every arm's recompute matched its committed scores.json; results/stats.json.
+  Write-up: results/results.md (H1 not supported; H4 supported vs both base runs on the
+  pre-registered bootstrap CI, McNemar p 0.125 vs thinking on, below the 0.50 bar; H2, H3 pending).

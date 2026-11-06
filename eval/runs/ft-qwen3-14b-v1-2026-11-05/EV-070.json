@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0101"
+ ],
+ "vehicle": "2012 Toyota FJ CRUISER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2012 Toyota FJ CRUISER is showing code P0101. The engine computer thinks the mass air flow sensor (the part that measures how much air enters the engine) is giving readings outside the expected range. This scan was run at idle, with engine speed 720 RPM, coolant temperature 195 F and intake air temperature 82 F. No automated analysis exists yet for P0101, so the cause could not be narrowed down. It is not an emergency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer flagged the airflow reading.\n2. Hesitation when accelerating - the fuel mixture may be off.\n3. Rough or unsteady idle - the engine is getting the wrong amount of air.\n4. Worse fuel economy - the computer may add extra fuel to compensate.",
+ "if_ignored": "In the coming days or weeks, the engine may run less smoothly and use more fuel. Over time, a wrong fuel mixture can strain other parts, such as the spark plugs and the catalytic converter (exhaust cleaner), making repairs costlier. Hesitation when pulling into traffic is the main safety concern.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, have a mechanic connect a scan tool and read live airflow data and the fuel mixture adjustments (air and fuel mix the computer adds). You can look for a loose or damaged air intake hose and a dirty air filter yourself.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool that reads live sensor data. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. If the engine starts hesitating or running rough, get it checked sooner.",
+ "repair_cost": "Prices for this vehicle were not available. A mechanic must confirm the cause first, then quote parts and labour for your exact FJ Cruiser. Independent shops usually charge less than dealers.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for incorrect tire placard information on the tire placard, 55 watt bulbs in Toyota Auxiliary Driving Lamp Kits, front seat belt retractors in the access door panels, TRD brake kits, and a Southeast Toyota label recall.",
+ "owner_reports": "The NHTSA Complaints Database has owners reporting rust holes in the body and floor, a rusted fuel tank that may fall, and a corroding frame. One owner says no dealer is willing to fix recalls.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-070",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2012-Toyota-FJ_Cruiser--058-7741_cc2400_032_058.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0101",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0101. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0101"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 119
+}

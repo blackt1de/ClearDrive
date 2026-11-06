@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0011"
+ ],
+ "vehicle": "2017 Hyundai SONATA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2017 Hyundai SONATA is showing code P0011. The engine computer found the camshaft (the shaft that opens the engine's valves) on bank 1 (one side of the engine) timed further ahead than it asked for, or not responding properly. This came from a scan showing the engine at operating temperature. No automated analysis exists for this code yet, so nothing was narrowed down.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored the timing fault.\n2. Rough or uneven idle - mistimed valves disturb smooth running.\n3. Less power when accelerating - wrong timing reduces engine efficiency.\n4. Worse fuel economy - the engine burns fuel less efficiently.",
+ "if_ignored": "In the coming weeks the engine may run rougher or lose power. Over time, an untreated timing fault can lead to wider engine damage and a much larger bill. No safety risk was flagged by this scan.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, have a mechanic read the camshaft timing data with a scan tool and check the engine oil level. You can check the oil level yourself with the engine off and cool.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause is unknown and camshaft timing work needs a scan tool and engine expertise. A professional mechanic should handle this.",
+ "urgency": "This scan does not show anything that would make continued driving risky. Have it checked soon, and sooner if the engine runs badly.",
+ "repair_cost": "Cost figures were not available for this vehicle. A mechanic would need to confirm the cause first, and then a shop could quote parts and labour.",
+ "known_issues": "The NHTSA Recalls Database lists these recalls:\n- Driver's frontal air bag inflator (certain build dates).\n- Smart Junction Box software that may misinterpret turn signals.\n- A trunk latch that may become damaged, preventing opening the trunk from inside.",
+ "owner_reports": "The NHTSA Complaints Database includes these owner reports:\n- A flashing oil warning light.\n- Engine failure while driving, with the engine consuming oil.\n- Smoke from under the hood and power loss, with no oil in the engine.\n- Sudden jolts when powering on and driving.\n- Shifting between 1st and 2nd after engine replacement.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-088",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10688%2F2017-Hyundai-Sonata-front_10688_032_1818x754_W8_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0011",
+   "description": "'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0011. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0011"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 137
+}

@@ -1,0 +1,100 @@
+{
+ "codes": [
+  "P0457"
+ ],
+ "vehicle": "2017 Ford FIESTA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2017 Ford FIESTA is showing code P0457. It means the evaporative emission system (parts that trap fuel vapour from the tank) found a leak. The standard definition says this is often a loose or missing fuel cap. This scan came from an NHTSA complaint: only the codes are known, and no live data was captured. No automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored the leak code.\n2. Faint fuel smell near the car - vapour may be escaping.\n3. Fuel cap feels loose or missing - it may not be properly tightened.\n4. No change in driving - this system mainly handles vapour.",
+ "if_ignored": "The light stays on and can hide a new, more serious fault. Fuel vapour keeps escaping. The car may fail an emissions inspection. A small leak can grow, but without measurements we cannot say how quickly or how costly.",
+ "quick_checks": "No recommended checks list was produced for this scan. These checks would help settle it:\n1. Make sure the fuel cap is firmly tightened.\n2. Have a mechanic run an EVAP leak test (a scan that finds where vapour escapes).",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed, and finding a leak needs a professional EVAP leak test tool. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, so no safety level was assigned. Book a mechanic to test it rather than guessing.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs the confirmed cause from a mechanic's leak test, plus local parts and labour rates. Dealers usually charge more than independent shops.",
+ "known_issues": "The NHTSA Complaints Database complaint describes a dealer finding a leaking canister purge valve (the valve that lets vapour from the canister into the engine). The owner notes Ford has previously identified canister purge valve failures on other Ford vehicles.",
+ "owner_reports": "From the NHTSA Complaints Database: one owner had the check engine light on, with the dealer retrieving P0457 for an EVAP leak. The dealer found the canister purge valve leaking, replaced it at owner expense, and the leak test passed.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-060",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10538%2F2017-Ford-Fiesta-front_10538_032_2400x1800_UX.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0457",
+   "description": "Evaporative Emission Control System Leak Detected (Fuel Cap Loose/Off)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0457. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0457"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 109
+}

@@ -1,0 +1,103 @@
+{
+ "codes": [
+  "P144A"
+ ],
+ "vehicle": "2013 Ford FOCUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2013 Ford FOCUS is showing code P144A. This is a code that relates to the auxiliary emission controls, but the exact meaning is not known for this vehicle. The vehicle's own readings could not be measured, so there is no live data to help understand the problem better. This code is not enough on its own to know what is wrong, but it is a sign that something may need attention.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. A check engine light on the dashboard - This is a general warning that the car's computer has detected an issue.\n2. The car may not respond properly to acceleration - This could be due to a problem with the engine or transmission.\n3. The car may stall or lose power unexpectedly - This could be related to a problem with the fuel system or electrical components.\n4. Strange noises from under the hood - This could be a sign of a mechanical issue or a failing part.",
+ "if_ignored": "- In the next few days/weeks, the car may continue to show the check engine light and may experience intermittent problems such as stalling or poor performance.\n- Long-term, the issue could worsen and lead to more serious mechanical or electrical failures.\n- Repair costs could increase significantly if the problem becomes more complex or causes damage to other parts of the car.\n- There may be safety concerns if the car's performance is affected while driving, especially in traffic or at high speeds.",
+ "quick_checks": "- Check for any visible signs of damage or wear on the engine, transmission, or electrical components.\n- Look for any loose or disconnected wires or hoses under the hood.\n- Check the oil level and condition to ensure there are no signs of leaks or contamination.\n- Have a qualified mechanic read the code with manufacturer-specific tools to get more information about what the code means.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex diagnostic tools and manufacturer-specific information that is not available to the average driver. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "Parts: $0 - $500\nLabor: $100 - $500\nTotal at independent shop: $100 - $1000\nTotal at dealer: $200 - $1500",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the transmission, electrical systems, fuel system, and throttle wiring. These reports came from the NHTSA Complaints Database and NHTSA Recalls Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-030",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8399%2F2013-Ford-Focus-front_8399_032_2400x1800_YZ_nologo.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P144A",
+   "description": "Manufacturer-specific powertrain code, structurally in the auxiliary emission controls group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P144A. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P144A"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 212
+}

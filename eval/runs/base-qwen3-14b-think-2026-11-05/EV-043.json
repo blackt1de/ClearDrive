@@ -1,0 +1,100 @@
+{
+ "codes": [
+  "P0401"
+ ],
+ "vehicle": "2017 Chevrolet VOLT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2017 Chevrolet VOLT is showing code P0401. This code means the exhaust gas recirculation (EGR) system is not moving enough exhaust gas back into the engine, which can affect performance and emissions. The vehicle\u2019s own readings (like engine speed, coolant temperature, or mileage) are not available, so we can\u2019t see how the engine is running in real time. The only evidence is a past NHTSA complaint about the EGR valve failing multiple times on this model.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Hesitation or rough idling \u2013 The engine may feel sluggish or jerk when accelerating.\n2. Check Engine Light \u2013 The light will stay on, and the vehicle may display a warning message.\n3. Reduced power \u2013 The car might struggle to maintain speed, especially under load.\n4. Unusual smell \u2013 A burning odor could come from the EGR system if it\u2019s leaking or clogged.",
+ "if_ignored": "- In the next few days/weeks: The engine may misfire, leading to higher fuel consumption or stalling.\n- Long-term: The EGR valve failure could cause carbon buildup in the engine, leading to expensive repairs.\n- Cost: Repairing the EGR system later may cost more if other parts (like the engine) are damaged.\n- Safety: Sudden loss of power could increase the risk of an accident if it happens while driving.",
+ "quick_checks": "There are no quick checks available for this issue.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to diagnose and replace the EGR valve properly. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The EGR valve has a history of failing on this model, and ignoring it could lead to more serious issues.",
+ "repair_cost": "- Parts: $100\u2013$300 (depending on whether OEM or third-party parts are used).\n- Labor: $200\u2013$500 (at an independent shop).\n- Total at independent shop: $300\u2013$800.\n- Total at dealer: $400\u2013$1,200 (dealers charge 30\u201350% more for parts and labor).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database, another owner reported three failures of the EGR valve on this 2017 Chevrolet VOLT. The first failure was covered under warranty, but subsequent repairs required third-party parts and were not covered.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-043",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10780%2F2017-Chevrolet-Volt-front_10780_032_2400x1800_G1W.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0401",
+   "description": "Exhaust Gas Recirculation Flow Insufficient Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0401. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0401"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 358
+}

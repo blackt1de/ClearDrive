@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P2196"
+ ],
+ "vehicle": "2013 Volkswagen PASSAT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2013 Volkswagen PASSAT is showing code P2196. This means the oxygen sensor (Bank 1, Sensor 1) is sending a signal to the engine computer that the exhaust is too rich (too much fuel). The vehicle\u2019s own readings (like engine speed, coolant temperature, and fuel trims) are unavailable, so we can\u2019t confirm the exact cause. The code is not linked to any known safety recalls for this vehicle, but it\u2019s not clear if it\u2019s a minor issue or something more serious.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on (a common indicator for trouble codes).\n2. The engine may run roughly or hesitate when idling.\n3. Fuel efficiency could drop if the sensor is malfunctioning.\n4. The vehicle might fail an emissions test due to incorrect air-fuel ratios.",
+ "if_ignored": "- In the short term, the engine may run less efficiently, increasing fuel costs.\n- Over time, a faulty oxygen sensor could damage the catalytic converter, leading to expensive repairs.\n- Long-term, the vehicle may fail emissions tests or experience reduced performance.",
+ "quick_checks": "- Have a mechanic inspect the oxygen sensor and its wiring for damage or corrosion.\n- Check for loose or damaged vacuum hoses near the engine.\n- Verify that the engine\u2019s air-fuel mixture is balanced using diagnostic tools.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to diagnose and replace the oxygen sensor, which involves working near hot engine components and accessing areas under the hood. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic soon to avoid potential long-term damage.",
+ "repair_cost": "- Parts: $200\u2013$400 (oxygen sensor replacement).\n- Labor: $100\u2013$200 (depending on shop).\n- Total at independent shop: $300\u2013$600.\n- Total at dealer: $400\u2013$800 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners reported issues with airbags, headlights, and dealership service practices (source: NHTSA Complaints Database). These do not directly relate to the P2196 code.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-024",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8608%2F2013-Volkswagen-Passat-front_8608_032_1792x746_K5K5_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2196",
+   "description": "O2 Sensor Signal Stuck Rich (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2196. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2196"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 339
+}

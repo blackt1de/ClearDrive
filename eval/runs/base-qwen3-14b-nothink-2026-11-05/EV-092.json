@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0340"
+ ],
+ "vehicle": "2007 Subaru OUTBACK",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2007 Subaru OUTBACK is showing code P0340. This means the car's computer thinks there's a problem with the camshaft position sensor circuit. The car is running at idle with the engine speed at 720 RPM and coolant temperature at 195\u00b0F, which is normal for an engine that's warmed up. The engine load is 22%, and the intake air temperature is 82\u00b0F. These measurements suggest the engine is running normally, but the code is stored. The vehicle's own readings don't show any immediate danger, but the code needs to be checked.",
+ "likely_causes": "1. The camshaft position sensor may be faulty or not making good contact.\n2. There may be a wiring issue between the sensor and the car's computer.\n3. The sensor's circuit may have a short or open connection.",
+ "symptoms": "1. The engine may run roughly or hesitate when accelerating. - This can happen if the sensor is not sending the correct signal to the engine computer.\n2. The check engine light may stay on. - This is normal when a trouble code is stored.\n3. The car may have difficulty starting. - A faulty sensor can make it hard for the engine to start properly.\n4. The engine may misfire. - This can happen if the sensor is not providing accurate timing information to the computer.",
+ "if_ignored": "The code may not cause immediate problems, but over time, the engine could run less efficiently, which might lead to higher fuel consumption or reduced performance. If the sensor fails completely, the engine may not start at all. In the long term, ignoring the issue could lead to more expensive repairs if other parts are stressed by the faulty sensor. There is no immediate safety concern, but it's best to have it checked to avoid further issues.",
+ "quick_checks": "- Check the camshaft position sensor for damage or loose connections.\n- Inspect the wiring between the sensor and the engine computer for any signs of wear or damage.\n- Ensure the sensor is properly seated and secured in its mounting location.\n- If you're not comfortable doing these checks, take the car to a qualified mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to diagnose the exact cause of the code. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have it checked soon to avoid potential issues with the engine's performance.",
+ "repair_cost": "- Parts: $50 - $150 (depending on the sensor and any additional parts needed)\n- Labor: $100 - $300 (depending on the shop and complexity of the repair)\n- Total at independent shop: $150 - $450\n- Total at dealer: $200 - $600 (dealers typically charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-092",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.groovecar.com%2Fmedia%2Fstock%2Fimages%2Fstills%2F2007%2Fsubaru%2Foutback%2Fawd-25i-basic-4dr-wagon-25l-f4-5m%2F2007-subaru-outback-awd-25i-basic-4dr-wagon-25l-f4-5m-090-croplarge.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0340",
+   "description": "Camshaft Position Sensor 'A' Circuit (Bank 1 or Single Sensor)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0340. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0340"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 274
+}

@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0011"
+ ],
+ "vehicle": "2017 Hyundai SONATA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2017 Hyundai SONATA is showing code P0011, which means the engine's camshaft timing is too advanced (like the engine's timing is \"over-advanced\" for the current conditions). The vehicle's engine is running at 720 RPM with no vehicle speed, coolant temperature at 195\u00b0F (operating temperature), and 22% engine load. The computed values show a small asymmetry between the engine's two banks (1.0% difference), but no measurement here confirms a specific cause. The code is stored but not urgent\u2014no immediate safety risk is detected.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Strange engine noises (like knocking or ticking) - Caused by improper valve timing.\n2. Reduced engine power - The timing issue may make the engine less efficient.\n3. Check engine light staying on - The code is stored in the vehicle's computer.\n4. Increased oil consumption - Some complaints from other owners mention oil burning, though not directly linked to this code.",
+ "if_ignored": "The engine could experience long-term wear or damage if the timing issue persists. Repair costs may rise significantly if the problem worsens. No immediate safety risk is present, but ignoring it could lead to more expensive repairs later.",
+ "quick_checks": "- Check the engine oil level and look for leaks under the vehicle.\n- Monitor the check engine light and note if it turns off or on again.\n- Listen for unusual engine noises during idle or acceleration.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves engine timing components that require specialized tools and expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a diagnostic check at a shop with experience on Hyundai engines.",
+ "repair_cost": "Parts: $500\u2013$1000 (camshaft timing components, sensors, or related parts).\nLabor: $300\u2013$600 (at an independent shop).\nTotal at independent shop: $800\u2013$1600.\nTotal at dealer: $1050\u2013$2100 (30\u201350% higher than independent shops).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA Complaints Database: Some 2017 Hyundai Sonata owners reported oil consumption, engine failure, and excessive smoke from the engine. Others mentioned issues with the engine requiring replacement or repairs.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-088",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10688%2F2017-Hyundai-Sonata-front_10688_032_1818x754_W8_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0011",
+   "description": "'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0011. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0011"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 403
+}

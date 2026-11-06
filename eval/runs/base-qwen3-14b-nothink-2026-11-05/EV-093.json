@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2019 Subaru FORESTER",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2019 Subaru FORESTER is showing code P0335. This code means the car's computer thinks there is a problem with the crankshaft position sensor, which tells the engine when the crankshaft is moving. The car is running at 720 RPM with the engine cool and not moving, and the engine load is low. The car is at operating temperature, which means it is warmed up. The computer is not showing a big difference between the two sides of the engine, which suggests the problem is not from a big imbalance. The car is not showing signs of a serious problem right now.",
+ "likely_causes": "1. The crankshaft position sensor (which detects the position of the crankshaft) may be faulty or not working properly.\n2. There could be a wiring issue or a broken connection in the circuit that sends signals to the computer from the sensor.",
+ "symptoms": "1. The engine may misfire or run roughly. - This happens if the sensor is not sending the right signals to the engine computer.\n2. The check engine light may stay on. - This is a warning that the computer has detected a problem.\n3. The car may be harder to start. - A faulty sensor can make it harder for the engine to start.\n4. The car may have trouble accelerating smoothly. - This can happen if the engine is not getting the right information about the crankshaft's position.",
+ "if_ignored": "The problem may not get worse immediately, but over time, the car could have trouble starting or running. The engine might misfire, which could lead to more serious issues like damage to the catalytic converter. The repair could become more expensive if the problem gets worse. There is no immediate safety risk, but it is best to get it checked to avoid future problems.",
+ "quick_checks": "- Check the crankshaft position sensor for damage or corrosion.\n- Inspect the wiring and connections to the sensor for any signs of wear or breakage.\n- Use a multimeter to test the sensor's electrical signals.\n- If you are not sure how to do these checks, take the car to a professional mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to diagnose and replace the sensor properly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It is a good idea to get it checked as soon as possible to avoid any long-term issues.",
+ "repair_cost": "- Parts: $50 - $150\n- Labor: $100 - $300\n- Total at independent shop: $150 - $450\n- Total at dealer: $200 - $600",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-093",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12846%2F2019-Subaru-Forester-front_12846_032_1854x888_D4S_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 275
+}

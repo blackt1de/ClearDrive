@@ -1,0 +1,130 @@
+{
+ "codes": [
+  "P0175",
+  "P0301"
+ ],
+ "vehicle": "2012 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2012 Honda PILOT is showing code P0175, which means the engine is getting too much fuel (rich mixture) in bank 2. It is also showing code P0301, which means cylinder 1 is misfiring. The vehicle's own readings were not available, so we can't see what the engine was doing when these codes happened. The misfire code doesn't tell us if it happened when the engine was cold or under load, which affects what we check for. The fuel mixture code could be from a variety of issues, but without more data, we can't be sure.",
+ "likely_causes": "1. A faulty fuel injector in bank 2 could be allowing too much fuel into the engine.\n2. A problem with the mass air flow sensor could be giving incorrect air intake readings, leading to a rich mixture.\n3. A vacuum leak could be causing the engine to run rich by allowing unmeasured air into the system.",
+ "symptoms": "1. The check engine light is on, which is a sign that the engine is not running properly.\n2. The car might run rough or hesitate when accelerating, which can happen if a cylinder is misfiring.\n3. You might smell fuel more strongly than usual, which can happen if the engine is running rich.\n4. The car might be harder to start, especially when cold, if there is a vacuum leak or a bad fuel injector.",
+ "if_ignored": "- In the next few days or weeks, the engine might run less smoothly, and the check engine light might come on again.\n- Over time, the catalytic converter could be damaged by unburned fuel from the misfire, which would be expensive to replace.\n- The repair cost could increase significantly if the problem worsens, especially if the catalytic converter is damaged.\n- There is a safety concern if the misfire gets worse, as it could cause the engine to stall or lose power unexpectedly.",
+ "quick_checks": "- Check for any obvious vacuum leaks by looking for cracked hoses or loose connections under the hood.\n- Inspect the fuel injectors for signs of damage or leakage, especially in bank 2.\n- Use a scan tool to check for any stored freeze frame data related to the misfire code.\n- If you don't have the tools, take the car to a mechanic who can read the freeze frame data and check fuel trim values.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves checking fuel trim values, inspecting fuel injectors, and possibly replacing parts that require special tools and expertise. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. Don\u2019t drive more than necessary until it is checked.",
+ "repair_cost": "- Parts: $200 - $600 (depending on what is faulty, such as a fuel injector or mass air flow sensor)\n- Labor: $150 - $400 (at an independent shop)\n- Total at independent shop: $350 - $1,000\n- Total at dealer: $450 - $1,300 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues such as paint loss, navigation system clock failure, engine misfires, and problems with the airbag system. This information was retrieved from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-041",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2012_HONDA_PILOT_EX-L%2520SPORT%2520UTILITY%25204D_WHITE_stock_desktop_1920x1080.png%3Fv%3D1645501201.533",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0175",
+   "description": "System Too Rich (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0301",
+   "description": "Cylinder 1 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0175) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0301) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0175, P0301"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0175, P0301"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 223
+}

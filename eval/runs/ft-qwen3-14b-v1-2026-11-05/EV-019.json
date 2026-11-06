@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P2111"
+ ],
+ "vehicle": "2010 Ford FUSION",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Ford FUSION is showing code P2111. It is a standardized code in the fuel and air metering group (parts that measure and control the fuel and air entering the engine). Its exact meaning is set by the manufacturer, and we have not verified it. This scan came from an NHTSA complaint narrative, so no live data (real-time sensor readings) was captured. Without that data, we cannot judge how serious it is.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the engine computer stored this code.\n2. Rough or uneven idle - the fuel and air mixture may be off.\n3. Hesitation when accelerating - the engine may not get the fuel it needs.\n4. Worse fuel economy - an incorrect mixture wastes fuel.",
+ "if_ignored": "Because the exact meaning is unconfirmed, we cannot say for sure what follows. Fuel and air metering faults can get worse over time and affect how the engine runs. Cost figures were not available for this vehicle. Safety could not be judged without live data.",
+ "quick_checks": "No recommended checks list was produced for this scan. The missing evidence is a diagnostic rule for P2111 and live data. Both need a scan tool (a computer that reads the engine's sensors), so ask a mechanic to capture them.",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's exact meaning is unverified and needs a professional scan tool to diagnose. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature was missing. Have a mechanic scan it soon rather than guessing.",
+ "repair_cost": "Parts, labour and total prices were not available for this vehicle. A mechanic must confirm the cause with a scan tool before a quote is possible. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for the driver and passenger frontal air bag inflators, including replacement parts that may explode due to propellant degradation. It also lists a recall for the passenger air bag module, whose bracket may deform after a replacement.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of ABS warning lights, brake pedal going to the floor, low brake fluid, ABS and HCU (brake control module) failures, and power steering and advancetrac faults.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-019",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Frgbhalokits.com%2Fcdn%2Fshop%2Ffiles%2FFord-Fusion-Multicolor-Halo-Kit-2010-2012.png%3Fv%3D1753216827%26width%3D2048",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2111. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2111"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 68
+}

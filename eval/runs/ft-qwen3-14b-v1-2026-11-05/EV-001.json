@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0171",
+  "P0174"
+ ],
+ "vehicle": "2004 Nissan SENTRA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Nissan SENTRA is showing code P0171. It is also showing P0174. Both mean the engine computer sees too much air and too little fuel on both sides of the engine (Bank 1 and Bank 2). This scan came from an NHTSA complaint, so no live data or fuel trims (the computer's fuel corrections) were captured. That means the cause could not be narrowed down.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored these codes.\n2. Rough or uneven idle - a lean mixture can make the engine run unevenly.\n3. Hesitation when accelerating - not enough fuel for the incoming air.\n4. Occasional misfires - the fuel and air may not mix properly.",
+ "if_ignored": "Over the coming weeks, the engine may run rougher and use more fuel. Long term, running lean can cause misfires and overheating inside the engine, which can turn a smaller repair into a much more expensive one. Hesitation when pulling out could be a safety concern.",
+ "quick_checks": "No recommended checks list was provided for this scan. The missing evidence is fuel trims at idle and under load. Reading them needs a scan tool that shows live data. Ask a mechanic to do it.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and finding it needs a scan tool that reads live fuel trims. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature and fuel trims were missing. Have a mechanic scan it properly.",
+ "repair_cost": "No part prices, labour times or repair costs were available for this vehicle. A confirmed cause from a fuel trim scan, plus local shop quotes, would be needed to give a figure.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for the passenger air bag inflator. It also lists a crank angle sensor affected by temperature variations on certain 2.5L engines, with dealers reprogramming the ECM (engine computer) free of charge.",
+ "owner_reports": "The NHTSA Complaints Database has owner complaints about air bag recall parts being unavailable or dealers unable to perform the recall. One owner reported a computer system failure causing the vehicle to fail to start at an independent mechanic.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-001",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fimages.ctfassets.net%2Fc9t6u0qhbv9e%2F2004NissanSentraPreviewsummary%2Ffab1c3b7ab47920064cc9a1834ce930f%2F2004_Nissan_Sentra_Preview_summaryImage.jpeg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0174",
+   "description": "System Too Lean (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0171, P0174) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171, P0174"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 50
+}

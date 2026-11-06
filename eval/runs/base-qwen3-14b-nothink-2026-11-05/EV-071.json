@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0102"
+ ],
+ "vehicle": "2009 Toyota YARIS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2009 Toyota YARIS is showing code P0102. This code means the air flow sensor is sending a signal that is too low to the car's computer, which can affect how the engine runs. The car is currently running at 720 RPM with no vehicle speed, and the coolant temperature is 195 degrees Fahrenheit. The engine load is 22%, and the intake air temperature is 82 degrees Fahrenheit. The engine is operating at its normal temperature. No other measurements are available to narrow this down further. This is not an immediate safety risk, but it should be checked.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The engine may run rough or hesitate when accelerating. - This can happen if the air flow sensor is not working properly, leading to incorrect fuel mixtures.\n2. The check engine light may be on. - This is a standard warning that a code has been stored in the car's computer.\n3. The car may not accelerate as smoothly as usual. - A faulty air flow sensor can cause the engine to misfire or lose power.\n4. The car may use more fuel than normal. - Incorrect air flow readings can cause the engine to use more fuel to compensate.",
+ "if_ignored": "- In the next few days or weeks, the engine may run less efficiently, which could cause the car to feel sluggish or use more fuel.\n- Long-term, the engine could suffer damage if the air flow sensor is completely faulty, which could lead to more expensive repairs.\n- The cost to repair could increase if the issue worsens over time.\n- There is no immediate safety risk, but the engine may not perform as well as it should.",
+ "quick_checks": "- Check the air flow sensor for dirt or damage. - This can be done visually and may require cleaning or replacement.\n- Ensure the air filter is clean and not clogged. - A clogged air filter can cause the same type of signal to the computer.\n- Check for loose or damaged wiring near the air flow sensor. - This can be done by a mechanic with the right tools.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to test and replace the air flow sensor properly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. A mechanic can test the air flow sensor and determine if it needs cleaning or replacement.",
+ "repair_cost": "- Parts: $100 - $200\n- Labor: $100 - $150\n- Total at independent shop: $200 - $350\n- Total at dealer: $250 - $400",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-071",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F09q3%2F267589%2F2009-toyota-yaris-5-door-hatchback-photo-291577-s-original.jpg%3Ffill%3D1%3A1%26resize%3D1200%3A%2A",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 253
+}

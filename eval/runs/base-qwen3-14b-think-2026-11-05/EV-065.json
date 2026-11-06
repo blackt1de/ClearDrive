@@ -1,0 +1,109 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2010 Ford F-250 SUPERCAB",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2010 Ford F-250 SUPERCAB is showing code P0171. This means the engine is running too lean (not enough fuel mixed with air) on bank 1. The vehicle\u2019s readings show the engine is adding 18% extra fuel at idle and 4% extra under load to compensate, which matches a pattern caused by air leaking into the engine after the mass airflow sensor. Mileage data was not available for this scan, but the engine is not overheating or stalling, so it\u2019s not immediately risky to drive.",
+ "likely_causes": "1. Air is leaking into the engine after the mass airflow sensor. This could be from a torn or loose intake boot, cracked PCV hoses, or a faulty intake manifold gasket. The fuel trim readings (+18% at idle, +4% under load) show the engine is adding extra fuel to balance the excess air, which is a strong indicator of this type of leak.",
+ "symptoms": "1. Rough idling or stalling when stopping \u2014 the engine struggles to mix fuel properly with the extra air.\n2. Hesitation or loss of power during acceleration \u2014 the engine can\u2019t adjust quickly enough to the lean mixture.\n3. The check engine light staying on \u2014 the computer detects the lean condition repeatedly.\n4. Slight decrease in fuel efficiency \u2014 the engine burns more fuel to compensate for the air leak.",
+ "if_ignored": "In the short term, the engine might misfire or stall, especially when idling. Over time, the lean condition could damage the catalytic converter or cause the engine to run hotter than normal. Repair costs could rise if the air leak worsens or if other components (like the fuel pump) are overworked. No immediate safety risk, but ignoring it may lead to more expensive repairs later.",
+ "quick_checks": "- Inspect the intake boot between the airflow sensor and the throttle body for cracks or looseness.\n- Check PCV hoses and the intake manifold gasket for cracks or loose fittings.\n- Ensure the oil filler cap and dipstick are sealed properly \u2014 a loose cap can let air in.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to inspect the intake system and diagnose the exact leak. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic soon to avoid potential long-term damage.",
+ "repair_cost": "Parts: $200\u2013$500 (for intake boots, gaskets, or PCV hoses)\nLabor: $200\u2013$400 (depending on the complexity of the repair)\nTotal at independent shop: $400\u2013$900\nTotal at dealer: $500\u2013$1,200 (higher labor rates)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database, other 2010 Ford F-250 owners reported issues with the high-pressure fuel pump, steering play, violent shaking at highway speeds (\u201cdeath wobble\u201d), and fuel pump failures. These reports are from the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-065",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nfiempire.com%2Fimagetag%2F197%2Fmain%2Fl%2FUsed-2010-Ford-F250-Super-Duty-Super-Cab-Lariat-Pickup-4D-8-ft-1663274319.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "Air is entering the engine after the mass airflow sensor. A fixed-size leak is a large share of the small airflow at idle and a small share of the large airflow under load, which is exactly the pattern here.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the intake boot between the airflow sensor and the throttle body",
+    "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+    "Check that the oil filler cap and dipstick seal properly"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +18.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +4.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the intake boot between the airflow sensor and the throttle body",
+  "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+  "Check that the oil filler cap and dipstick seal properly"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 380
+}

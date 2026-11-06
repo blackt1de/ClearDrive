@@ -1,0 +1,103 @@
+{
+ "codes": [
+  "P3400"
+ ],
+ "vehicle": "2010 Honda ACCORD",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2010 Honda ACCORD is showing code P3400. This code is part of the auxiliary emission controls group, but its exact meaning is not available in our records. The vehicle\u2019s own readings (like engine speed, coolant temperature, and mileage) are unavailable, so we cannot assess the urgency. No automated analysis exists for this code, and the vehicle did not provide live data or freeze frame information. This means we cannot determine if the issue is serious or minor without further checks.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on \u2014 The vehicle\u2019s computer detects an issue with the emission system.\n2. Unintended acceleration or braking \u2014 Other owners reported sudden acceleration or braking failures, though these may not be directly related to this code.\n3. Stalling or jerking \u2014 Some owners experienced sudden loss of power or stalling, which could indicate a broader engine or emission system problem.\n4. Increased oil consumption \u2014 Excessive oil burning has been reported, which might suggest engine wear or a separate issue.",
+ "if_ignored": "Without diagnosing the root cause, the vehicle may fail emissions tests, experience reduced performance, or develop more serious engine damage over time. If the issue involves the emission system, it could also lead to legal or environmental compliance problems.",
+ "quick_checks": "- Have a mechanic check for live data, freeze frame, fuel trims, or Mode 06 (needed: vehicle support).\n- Consult a diagnostic rule for P3400 (needed: a diagnostic rule for these codes).",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools, access to diagnostic software, and expertise to interpret the code\u2019s meaning. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2014 don\u2019t drive more than necessary. The code\u2019s meaning is unclear, and the vehicle\u2019s data is missing, so it\u2019s important to get a full diagnosis.",
+ "repair_cost": "The cost depends on the underlying issue, which needs diagnosis. Parts and labor vary widely based on what is found.",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA complaints mention issues like unintended acceleration, drive shaft failures, engine misfires, stalling, and oil consumption. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-029",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcloud.iimanager.com%2Fvdata%2Fmandsautosales_net%2F4556178_x1600_01.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P3400",
+   "description": "Standardized powertrain code, in the auxiliary emission controls group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P3400. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P3400"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 344
+}

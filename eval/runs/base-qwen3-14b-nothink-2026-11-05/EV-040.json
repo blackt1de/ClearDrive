@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0520"
+ ],
+ "vehicle": "2014 Jeep CHEROKEE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2014 Jeep CHEROKEE is showing code P0520. This code means the engine oil pressure sensor or switch circuit is not working properly, which can affect the engine's ability to monitor oil pressure. The vehicle's own readings could not be measured, so we do not know the exact condition of the oil pressure or sensor. The code is present, but without more data, it is hard to say how serious it is.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Engine warning light on the dashboard - The car's computer detects a problem with the oil pressure sensor.\n2. No immediate engine performance issues - The engine may still run normally, but the sensor is not reporting correctly.\n3. Oil pressure gauge reading that seems inconsistent - If the car has an oil pressure gauge, it might not show the correct pressure.\n4. No obvious signs of low oil - The oil level may be normal, but the sensor is not working.",
+ "if_ignored": "- In the next few days/weeks, the engine might continue to run normally, but the oil pressure could be undetected if the sensor is faulty.\n- Long-term, if the sensor fails completely, the car might not alert the driver to low oil pressure, which could lead to engine damage.\n- Repair costs could increase if the engine is damaged due to undetected low oil pressure.\n- There is no immediate safety risk, but ignoring the code could lead to more serious issues later.",
+ "quick_checks": "- Check the oil level and condition using the dipstick. If it is low or dirty, top it up or change it.\n- Inspect the oil pressure sensor for visible damage or loose connections.\n- Look for any signs of oil leaks around the engine.\n- If the sensor is accessible, try gently tapping it to see if it resets the code temporarily.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to test and replace the oil pressure sensor, which is located in a hard-to-reach area of the engine. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It is best to have a mechanic check the oil pressure sensor and related components as soon as possible.",
+ "repair_cost": "- Parts: $50 - $150 (oil pressure sensor)\n- Labor: $100 - $300 (depending on the shop and complexity)\n- Total at independent shop: $150 - $450\n- Total at dealer: $200 - $600 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the electrical system, airbags not deploying, PTU failures, transmission issues, and problems with the emergency brake. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-040",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9434%2F2014-Jeep-Cherokee-front_9434_032_2400x1800_PW7.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0520",
+   "description": "Engine Oil Pressure Sensor/Switch Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0520. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0520"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 222
+}

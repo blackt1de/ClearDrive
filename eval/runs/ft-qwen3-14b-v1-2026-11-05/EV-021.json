@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0335"
+ ],
+ "vehicle": "2012 Jeep PATRIOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2012 Jeep PATRIOT is showing code P0335. The engine computer has a problem with the signal from the crankshaft position sensor (a sensor that tells the computer where the engine's main shaft is so it can time fuel and spark). This scan came from an NHTSA complaint narrative, so no live data was captured. No automated analysis exists yet for this code. A sensor or wiring fault is possible.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored the fault.\n2. Hard starting or no start - the computer loses engine position information.\n3. Stalling or cutting out - the signal may drop intermittently.\n4. Rough running or less power - the computer may run backup settings.",
+ "if_ignored": "A crankshaft position signal fault can get worse, and the engine may stall while you are driving. Stalling in traffic is a safety risk. Costs could rise if a wiring fault is left unchecked and causes further damage. We cannot give a figure without pricing data.",
+ "quick_checks": "No recommended checks list was produced for this scan. To settle it, a mechanic should read live data with a scan tool and inspect the crankshaft position sensor wiring and connector. You can look for a loose or damaged plug near the sensor.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been narrowed down, and testing the sensor circuit needs a scan tool and wiring checks. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic diagnose it soon rather than waiting.",
+ "repair_cost": "Repair costs were not available for this vehicle. A price needs a confirmed diagnosis of the sensor or wiring and a quote from an independent shop or dealer.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for the OCR module, which may short circuit and prevent air bags and seat belt pretensioners from deploying. It also lists a fuel tank transfer tube that may interrupt fuel transfer and cause stalling, and a fuel tank assembly with a damaged rollover valve.",
+ "owner_reports": "The NHTSA Complaints Database includes reports of air bag and seat belt recall repairs not completed. It also includes a suspension complaint involving sudden power loss, airbags not deploying in a rear crash, the gas pump shutting off at refuelling, and the car dying from a wiring issue.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-021",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2012_JEEP_PATRIOT_LIMITED%2520SPORT%2520UTILITY%25204D_WHITE_stock_1_desktop.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0335",
+   "description": "Crankshaft Position Sensor 'A' Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0335. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0335"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 70
+}

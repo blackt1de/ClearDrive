@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P219B"
+ ],
+ "vehicle": "2019 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2019 Honda PILOT is showing code P219B. It is a standardized code in the fuel and air metering group (how the engine measures fuel and air), but Honda sets its exact meaning and we have not verified it. This scan came from an NHTSA complaint narrative, so no live data (readings taken while the engine runs) was captured. No automated analysis exists for this code yet.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the engine computer stored this code.\n2. Rough or uneven running - fuel and air may be mismatched.\n3. Hesitation when accelerating - the engine may get the wrong mixture.\n4. Worse fuel economy - the computer may adjust fuel delivery to compensate.",
+ "if_ignored": "Because the code's meaning is unconfirmed, we cannot say what will happen. Fuel and air metering problems can worsen over time and may lead to poor running or higher fuel use. The cost of waiting could not be estimated. Safety could not be judged from this scan.",
+ "quick_checks": "No recommended checks list was produced for this code. To settle it, a mechanic needs a scan tool that reads Honda's own definition of P219B. They also need live data, freeze frame (a snapshot of readings when the code set) and fuel trims (fuel adjustments).",
+ "diy_fix": "This repair is NOT recommended for DIY because the code's meaning is unconfirmed and finding the fault needs a manufacturer-level scan tool. A professional mechanic should handle this.",
+ "urgency": "This scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic read the code properly soon.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed diagnosis of what P219B means on this Pilot, plus local parts and labour rates.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this Pilot covering instrument panel control module software, central network software affecting the rearview camera image, the hood latch striker, Continental tires, and the low-pressure fuel pump inside the fuel tank.",
+ "owner_reports": "An owner in the NHTSA Complaints Database reports that their Pilot started running badly, with these codes appearing suddenly: P0304, P0305, P0306, P0300, P0430 and P219B. They say Honda confirmed bad fuel injectors and a bulletin for an extended warranty for a fuel injection issue.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-053",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13030%2F2019-Honda-Pilot-front_13030_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P219B",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P219B. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P219B"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 102
+}

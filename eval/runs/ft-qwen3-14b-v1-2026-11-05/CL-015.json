@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2018 GMC TERRAIN",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "The scan found no trouble codes, so your 2018 GMC Terrain's computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes normal air, with no turbocharger or supercharger), which generally keeps it simpler and less expensive to maintain. A clean air filter and routine oil changes are the best ways to keep it that way. Keep up with regular servicing, and scan again if a warning light comes on.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls for this vehicle:\n- The air bag sensing diagnostic module (SDM) may not power down correctly when the vehicle is shut off.\n- Rear brake caliper pistons may have insufficient coating, reducing rear brake performance.\n- The high pressure fuel pump may detach from its mounting flange.\n- The start/stop accumulator endcap may have missing bolts.\n- The right front intermediate driveshaft may fracture.\nThe NHTSA Complaints Database lists 2 complaints each for fuel system, gasoline and service brakes, engine, and service brakes, hydraulic.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-015",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12876%2F2018-GMC-Terrain-front_12876_032_2400x1800_GAZ.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 166
+}

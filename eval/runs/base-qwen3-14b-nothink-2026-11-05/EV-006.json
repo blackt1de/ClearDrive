@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0422"
+ ],
+ "vehicle": "2003 Nissan ALTIMA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2003 Nissan ALTIMA is showing code P0422. This means the main catalytic converter is not working as well as it should, which can affect how the car handles emissions. The vehicle's own readings are not available, so we can't see what the engine or other parts are doing right now. This code is not enough on its own to know if it's a big problem or not.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on. - This is how the car tells you there is a problem.\n2. The car might not run as smoothly as usual. - The catalytic converter helps the engine work better.\n3. The car might not pass an emissions test. - The catalytic converter helps reduce harmful gases.\n4. You might smell something unusual coming from the exhaust. - This can happen if the catalytic converter is not working properly.",
+ "if_ignored": "- In the next few days or weeks, the car might not run as well, and the check engine light might stay on.\n- Long-term, the catalytic converter could get worse, leading to more expensive repairs.\n- The car might fail an emissions test if needed.\n- There is no immediate safety risk, but the car might not be as efficient or environmentally friendly.",
+ "quick_checks": "- Check for any visible damage to the exhaust system.\n- Look for any signs of rust or leaks near the catalytic converter.\n- Check if the oxygen sensors are working correctly.\n- Have a mechanic check the catalytic converter with special tools.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to test and replace the catalytic converter. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's best to have it checked by a mechanic soon to avoid more expensive repairs later.",
+ "repair_cost": "- Parts: $500 - $1,000\n- Labor: $200 - $400\n- Total at independent shop: $700 - $1,400\n- Total at dealer: $900 - $1,600",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues such as the engine not starting, faulty crankshaft and camshaft sensors, a detached sunroof, engine stalling, and rusting on the floor pan with a fuel odor. This information came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-006",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fimages.cars.ng%2Fimages%2Fcars-ng%2Fproduct_nissan_altima_se_r_2003_662494_1.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0422",
+   "description": "Main Catalyst Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0422. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0422"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 188
+}

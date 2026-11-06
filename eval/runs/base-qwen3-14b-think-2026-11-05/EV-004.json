@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0174"
+ ],
+ "vehicle": "2002 Ford F-150",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2002 Ford F-150 is showing code P0174. This means the engine is running too lean (too much air, not enough fuel) on Bank 2, which is the side of the engine with cylinders 3 and 4. The vehicle\u2019s own data, like fuel trim readings or engine speed, was not available, so we can\u2019t pinpoint the exact cause. The computed diagnosis says fuel trims (which show how the engine adjusts fuel delivery) were not captured, making it harder to narrow down the problem. This is not an immediate safety risk but needs checking to avoid long-term damage.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2013 The engine struggles to balance air and fuel.\n2. Check engine light staying on \u2013 The computer detects the lean condition.\n3. Decreased fuel efficiency \u2013 The engine burns more fuel to compensate.\n4. Potential misfires \u2013 Unburned fuel or lean conditions can cause incomplete combustion.",
+ "if_ignored": "- In the short term, the engine might run roughly or stall.\n- Long-term, the catalytic converter could overheat and fail (costing $1,000\u2013$3,000 to replace).\n- Lean conditions can damage engine components like valves or pistons.\n- No immediate safety risk, but repairs could become more expensive over time.",
+ "quick_checks": "- Inspect for vacuum leaks (look for cracked hoses or loose connections).\n- Check the air filter for blockages or damage.\n- Ensure the fuel filter is intact and not clogged.\n- Have a mechanic check oxygen sensors and fuel injectors.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires diagnostic tools to read fuel trims and a mechanic\u2019s expertise to identify the root cause (e.g., faulty sensors, vacuum leaks, or fuel delivery issues).",
+ "urgency": "Try to get this looked at in the next few days. Don\u2019t delay, as the issue could worsen.",
+ "repair_cost": "- Parts: $200\u2013$500 (sensors, hoses, or fuel system components).\n- Labor: $100\u2013$300 (independent shop).\n- Total at independent shop: $300\u2013$800.\n- Total at dealer: $400\u2013$1,100 (30\u201350% higher than independent shops).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA complaints:\n1. A fuel tank strap broke due to rust, causing a fuel spill (source: NHTSA Complaints Database).\n2. A spark plug blew out, causing a loud noise (source: NHTSA Complaints Database).\n3. A recall for fuel tank straps with corrosion protection (source: NHTSA Recalls Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-004",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fstatic.tcimg.net%2Fvehicles%2Fprimary%2F14b76c7867c12dea%2F2002-Ford-F-150-white-full_color-driver_side_profile.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0174",
+   "description": "System Too Lean (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0174) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0174"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 319
+}

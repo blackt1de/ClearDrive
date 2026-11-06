@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P2111",
+  "P2135"
+ ],
+ "vehicle": "2009 Ford ESCAPE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2009 Ford ESCAPE is showing code P2111 and P2135. These codes relate to the engine's fuel and air system and the throttle position sensor. The vehicle's own readings such as engine speed, coolant temperature, and vehicle speed are not available, so we cannot see how the engine is running or what it is experiencing. This means we cannot tell for sure what the problem is or how serious it might be. However, the vehicle is not showing any immediate safety issues like smoke, stalling, or loss of control.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The engine may feel sluggish or not respond as expected when you press the accelerator. - This can happen if the fuel or air metering system is not working correctly.\n2. The check engine light may be on. - This is a warning that the computer has detected a problem.\n3. The vehicle may not accelerate smoothly. - This can happen if the throttle position sensor is not working correctly.\n4. The vehicle may jerk or hesitate when accelerating. - This can happen if the fuel or air system is not working properly.",
+ "if_ignored": "- In the next few days or weeks, the vehicle may continue to run poorly, which could lead to more serious problems.\n- Long-term, the engine could suffer damage if the fuel or air system is not working correctly.\n- Repair costs could increase if the problem worsens.\n- There are no immediate safety concerns, but the vehicle may not perform as expected.",
+ "quick_checks": "- Check for any visible leaks under the vehicle.\n- Look for any warning lights on the dashboard.\n- Ensure the gas cap is tight and not damaged.\n- Have a qualified mechanic check the throttle position sensor and fuel system.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex systems like the fuel and air metering system and the throttle position sensor. These systems require special tools and diagnostic equipment that are not typically available to a home mechanic. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a qualified mechanic check the vehicle soon to determine the exact cause of the codes and prevent any potential long-term damage.",
+ "repair_cost": "- Parts: $100 - $500 (depending on the exact issue)\n- Labor: $150 - $400 (depending on the shop)\n- Total at independent shop: $250 - $900\n- Total at dealer: $350 - $1200 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of the 2009 Ford Escape have reported issues with the steering system, fuel system, and electrical system. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-016",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2009_FORD_ESCAPE_HYBRID%2520SPORT%2520UTILITY%25204D_BLACK_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2111",
+   "description": "Standardized powertrain code, in the fuel and air metering group; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "fuel and air metering",
+   "caveat": "This code is standardized but absent from our definition table."
+  },
+  {
+   "code": "P2135",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A'/'B' Voltage Correlation",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2111, P2135. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2111, P2135"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 198
+}

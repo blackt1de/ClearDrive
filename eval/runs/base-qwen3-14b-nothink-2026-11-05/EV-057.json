@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0301"
+ ],
+ "vehicle": "2016 Honda ODYSSEY",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2016 Honda ODYSSEY is showing code P0301, which means the engine is misfiring in cylinder 1. A misfire happens when the spark plug fails to ignite the fuel in that cylinder, causing the engine to run rough. The vehicle's own readings could not be accessed, so we cannot tell exactly when or under what conditions the misfire happened. However, the presence of this code means that unburned fuel could be reaching the catalytic converter, which could cause damage over time. The situation is not urgent, but it needs attention to avoid more serious issues.",
+ "likely_causes": "1. Oil-fouled spark plugs \u2014 this can happen when oil enters the combustion chamber and coats the spark plugs, preventing them from firing properly.\n2. Worn or damaged spark plugs \u2014 over time, spark plugs can degrade and stop working correctly.\n3. Issues with the ignition coil for cylinder 1 \u2014 the ignition coil sends voltage to the spark plug, and if it fails, the spark plug may not fire.\n4. Compression problems in cylinder 1 \u2014 if the piston rings or valves are damaged, the cylinder may not compress properly, leading to a misfire.",
+ "symptoms": "1. The check-engine light is on \u2014 this is a warning from the car\u2019s computer that there is a problem with the engine.\n2. The engine runs rough or vibrates \u2014 this can be felt in the steering wheel or throughout the car when the misfire is happening.\n3. The car may hesitate or stumble when accelerating \u2014 this is because one cylinder is not firing properly, so the engine doesn\u2019t have full power.\n4. A decrease in fuel efficiency \u2014 the engine is not burning fuel as efficiently as it should be.",
+ "if_ignored": "In the next few days or weeks, the misfire could get worse, leading to more frequent check-engine light warnings and rough engine operation. Over time, unburned fuel from the misfire could damage the catalytic converter, which is an expensive part to replace. If left unrepaired, the engine may experience more serious issues, such as damage to the piston rings or valves. The repair costs could increase significantly if other components are affected.",
+ "quick_checks": "1. Check the spark plugs for oil fouling or damage \u2014 this would require a mechanic, as the spark plugs are inside the engine and not easily accessible.\n2. Check the ignition coil for cylinder 1 \u2014 this would also require a mechanic to test the coil with the right tools.\n3. Look for signs of oil leaks around the engine \u2014 oil leaking into the combustion chamber could be causing the spark plugs to foul.\n4. Check for any recent recall notices from Honda \u2014 although no recall related to this specific issue was found, it\u2019s worth confirming.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to test the ignition system and inspect the engine for internal damage. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. The misfire could cause damage to other parts of the engine if left unrepaired for too long.",
+ "repair_cost": "Parts: $100 - $300 (spark plugs, ignition coil)\nLabor: $150 - $300 (depending on the shop)\nTotal at independent shop: $250 - $600\nTotal at dealer: $350 - $900 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported recurring engine misfires associated with oil-fouled spark plugs (source: NHTSA Complaints Database). Some owners mentioned that this issue was not fully repaired after initial spark plug replacements, and some have experienced similar problems with other cylinders.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-057",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10654%2F2016-Honda-Odyssey-front_10654_032_2400x1800_WA.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0301",
+   "description": "Cylinder 1 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0301) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0301"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 239
+}

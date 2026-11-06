@@ -1,0 +1,110 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2009 Chevrolet HHR",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2009 Chevrolet HHR is showing code P0171. The engine is getting too much air or too little fuel on bank 1 (one group of cylinders). The computed diagnosis shows total fuel trim at idle is +14.0% and +17.0% under load. This means the computer keeps adding fuel. No measurement crossed a safety threshold. This scan did not check whether the fuel filter is clean or record mileage.",
+ "likely_causes": "1. Fuel delivery or an airflow sensor reading low. The fuel system sends fuel to the engine, and the airflow sensor measures how much air enters. Evidence: total fuel trim at idle is +14.0% on bank 1, and total fuel trim under load is +17.0% on bank 1. A vacuum leak (air getting in outside the sensor) would fade as load increases.",
+ "symptoms": "1. Check engine light on - the computer stored the lean code.\n2. Rough or uneven idle - too little fuel makes burning uneven.\n3. Hesitation when accelerating - the engine struggles to add enough fuel.\n4. Lower fuel economy - the computer keeps adding fuel to compensate.",
+ "if_ignored": "Over the coming weeks the engine may run rougher, hesitate more and use more fuel. Long-term, running lean can make the engine run hotter and wear faster, which can turn a smaller repair into a bigger one. Hesitation when pulling into traffic is the main safety concern.",
+ "quick_checks": "1. Have a mechanic check fuel pressure against specification. This needs a fuel pressure gauge.\n2. Inspect the mass airflow sensor for contamination, such as dust or oil. Look at the air filter and the sensor's housing.\n3. Ask a shop to check the fuel filter service history.",
+ "diy_fix": "This repair is NOT recommended for DIY because finding the cause needs a fuel pressure gauge and a scan tool, and fuel system work involves fuel that can ignite. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. If the engine starts running worse or stalls, go sooner.",
+ "repair_cost": "Parts and labour prices for this vehicle were not available. A quote needs the confirmed cause first. Dealers usually charge 30-50% more than independent shops. Any qualified mechanic can service this engine.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for: the key being removed with the ignition not in the \"Off\" position; sudden loss of electric power steering assist; the ignition switch; ignition switches sold by UCI-FRAM Group; and the transmission shift cable adjustment clip.",
+ "owner_reports": "The NHTSA Complaints Database reports: a clicking sound at start-up with the air bag warning light on; fuel line leaks near the left rear wheel and the driver's side rear door; a strong fuel odor with excessive fuel consumption; gas leaking from the fuel line near the rear driver's side tire.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-068",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2009_CHEVROLET_HHR_SS%2520SPORT%2520WAGON%25204D_SILVER_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure against specification",
+    "Inspect the mass airflow sensor for contamination",
+    "Check the fuel filter service history"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +14.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +17.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Check fuel pressure against specification",
+  "Inspect the mass airflow sensor for contamination",
+  "Check the fuel filter service history"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 117
+}

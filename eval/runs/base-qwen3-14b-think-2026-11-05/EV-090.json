@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0011"
+ ],
+ "vehicle": "2022 Kia K5",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2022 Kia K5 is showing code P0011. This code means the engine's camshaft timing is not aligned correctly with the crankshaft, which can affect how the engine runs. The vehicle's engine is running at 720 RPM with coolant at 195\u00b0F, and the engine load is 22%. The computed diagnosis shows the engine's timing is slightly off (3% on bank 1, 2% on bank 2), but not severely enough to make driving unsafe. The vehicle is at operating temperature, so the issue isn't due to cold-start conditions. No specific cause for the code was found in the scan data.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light is on - The computer detected a timing issue.\n2. The engine may idle roughly or feel less responsive - Misaligned timing can cause uneven power delivery.\n3. Reduced fuel efficiency - Poor timing can make the engine work harder.\n4. Hesitation during acceleration - The engine may not deliver power smoothly.",
+ "if_ignored": "The engine might continue to run inefficiently, leading to higher fuel costs over time. Long-term, misaligned timing could cause wear on engine components. However, since the safety level is SAFE, there is no immediate risk of breakdown or safety hazard.",
+ "quick_checks": "- Check the camshaft position sensors for damage or loose connections (mechanic needed).\n- Inspect the timing belt/chain for wear or slack (mechanic needed).\n- Verify engine oil level and condition (driver can check).",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves engine components that require specialized tools and knowledge to adjust timing accurately. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check with a mechanic to diagnose the timing issue.",
+ "repair_cost": "Parts: $200 - $500\nLabor: $300 - $800\nTotal at independent shop: $500 - $1,300\nTotal at dealer: $650 - $1,690 (dealers charge 30-50% more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA complaints for this vehicle include issues like transmission failure, PCV valve/Oil Separator failure, fuel system defects, and power loss. These are from the NHTSA Complaints Database and NHTSA Recalls Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-090",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fstatic.overfuel.com%2Fphotos%2F794%2F707484%2F5fd20fe9b9e94e778721ce61b52282b5.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0011",
+   "description": "'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0011. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0011"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 405
+}

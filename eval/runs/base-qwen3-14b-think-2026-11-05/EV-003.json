@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0A7A"
+ ],
+ "vehicle": "2004 Toyota PRIUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Toyota PRIUS is showing code P0A7A. This code is standardized but its exact meaning is not defined in our table, so we cannot say for sure what it means. The vehicle\u2019s own measurements\u2014like engine speed, coolant temperature, and mileage\u2014are unavailable, which limits our ability to diagnose. No automated analysis exists for this code, and no live data or freeze frame was captured. This means we cannot narrow down the issue based on the information we have.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The odometer may stop working (as reported by other owners).\n2. The digital dashboard may go dark, leaving no speedometer or gas gauge.\n3. The drive selector may not stay in the drive position, requiring manual holding.\n4. Phantom braking or loss of power steering assist may occur, as noted in complaints.",
+ "if_ignored": "Without knowing the exact issue, it could lead to unpredictable vehicle behavior, including safety risks (e.g., sudden braking, loss of steering). Over time, electrical or mechanical failures may worsen, increasing repair costs.",
+ "quick_checks": "- Check for recall notices related to your vehicle\u2019s VIN (Toyota may have issued recalls for electrical or steering issues).\n- Inspect the brake system for low pressure or leaks (as mentioned in complaints).\n- Look for signs of electrical system failures, like a dark dashboard or non-functioning odometer.",
+ "diy_fix": "This repair is NOT recommended for DIY because the code\u2019s meaning is unclear and may require specialized tools or expertise to diagnose and fix. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today\u2014don\u2019t drive more than necessary. The lack of measurable data and the presence of a standardized code that cannot be interpreted suggests a potential safety or functional issue that requires immediate attention.",
+ "repair_cost": "Parts: $0\u2013$500 (depending on the issue).\nLabor: $100\u2013$300 (at an independent shop).\nTotal at independent shop: $100\u2013$800.\nTotal at dealer: $150\u2013$1,200 (dealers charge 30\u201350% more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database:\n- Odometer failure and dark digital dash (models 2004\u20132005).\n- Drive selector malfunction during hot weather.\n- Phantom braking, loss of power steering, and engine overheating.\n- Stalling with no restart and instrument panel failure.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-003",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F03q4%2F267348%2F2004-toyota-prius-road-test-review-car-and-driver-photo-9350-s-original.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0A7A",
+   "description": "Standardized powertrain code; definition not in our table.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": null,
+   "caveat": "This code is standardized but absent from our definition table."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0A7A. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0A7A"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 318
+}

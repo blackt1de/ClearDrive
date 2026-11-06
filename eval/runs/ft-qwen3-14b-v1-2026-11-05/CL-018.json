@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2018 Hyundai SONATA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your scan found no trouble codes, so your car's computer is not reporting any problems right now. Your engine is naturally aspirated (it breathes normal air, with no turbocharger or supercharger), which keeps it simpler to maintain. Because it depends on a steady flow of clean air, have the air filter checked at each service. Keep up with routine maintenance and scan again if a warning light appears.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists a recall (Hyundai number 208) for certain 2017-2018 Sonata vehicles. The trunk latch may become damaged, preventing the opening of the trunk from the inside. Dealers will replace the trunk latch base free of charge. Hyundai customer service: 1-855-371-9460.\nThe NHTSA Complaints Database lists 3 engine complaints, including large oil consumption. It also lists 2 fuel/propulsion system complaints, including a defective fuel filter housing leaking internally. It lists 2 structure/engine complaints, including peeling paint, and 1 each for a failing strut tower and hesitation after the 9C2 Emissions recall.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-018",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12700%2F2018-Hyundai-Sonata-front_12700_032_1807x761_S3_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 169
+}

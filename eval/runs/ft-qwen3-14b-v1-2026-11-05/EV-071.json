@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0102"
+ ],
+ "vehicle": "2009 Toyota YARIS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2009 Toyota YARIS is showing code P0102. This means the mass air flow sensor (the part that measures how much air enters the engine) is sending a signal that is too low. This scan did not narrow down the cause, because no automated analysis exists yet for P0102. The readings taken were: engine speed 720 RPM, coolant temperature 195 F, and at operating temperature. Codes are stored, but nothing here makes driving risky.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer flagged the low signal.\n2. Rough or uneven idle - the engine gets the wrong fuel amount.\n3. Hesitation when accelerating - fuel and air are poorly balanced.\n4. Worse fuel economy - the engine may run less efficiently.",
+ "if_ignored": "Over the coming days or weeks, the engine may run worse, with hesitation or stalling, and use more fuel. Long term, a poor fuel mixture can strain other parts, making the eventual repair more expensive. Stalling in traffic is the main safety concern.",
+ "quick_checks": "This scan produced no recommended checks list. To settle it, a mechanic would read the air flow sensor's signal with a scan tool and inspect its wiring and plug. You can check that the sensor's plug is firmly connected and that the air filter is not clogged.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been narrowed down, and confirming it needs a scan tool that reads sensor signals. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. If the engine stalls or runs badly, go sooner.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A confirmed cause and a quote from a local shop are needed. Dealers usually charge 30-50% more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls covering the passenger frontal air bag inflator and the driver's airbag module, including 2009-2011 Yaris models. The remedy is replacement of the inflator or air bag assembly by dealers, free of charge.",
+ "owner_reports": "The NHTSA Complaints Database includes owner complaints about a front suspension noise, airbags, an airbag not deploying in a rear-end crash, smoke from the driver's side front door, and waiting for a recall part.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-071",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fhips.hearstapps.com%2Fhmg-prod%2Famv-prod-cad-assets%2Fimages%2F09q3%2F267589%2F2009-toyota-yaris-5-door-hatchback-photo-291577-s-original.jpg%3Ffill%3D1%3A1%26resize%3D1200%3A%2A",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0102",
+   "description": "Mass or Volume Air Flow Sensor 'A' Circuit Low Input",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0102. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0102"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 120
+}

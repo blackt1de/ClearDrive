@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0121"
+ ],
+ "vehicle": "2009 Toyota COROLLA",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2009 Toyota COROLLA is showing code P0121. This means the car's computer is detecting a problem with the throttle or pedal position sensor, which tells the engine how much gas to use based on how hard you press the accelerator. The vehicle's own readings are not available, so we cannot see what the sensor is actually doing. The code is not enough on its own to know what is wrong, but it is a signal that something needs checking.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The car may not respond smoothly to pressing the accelerator. - The throttle sensor might be sending incorrect signals to the engine.\n2. The engine might hesitate or feel sluggish when you press the gas. - This can happen if the sensor is not working properly.\n3. The check engine light might stay on. - This is a common sign that a trouble code is present.\n4. The car might not accelerate as expected. - The sensor might be sending inconsistent information to the computer.",
+ "if_ignored": "- In the next few days/weeks, the car might feel less responsive or harder to control.\n- Long-term, the problem could get worse and lead to more serious issues with the engine or transmission.\n- Repairs could become more expensive if the problem spreads or causes other parts to fail.\n- There is no immediate safety risk, but the car may not perform as it should.",
+ "quick_checks": "- Check for any loose or damaged wiring near the throttle body.\n- Inspect the throttle position sensor for signs of damage or dirt.\n- Ensure the sensor is properly connected to the computer.\n- If the sensor is damaged or not working, a mechanic should replace it.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise to test and replace the sensor properly. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's best to get it checked as soon as possible to avoid any potential issues.",
+ "repair_cost": "- Parts: $50 - $150\n- Labor: $100 - $300\n- Total at independent shop: $150 - $450\n- Total at dealer: $200 - $600",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of similar vehicles have reported issues such as excessive oil consumption, unexpected steering drift, electrical system problems, and airbag failures. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: EV-014",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2009_TOYOTA_COROLLA_LE%2520SEDAN%25204D_BLACK_stock_desktop_1920x1080.png%3Fv%3D1645507484.853",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0121",
+   "description": "Throttle/Pedal Position Sensor/Switch 'A' Circuit Range/Performance",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0121. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0121"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 196
+}

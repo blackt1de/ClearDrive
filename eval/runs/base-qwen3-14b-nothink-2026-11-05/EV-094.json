@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0401"
+ ],
+ "vehicle": "2020 Subaru LEGACY",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2020 Subaru LEGACY is showing code P0401. This means the car's system is not getting enough exhaust gas recirculated (EGR), which helps reduce engine knocking and emissions. The vehicle is running at idle with an engine speed of 720 RPM, a coolant temperature of 195\u00b0F, and an engine load of 22%. The system detected a small difference (1.0%) between the two sides of the engine, but it's not enough to cause a problem right now. No other measurements are available that could help narrow down the cause.",
+ "likely_causes": "",
+ "symptoms": "1. A check engine light on the dashboard - The car's computer detected an issue with the EGR system.\n2. Reduced fuel efficiency - The EGR system helps the engine run more efficiently.\n3. Rough idle or hesitation - The engine might not be running as smoothly as it should.\n4. Increased emissions - The EGR system helps reduce harmful emissions from the engine.",
+ "if_ignored": "The problem might not get worse in the next few days or weeks, but over time, the engine could run less efficiently, which might lead to higher fuel costs. In the long term, the EGR system could fail completely, which might require more expensive repairs. There are no immediate safety concerns, but it's best to address the issue to avoid potential problems later.",
+ "quick_checks": "- Check the EGR valve for blockage or damage. If you're not sure, have a mechanic inspect it.\n- Look for any signs of damage or blockage in the EGR system hoses and pipes.\n- Ensure the EGR system is clean and free of carbon buildup.\n- Check for any loose or damaged vacuum hoses connected to the EGR system.\n- Inspect the EGR cooler for any signs of damage or leaks.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves inspecting and possibly replacing components of the EGR system, which requires specialized tools and knowledge of the vehicle's emissions system. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have it checked by a mechanic soon to prevent potential issues from developing.",
+ "repair_cost": "Parts: $200 - $500\nLabor: $100 - $300\nTotal at independent shop: $300 - $800\nTotal at dealer: $400 - $1,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "No owner-reported history was retrieved for this vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-094",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13715%2F2020-Subaru-Legacy-front_13715_032_2400x1800_K1X.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0401",
+   "description": "Exhaust Gas Recirculation Flow Insufficient Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0401. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0401"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 276
+}

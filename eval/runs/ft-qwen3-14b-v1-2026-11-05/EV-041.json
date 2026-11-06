@@ -1,0 +1,130 @@
+{
+ "codes": [
+  "P0175",
+  "P0301"
+ ],
+ "vehicle": "2012 Honda PILOT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2012 Honda PILOT is showing code P0175. This means the engine computer sees too much fuel on bank 2 (one side of the engine). It also stored P0301, a misfire (fuel not burning properly) in cylinder 1. This came from an NHTSA complaint, so no live data or fuel trims (the computer's fuel corrections) were captured. It is not an emergency, but it needs attention soon.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough or shaky idle - cylinder 1 is not firing properly.\n2. Hesitation when accelerating - a misfiring cylinder adds less power.\n3. Worse fuel economy - extra fuel is being burned.\n4. Check engine light on - the computer has stored both codes.",
+ "if_ignored": "Unburned fuel from the misfire reaches the catalytic converter (the exhaust part that cleans emissions). This can overheat and damage it, turning a smaller repair into a converter replacement. A misfire can also worsen and cause hesitation in traffic.",
+ "quick_checks": "No recommended checks list was provided for this scan. The missing evidence is fuel trims at idle and under load, plus a freeze frame (a snapshot of conditions when the code set) for the misfire. A mechanic with a scan tool should capture these.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified and finding it needs a scan tool to read live data. A professional mechanic should handle this.",
+ "urgency": "Schedule service within 1-2 weeks. Short trips are fine meanwhile. Go sooner if the engine shakes badly or the light flashes.",
+ "repair_cost": "Repair costs were not available for this vehicle. A price needs the cause identified first, then a quote from a local shop.",
+ "known_issues": "The NHTSA Recalls Database lists several recalls for the passenger frontal air bag inflator and passenger frontal air bag module assembly. They cover 2008-2012 Pilot vehicles and some replacement inflators installed incorrectly.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of the following:\n- body paint loss\n- the navigation clock showing 0:00\n- a loud pop and smoke under the hood\n- a passenger airbag light with a missing passenger weight sensor part\n- a check transmission light with torque converter codes",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-041",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2012_HONDA_PILOT_EX-L%2520SPORT%2520UTILITY%25204D_WHITE_stock_desktop_1920x1080.png%3Fv%3D1645501201.533",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0175",
+   "description": "System Too Rich (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0301",
+   "description": "Cylinder 1 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0175) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0301) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0175, P0301"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0175, P0301"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 90
+}

@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "P0340"
+ ],
+ "vehicle": "2007 Subaru OUTBACK",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2007 Subaru OUTBACK is showing code P0340. The engine computer saw a problem in the electrical circuit of the camshaft position sensor (a sensor that tracks the shaft that opens the engine's valves). This scan's readings showed: engine speed 720 RPM, coolant temperature 195 F, engine load 22.0%, intake air temperature 82.0%. This scan had no automated analysis for P0340, so the cause was not narrowed down. It is not an emergency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored the fault.\n2. Hard starting or no start - the computer needs this sensor's signal.\n3. Rough running or hesitation - fuel and spark timing may be off.\n4. Stalling or reduced power - the engine may protect itself.",
+ "if_ignored": "A faulty sensor signal can get worse. The engine may start running poorly or stall, which is a safety concern in traffic. Over time it can lead to a breakdown and a tow. How much costs could grow cannot be estimated without a confirmed cause.",
+ "quick_checks": "No recommended checks list was provided for this scan. To settle it, have a mechanic use a scan tool to read the camshaft sensor signal and inspect its wiring and connector. They should also check the sensor's power and ground (electrical return path).",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed, and testing the sensor circuit needs diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "This can wait a while, but book a mechanic to read the sensor signal. If the car stalls or starts poorly, go sooner.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A confirmed cause and a quote from a local shop would be needed to give figures.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle covering the passenger air bag inflator module, the ignition switch (WUF-91), and the secondary air injection pump relay (WTM-73) on turbo-charged engines.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of air bag circuit code 72 and a Takata recall, air bag recall 20V003000 declined by a dealer, corroded brake lines with lost brakes, and premature failure of the front CV boots.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-092",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.groovecar.com%2Fmedia%2Fstock%2Fimages%2Fstills%2F2007%2Fsubaru%2Foutback%2Fawd-25i-basic-4dr-wagon-25l-f4-5m%2F2007-subaru-outback-awd-25i-basic-4dr-wagon-25l-f4-5m-090-croplarge.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0340",
+   "description": "Camshaft Position Sensor 'A' Circuit (Bank 1 or Single Sensor)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0340. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0340"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 141
+}

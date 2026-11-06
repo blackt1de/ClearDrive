@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0700"
+ ],
+ "vehicle": "2017 Chevrolet COLORADO",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2017 Chevrolet COLORADO is showing code P0700. This code means the transmission control system is having an issue, and the check engine light is asking for attention. The vehicle's own readings were not available, so we can't see what the engine or transmission were doing at the time. The only evidence we have is a past repair for a similar issue, where the transmission fluid temperature sensor failed. This is not an urgent problem, but it needs to be looked into to find the cause.",
+ "likely_causes": "1. The transmission fluid temperature sensor could be faulty, causing erratic temperature readings.\n2. There may be an issue with the wiring harness connected to the transmission control system.",
+ "symptoms": "1. The check engine light staying on or coming back on after being reset. - This happens when the vehicle's computer detects a problem.\n2. Transmission shifting feeling rough or delayed. - This could be due to incorrect temperature readings affecting the transmission's operation.\n3. The dashboard may show a message about the transmission. - The vehicle's computer may display a warning related to the issue.\n4. No obvious symptoms, but the check engine light is on. - Some issues may not cause immediate problems but still need attention.",
+ "if_ignored": "If you ignore this, the transmission may continue to have issues, which could lead to rough shifting or even a complete failure over time. This could become more expensive to repair if the problem worsens. There are no immediate safety concerns, but driving with a faulty transmission control system may affect how the vehicle performs, especially under heavy load or in hot weather.",
+ "quick_checks": "- Check the transmission fluid level and condition. If it's low or dirty, this may affect the sensor readings.\n- Look for any visible damage to the transmission wiring harness.\n- Reset the check engine light and see if it returns. If it does, it indicates the issue is still present.\n- Monitor for any changes in how the transmission shifts or if the check engine light comes back on.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves checking and possibly replacing sensors or wiring in the transmission control system, which may require special tools or diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have it checked soon to find out the exact cause and prevent any further issues.",
+ "repair_cost": "Parts: $100 - $300 (depending on what is faulty)\nLabor: $200 - $500 (depending on the complexity of the repair)\nTotal at independent shop: $300 - $800\nTotal at dealer: $400 - $1,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners reported a similar issue with the transmission fluid temperature sensor failure. The source of this information is the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-056",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F10553%2F2017-Chevrolet-Colorado%2520Crew%2520Cab-front_10553_032_1813x809_G7C_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0700",
+   "description": "Transmission Control System (MIL Request)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "transmission",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0700. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0700"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 238
+}

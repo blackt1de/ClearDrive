@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0171",
+  "P0174"
+ ],
+ "vehicle": "2005 Ford F-150",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2005 Ford F-150 is showing code P0171 (System Too Lean, Bank 1) and P0174 (System Too Lean, Bank 2). These codes mean the engine is burning too much air and not enough fuel in both sides of the engine. The vehicle\u2019s own data, like fuel trim readings or engine speed, was not captured, so the exact cause cannot be narrowed down. This is common with lean fuel mixtures, which can happen for many reasons. The codes themselves are not immediately dangerous, but they may point to an underlying issue that could worsen over time.",
+ "likely_causes": "- Fuel trim readings were not available, so the cause of the fuel mixture code (P0171, P0174) could not be narrowed.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2014 the engine struggles to balance air and fuel.\n2. The check engine light staying on \u2014 a sign the computer detected a problem.\n3. Decreased fuel efficiency \u2014 burning too much air can make the engine less efficient.\n4. Slight misfires or rough running \u2014 uneven fuel delivery between the engine\u2019s banks.",
+ "if_ignored": "- In the next few days/weeks: The engine may run less smoothly, and fuel economy may drop further.\n- Long-term: The catalytic converter could overheat and fail, which is expensive to replace.\n- Cost: Repairs could become more expensive if the issue worsens (e.g., damaged sensors, fuel system leaks).\n- Safety: While not immediately dangerous, a lean fuel mixture could lead to engine damage if left unaddressed.",
+ "quick_checks": "1. Inspect for vacuum leaks (look for cracked hoses or disconnected parts under the hood).\n2. Check the mass airflow (MAF) sensor for dirt or damage \u2014 it measures air entering the engine.\n3. Ensure the fuel pump and fuel pressure regulator are working properly (a mechanic will need tools for this).",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to diagnose fuel trim issues, test the fuel system, and access parts like the MAF sensor or fuel pressure regulator. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2014 don\u2019t drive more than necessary. The lack of data makes it hard to assess urgency, but the codes should be investigated promptly.",
+ "repair_cost": "- Parts: $200\u2013$800 (depending on what\u2019s faulty, e.g., MAF sensor, vacuum components).\n- Labor: $150\u2013$400 (at an independent shop).\n- Total at independent shop: $350\u2013$1,200.\n- Total at dealer: $450\u2013$1,600 (dealers charge more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA complaints, some 2005 Ford F-150 owners reported issues like engine fires, frame corrosion, shifter cable melting, airbag recall confusion, and faulty rear door mechanisms. These are not directly related to the P0171/P0174 codes but show a range of problems reported by other owners.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-005",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcarfax-vrs.imgix.net%2F2005-Ford-F-150-EX-100447603-24.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  },
+  {
+   "code": "P0174",
+   "description": "System Too Lean (Bank 2)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0171, P0174) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171, P0174"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 320
+}

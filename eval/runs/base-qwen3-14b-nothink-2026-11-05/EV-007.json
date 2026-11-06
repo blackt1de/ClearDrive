@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2004 Toyota MATRIX",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2004 Toyota MATRIX is showing code P0420. This code means the catalytic converter is not working as well as it should, which can affect how well the car reduces harmful emissions. The vehicle did not provide any live data, such as engine speed or coolant temperature, which would help understand how serious the issue is. No on-board monitor results for the catalyst were available, so it's unclear how close the converter is to failing. The car is not showing any immediate safety risks, but more testing is needed to confirm.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. A check engine light on the dashboard - The car's computer detects a problem with the catalytic converter.\n2. A smell of burning or sulfur - This can happen if the catalytic converter is not working properly.\n3. Reduced fuel efficiency - The engine may not be running as efficiently as it should.\n4. A loud noise from the exhaust - This can happen if the catalytic converter is damaged or clogged.",
+ "if_ignored": "If you ignore this issue, the catalytic converter may fail completely, which could cause more expensive repairs. In the long term, the car may not pass emissions tests, and the engine could suffer more damage. The cost of replacing a catalytic converter is high, and driving with a faulty one could also harm the environment. There are no immediate safety concerns, but it's important to address the issue to avoid further problems.",
+ "quick_checks": "- Check if the catalytic converter is damaged or clogged. This requires a mechanic with the right tools.\n- Look for any signs of leaks under the car, which could indicate a problem with the exhaust system. This can be done by the driver.\n- Ensure the oxygen sensors are working properly. This requires a mechanic with the right tools.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and expertise. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It's a good idea to have a mechanic check the catalytic converter as soon as possible to prevent further issues.",
+ "repair_cost": "Parts: $500 - $1,500\nLabor: $200 - $500\nTotal at independent shop: $700 - $2,000\nTotal at dealer: $900 - $2,500 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the power windows, airbags, and visibility. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-007",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fi.redd.it%2F1zkps6fvm1hc1.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "catalyst_assessment",
+   "reason": "On-board monitor results for the catalyst were not available, so how close the converter is to its limit could not be measured \u2014 that is the difference between a marginal reading and a failed converter: mode06 was not captured",
+   "missing": [
+    "Mode 06 catalyst monitor test result"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0420"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 189
+}

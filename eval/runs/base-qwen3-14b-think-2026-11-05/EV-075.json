@@ -1,0 +1,117 @@
+{
+ "codes": [
+  "P0302"
+ ],
+ "vehicle": "2005 Nissan TITAN",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "STOP",
+ "safety_meaning": "High Urgency - Immediate Attention Required",
+ "safety_description": "Continuing to drive could cause permanent damage to your engine, transmission, or other major components. This could turn a $500 repair into a $5,000+ repair.",
+ "safety_action": "Go to a mechanic immediately or have vehicle towed",
+ "dont_panic": "Your 2005 Nissan TITAN is showing code P0302. This means cylinder 2 is misfiring, which happens when the spark or fuel delivery fails in that cylinder. The engine was running at 2400 RPM and 45% load with coolant at 195\u00b0F (operating temperature) when the misfire occurred. Unburned fuel from the misfire can damage the catalytic converter, which is expensive to replace. No mileage data was available to check for long-term patterns.",
+ "likely_causes": "1. The misfire is confined to one cylinder (P0302), pointing to a part specific to cylinder 2, like the ignition coil, spark plug, or fuel injector. Evidence: the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2013 the engine isn\u2019t firing smoothly.\n2. Increased fuel consumption \u2013 misfires reduce efficiency.\n3. The check engine light staying on \u2013 the vehicle\u2019s computer detects the issue.\n4. Slight shaking or vibration \u2013 uneven power from the misfiring cylinder.",
+ "if_ignored": "The catalytic converter could overheat and fail within days or weeks, costing $2,000\u2013$4,000 to replace. Long-term, the engine might suffer from unburned fuel buildup, leading to more expensive repairs. Driving with this issue increases the risk of sudden engine failure or emissions system damage.",
+ "quick_checks": "- Swap the ignition coil for P0302 with a neighboring cylinder and rescan \u2013 if the code follows the coil, it\u2019s faulty.\n- Inspect that cylinder\u2019s spark plug for damage or deposits.\n- Compare fuel injector operation against other cylinders using a mechanic\u2019s tools.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools to test ignition coils and fuel injectors, and improper diagnosis could worsen the issue. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today \u2013 don\u2019t drive more than necessary. The catalytic converter risk means delaying repairs could cause severe damage.",
+ "repair_cost": "Parts: $200\u2013$600 (spark plug, coil, or injector).\nLabor: $150\u2013$400 (mechanic\u2019s time).\nTotal at independent shop: $350\u2013$1,000.\nTotal at dealer: $500\u2013$1,500 (higher labor rates).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "NHTSA complaints mention electrical issues (seatbelt failure, random shutdowns linked to ECU relay recalls), a cracked exhaust manifold (recall completed), and a faulty air conditioning condenser fan. Some owners reported unresolved issues with recalls not covering their vehicle.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-075",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fstatic.overfuel.com%2Fphotos%2F31%2F587504%2Fimage-1.webp",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0302",
+   "description": "Cylinder 2 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "misfire_triage",
+   "conclusion": "The misfire is confined to one cylinder (P0302), which points at a component specific to that cylinder rather than anything shared by the whole engine.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Swap the ignition coil for P0302 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+    "Inspect that cylinder's spark plug",
+    "Compare fuel injector operation against the other cylinders"
+   ],
+   "evidence": [
+    {
+     "pointer": "freeze_frames[P0302]",
+     "restatement": "the misfire was recorded at 2400 RPM and 45% engine load with coolant at 195\u00b0F"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Swap the ignition coil for P0302 with a neighbouring cylinder and rescan \u2014 if the code follows the coil, the coil is the fault",
+  "Inspect that cylinder's spark plug",
+  "Compare fuel injector operation against the other cylinders"
+ ],
+ "safety": {
+  "verdict": "stop_driving",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0302) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0302"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "The misfire occurred while the engine was working hard or fully warm. Raw fuel entering a hot catalytic converter overheats and destroys it, which turns an ignition repair into a converter replacement (heuristic).",
+    "raises_to": "stop_driving",
+    "evidence": [
+     {
+      "pointer": "freeze_frames[P0302].coolant_temp_f",
+      "restatement": "the misfire was recorded with coolant at 195\u00b0F, i.e. at operating temperature (threshold 180\u00b0F, heuristic)"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 390
+}

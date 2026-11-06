@@ -1,0 +1,110 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2009 Chevrolet HHR",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2009 Chevrolet HHR is showing code P0171. This means the engine is running too lean (not getting enough fuel) across all driving conditions. The vehicle\u2019s fuel trim readings show +14% lean at idle and +17% lean under load, which suggests the engine is compensating by adding more fuel than normal. The engine is operating at its normal temperature (195\u00b0F), and no mileage data is available to confirm long-term trends. This is not an immediate safety risk but indicates a fuel or airflow issue needing attention.",
+ "likely_causes": "1. The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).\nevidence [fueltrims[idle].bank1]: total fuel trim at idle is +14.0% on bank 1\nevidence [fueltrims[loaded].bank1]: total fuel trim under load is +17.0% on bank 1",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2014 the engine struggles to balance air and fuel.\n2. The check engine light staying on \u2014 the computer detected the lean condition.\n3. Increased fuel consumption \u2014 the engine may be burning more fuel to compensate for the lean mix.\n4. A fuel odor \u2014 if there\u2019s a leak in the fuel system, it could smell like gasoline.",
+ "if_ignored": "In the short term, the engine may misfire, reducing power and fuel efficiency. Over time, running too lean could damage engine components like pistons or valves. Long-term, this could lead to costly repairs. The issue is not urgent but should be addressed within a few weeks to avoid further complications.",
+ "quick_checks": "- Check fuel pressure against specification (a mechanic will need a fuel pressure gauge for this).\n- Inspect the mass airflow sensor for contamination (look for dirt or debris on the sensor).\n- Check the fuel filter service history (if it\u2019s old or clogged, it could restrict fuel flow).",
+ "diy_fix": "This repair is NOT recommended for DIY because checking fuel pressure requires specialized tools, and inspecting the fuel system safely may need professional equipment. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. Schedule a check within the next 7\u201310 days to avoid potential long-term damage.",
+ "repair_cost": "Parts: $100\u2013$300 (depends on whether the fuel filter, airflow sensor, or fuel pump needs replacing).\nLabor: $150\u2013$400 (varies by shop).\nTotal at independent shop: $250\u2013$700.\nTotal at dealer: $300\u2013$900 (dealers charge 30\u201350% more).",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From NHTSA Complaints Database: Some 2009 Chevrolet HHR owners reported fuel leaks near the rear wheels, strong fuel odors, and check engine lights. Others mentioned airbag warning lights and electrical issues.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-068",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fvexstockimages.fastly.carvana.io%2Fstockimages%2F2009_CHEVROLET_HHR_SS%2520SPORT%2520WAGON%25204D_SILVER_stock_1_desktop.png%3Fwidth%3D920%26format%3Dauto",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "The engine is running lean across the whole load range, which points at fuel delivery or an airflow sensor reading low, rather than at a vacuum leak (a leak would fade as load increases).",
+   "confidence": "moderate",
+   "basis": "heuristic",
+   "next_checks": [
+    "Check fuel pressure against specification",
+    "Inspect the mass airflow sensor for contamination",
+    "Check the fuel filter service history"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +14.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +17.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Check fuel pressure against specification",
+  "Inspect the mass airflow sensor for contamination",
+  "Check the fuel filter service history"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 383
+}

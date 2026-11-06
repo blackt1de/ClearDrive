@@ -1,0 +1,70 @@
+{
+ "codes": [],
+ "vehicle": "2014 Chevrolet SS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Good news: the scan found no trouble codes, so your car's computer is not reporting any problems. Your engine is naturally aspirated (it breathes normal air, with no turbocharger or supercharger), which generally makes it simpler and less expensive to maintain. Keep up with routine oil changes and have the car scanned again if a warning light appears. You are doing the right thing by checking it regularly.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls for the 2014 Chevrolet SS:\n- The driver's seat belt tensioner cable may fatigue and separate from repeated bending over the seat side shield.\n- Corrosion of the connector between the electric power steering module and the torque sensor connector may cause a loss of electric power steering assist.\n- A frontal air bag recall covers certain vehicles, and dealers reflash the SDM software or replace the SDM.\n\nThe NHTSA Complaints Database lists 4 steering complaints, including one where the steering wheel became difficult to turn. It also lists 1 lane departure complaint and 1 engine complaint about the temperature gauge indicating overheating.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: CL-003",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fcimg3.ibsrv.net%2Fibimg%2Fhgm%2F1600x900-1%2F100%2F448%2F2014-chevrolet-ss_100448667.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 154
+}

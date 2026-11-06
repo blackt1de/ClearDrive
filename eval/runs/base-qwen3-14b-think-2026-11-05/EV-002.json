@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2001 Ford WINDSTAR",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2001 Ford WINDSTAR is showing code P0171. This means the engine is running too lean (not enough fuel mixed with air) on Bank 1. The vehicle\u2019s own readings could not be measured, so we don\u2019t know why the fuel mixture is off. The code is not immediately dangerous but could point to a vacuum leak, faulty sensor, or fuel system issue.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Rough idling or hesitation when accelerating \u2013 the engine struggles to mix fuel and air properly.\n2. A check engine light \u2013 the vehicle\u2019s computer detected the lean mixture.\n3. Poor fuel economy \u2013 the engine may be burning more fuel to compensate.\n4. Stalling \u2013 if the lean condition worsens, the engine might fail to keep running.",
+ "if_ignored": "In the short term, the engine might run unevenly or stall unexpectedly. Long-term, the lean condition could damage the catalytic converter (a costly part) or cause engine misfires. Repair costs could rise if other components fail due to the unbalanced fuel mixture.",
+ "quick_checks": "- Inspect for vacuum leaks (smell for fuel odor, listen for hissing).\n- Check the mass airflow (MAF) sensor for dirt or damage.\n- Test fuel pressure with a gauge (if available).\n- Rescan for additional codes using an OBD-II scanner.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools (like a fuel pressure gauge or scanner) and expertise to diagnose the root cause. A professional mechanic should handle this.",
+ "urgency": "Try to get this looked at in the next few days. Don\u2019t drive long distances until the issue is resolved.",
+ "repair_cost": "Parts: $200\u2013$500 (e.g., sensors, vacuum lines). Labor: $200\u2013$400 at an independent shop. Dealer costs would be 30\u201350% higher.",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners reported rear axle fractures due to corrosion (NHTSA Complaints Database) and recalls for rear axle reinforcement brackets (NHTSA Recalls Database).",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-002",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F57%2F2001-2003_Ford_Windstar_Limited.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dindex%26utm_content%3Doriginal",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "fuel_trim_triage",
+   "reason": "Fuel trim readings were not available, so the cause of the fuel mixture code (P0171) could not be narrowed: fuel trim was not captured",
+   "missing": [
+    "fuel trims at idle",
+    "fuel trims under load"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature, fuel trims.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 317
+}

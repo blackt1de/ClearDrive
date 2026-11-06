@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P1450"
+ ],
+ "vehicle": "2018 Ford FOCUS",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2018 Ford FOCUS is showing code P1450. This is a code that Ford defines specifically, but we don\u2019t know its exact meaning yet. The vehicle\u2019s own readings are not available, so we can\u2019t see what the engine or other parts are doing right now. This code is part of the auxiliary emission controls group, but without more information, we can\u2019t say for sure what is wrong. We need more details from a mechanic with Ford-specific tools to figure this out.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. The check engine light may come on. - This happens when the car\u2019s computer detects a problem.\n2. The car may feel sluggish or not respond well to acceleration. - This can happen if there is an issue with the engine or fuel system.\n3. The car may stall or misfire. - This can occur if the engine is not getting the right amount of fuel or air.\n4. There may be unusual noises or vibrations. - This can happen if parts are worn or not working properly.",
+ "if_ignored": "- In the next few days/weeks, the car may continue to run but with reduced performance or more frequent problems.\n- Long-term, the car could suffer more serious damage, which would be more expensive to repair.\n- The cost could increase significantly if the problem worsens.\n- There may be safety concerns if the car starts to behave unpredictably or loses power unexpectedly.",
+ "quick_checks": "- Check for any visible leaks under the car.\n- Inspect the oil filter and look for signs of metal shavings or debris.\n- Look for any warning lights on the dashboard and note which ones are on.\n- Have a mechanic with Ford-specific tools read the code in more detail.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires special tools and Ford-specific diagnostic equipment. A professional mechanic should handle this.",
+ "urgency": "Go to a mechanic today - don't drive more than necessary.",
+ "repair_cost": "- Parts: $0 - $500\n- Labor: $100 - $500\n- Total at independent shop: $100 - $1000\n- Total at dealer: $200 - $1500 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "From the NHTSA Complaints Database, other owners of similar 2018 Ford Focus vehicles have reported issues such as loss of brakes due to oil leaks, stalling, poor fuel economy, rough idling, and problems with the Canister Purge Valve. Some have also reported issues with the engine power and transmission.",
+ "data_sources": [
+  "SAE J2012 code structure",
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-039",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F12502%2F2018-Ford-Focus-front_12502_032_1796x829_GN_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P1450",
+   "description": "Manufacturer-specific powertrain code, structurally in the auxiliary emission controls group.",
+   "tier": "structural_only",
+   "source": "SAE J2012 code structure",
+   "system": "powertrain",
+   "subsystem": "auxiliary emission controls",
+   "caveat": "The specific meaning of this code is defined by the vehicle manufacturer and has not been verified for this make. A shop with manufacturer service information can read it exactly. Manufacturers are not required to follow the standard subsystem grouping inside their own code block, so the group above is indicative only."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P1450. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P1450"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 221
+}

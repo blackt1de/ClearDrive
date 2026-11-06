@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "P0016"
+ ],
+ "vehicle": "2004 Kia AMANTI",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2004 Kia AMANTI is showing code P0016. The engine computer sees that the crankshaft (the main rotating shaft) and the camshaft (the shaft that opens the valves) are not lining up as expected. The scan recorded totaltrimbank1atidlepct = 3.0, totaltrimbank2atidlepct = 2.0, bankasymmetryatidlepct = 1.0, and atoperatingtemperature = True. No automated analysis exists for P0016, so the cause was not narrowed down. It is not an emergency, but it needs attention.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored the timing mismatch.\n2. Rough or shaky idle - the engine struggles to run evenly.\n3. Less power when accelerating - mistimed valves reduce engine efficiency.\n4. Hard starting or stalling - the computer has trouble timing the engine.",
+ "if_ignored": "A timing mismatch can get worse over time. It may lead to poor running or stalling, which is a safety risk in traffic. If the underlying cause is mechanical, waiting could turn a smaller repair into a larger one.",
+ "quick_checks": "This scan did not produce a list of recommended checks. To settle the cause, a mechanic should use a scan tool to watch the crankshaft and camshaft timing live and inspect the timing parts.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause is unknown, and timing work needs a scan tool and possibly special tools. A professional mechanic should handle this.",
+ "urgency": "It can wait a few weeks, but book a mechanic to diagnose it soon. If the engine stalls or runs badly, go sooner.",
+ "repair_cost": "Repair costs were not available for this vehicle. A price needs a confirmed cause from a mechanic's diagnosis and a quote from a local shop.",
+ "known_issues": "The only sourced information is owner complaints in the NHTSA Complaints Database. It lists owner reports of the car accelerating on its own, stalling with the brakes not engaging, and electrical fires and electrical failures.",
+ "owner_reports": "The NHTSA Complaints Database includes owner reports of the car accelerating on its own while the check engine light came on. Others report stalling, locked steering and brakes not engaging, an electrical fire behind the engine, and the car shutting off on the highway, with a tow truck suggesting an electrical fault.",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-089",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fplatform.cstatic-images.com%2Fin%2Fv2%2Fstock_photos%2F22a0825c-d1d3-4bd1-bc06-0bed5e7111d0%2Ff7befa2b-496b-4475-83cc-388d7fbd4cb5.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0016",
+   "description": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0016. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0016"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 138
+}

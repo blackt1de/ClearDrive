@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P2196"
+ ],
+ "vehicle": "2013 Volkswagen PASSAT",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2013 Volkswagen PASSAT is showing code P2196. This means the front oxygen sensor (a part that measures oxygen in the exhaust) on bank 1 (one side of the engine) is sending a signal that stays stuck on the rich side (too much fuel). This scan came from an NHTSA complaint narrative, so only the code is known. No live data was captured, and no automated analysis exists yet for P2196.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Fuel smell from the exhaust - unburned fuel is leaving the engine.\n3. Worse fuel economy - the engine may be using more fuel than needed.\n4. Rough or hesitant running - the fuel mixture may be off.",
+ "if_ignored": "Over the coming weeks the car may run worse, use more fuel and fail an emissions test. Long term, a rich mixture can overheat the catalytic converter (the exhaust-cleaning part), which is a much costlier repair. Safety could not be judged without live data.",
+ "quick_checks": "No recommended checks list was produced for this scan. What would settle it is a full scan with live data, fuel trims (the computer's fuel corrections) and freeze frame (a snapshot from when the code set). A mechanic with a scan tool should do this.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been identified, and confirming it needs a scan tool that reads live data. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency, including coolant temperature. Have a mechanic read the live data soon rather than guessing.",
+ "repair_cost": "Parts, labour and total costs were not available for this vehicle. A price needs the cause confirmed first, then a quote from an independent shop or a dealer.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for this vehicle: a headlight horizontal aim blocking cap that may not have been installed (94L9), the driver's frontal air bag inflator (69Q9), and debris contaminating the air bag clock spring. It also lists a driveshaft heat shield recall for Passats with diesel engines and Direct-Shift Transmissions.",
+ "owner_reports": "The NHTSA Complaints Database includes owners reporting air bag recalls, with parts unavailable or no dealer assistance. One owner reported a passenger headlight going out, not the bulb or fuse. Another reported a dealer refusing free federal campaigns until diagnostic and repair fees were paid.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-024",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8608%2F2013-Volkswagen-Passat-front_8608_032_1792x746_K5K5_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P2196",
+   "description": "O2 Sensor Signal Stuck Rich (Bank 1, Sensor 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P2196. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P2196"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 73
+}

@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0520"
+ ],
+ "vehicle": "2014 Jeep CHEROKEE",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2014 Jeep CHEROKEE is showing code P0520. The engine computer found a fault in the circuit of the oil pressure sensor or switch (the part that reports how hard oil is being pushed through the engine). This scan came from an NHTSA complaint narrative, so no live data or freeze frame (a snapshot of readings when the code set) was captured. No automated analysis exists yet for this code.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this fault.\n2. Oil pressure warning light flickering - the sensor signal is unreliable.\n3. Oil pressure warning light stays on - the computer is not getting a normal signal.\n4. Engine ticking or knocking - possible if oil pressure is genuinely low.",
+ "if_ignored": "If only the sensor or its wiring is faulty, you lose a reliable oil pressure warning. If oil pressure is genuinely low, the engine can be badly damaged, which costs far more than a sensor repair. A sudden engine failure could be a safety risk.",
+ "quick_checks": "No recommended checks list was produced for this scan. As a general step, with the engine off and cool, check the oil level on the dipstick. Then have a mechanic measure the actual oil pressure with a mechanical gauge and test the sensor wiring.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause is unconfirmed and confirming it needs a mechanical oil pressure gauge and circuit testing. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature was missing. Have a mechanic check it soon, and stop if the oil warning light appears.",
+ "repair_cost": "Part prices and labour times were not available for this vehicle. A quote needs the confirmed cause from a mechanic's test and local shop rates.",
+ "known_issues": "The NHTSA Recalls Database lists these recalls: transmission software that may shift to neutral on 3.2L engines; a software flash on the engine or powertrain control module; Kidde fire extinguishers; seat fasteners not tightened properly; and 9-speed automatic transmission sensor clusters that may shift to neutral.",
+ "owner_reports": "The NHTSA Complaints Database reports: a mileage discrepancy after a private sale; airbags not deploying after front end damage; Active Drive 2 PTU (power take-up unit) failure causing loss of power; a transmission light with PTU back order; and the E-brake engaging, blamed on a rear storage leak shorting the E-brake electrical system.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-040",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F9434%2F2014-Jeep-Cherokee-front_9434_032_2400x1800_PW7.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0520",
+   "description": "Engine Oil Pressure Sensor/Switch Circuit",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "vehicle_speed_idle",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "no_rule_for_code",
+   "reason": "No automated analysis exists yet for P0520. These codes are reported but were not narrowed down by this scan.",
+   "missing": [
+    "a diagnostic rule for these codes"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0520"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 89
+}

@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2020 Hyundai TUCSON",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2020 Hyundai TUCSON is showing code P0420. This means the catalytic converter, which helps reduce harmful emissions, may not be working as well as it should. The vehicle\u2019s own readings could not be checked because important data like engine speed, coolant temperature, and others were not available. This makes it hard to know exactly how serious the problem is. The code could be caused by a variety of things, and more information would help pin it down.",
+ "likely_causes": "1. The catalytic converter may be failing or partially blocked.\n2. There could be a problem with the oxygen sensors that monitor the converter\u2019s efficiency.\n3. A leak in the exhaust system might be affecting the converter\u2019s performance.\n4. The engine might be running too rich (too much fuel), which can damage the converter over time.",
+ "symptoms": "1. A check engine light that stays on.\n2. A smell of burnt fuel or a sulfur-like odor from the exhaust.\n3. Reduced fuel efficiency or a slight decrease in engine performance.\n4. Increased noise from the tailpipe, especially when the engine is idling.",
+ "if_ignored": "- In the next few days or weeks, the catalytic converter may become more damaged, which could lead to more expensive repairs.\n- Over time, the converter could fail completely, which would cause more serious issues with emissions and engine performance.\n- The cost of replacing a failed catalytic converter can be significantly higher than fixing the problem early.\n- There is no immediate safety risk, but ignoring the issue may lead to more problems in the future.",
+ "quick_checks": "- Check for any visible leaks or damage in the exhaust system.\n- Inspect the oxygen sensors for signs of damage or dirt.\n- Look for any signs of oil or fuel leaking into the exhaust system.\n- If you have access to a scan tool, check the oxygen sensor readings and fuel trim values.\n- If any of these checks are beyond your ability, take the vehicle to a qualified mechanic.",
+ "diy_fix": "This repair is NOT recommended for DIY because it involves complex diagnostic tools, special equipment, and potentially dangerous work on the exhaust system. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don\u2019t forget about it. It\u2019s best to have a mechanic check the catalytic converter and related components as soon as possible to avoid further damage.",
+ "repair_cost": "- Parts: $500 - $1,500 (catalytic converter, oxygen sensors, or exhaust parts)\n- Labor: $200 - $500 (depending on the complexity of the repair)\n- Total at independent shop: $700 - $2,000\n- Total at dealer: $900 - $2,500 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of similar vehicles have reported issues with the engine causing oil to heat at unusual levels, damaging exhaust parts and triggering check engine lights. Some owners also mentioned that after an emissions update, the car sputtered and had increased noise from the tailpipe. These reports came from the NHTSA Complaints Database.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-049",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F13599%2F2020-Hyundai-Tucson-front_13599_032_2400x1800_TW3.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "catalyst_assessment",
+   "reason": "On-board monitor results for the catalyst were not available, so how close the converter is to its limit could not be measured \u2014 that is the difference between a marginal reading and a failed converter: mode06 was not captured",
+   "missing": [
+    "Mode 06 catalyst monitor test result"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Reconstructed from an NHTSA complaint narrative: only the stated trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0420"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner\u2019s manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 231
+}

@@ -1,0 +1,109 @@
+{
+ "codes": [
+  "P0171"
+ ],
+ "vehicle": "2014 Ford F-150 SUPERCAB",
+ "engine": "",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": 720,
+ "speed": 0,
+ "coolant_temp": 195,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Your 2014 Ford F-150 SUPERCAB is showing code P0171. This means the engine is getting too little fuel mixed with air, which can happen if there is a leak in the intake system. The engine is running at a low speed (720 RPM) and the coolant is at operating temperature (195\u00b0F). The fuel trim readings show that the engine is adding extra fuel to compensate for the lean mixture, with +20% at idle and +7% under load. The vehicle's mileage was not available for review. This is not an immediate safety risk, but it should be addressed to keep the engine running smoothly.",
+ "likely_causes": "1. Air is entering the engine after the mass airflow sensor. This can happen if there is a leak in the intake system, such as a cracked hose or a loose connection. The fuel trim readings (+20% at idle and +7% under load) support this pattern.",
+ "symptoms": "1. The engine may feel sluggish or hesitate when accelerating. - This happens because the engine is not getting the right mix of air and fuel.\n2. The check engine light may be on. - This is the vehicle\u2019s way of letting you know there is a problem.\n3. The engine may use more fuel than usual. - The engine is working harder to compensate for the lean mixture.\n4. You may hear a hissing sound from the intake system. - This can indicate a leak somewhere in the system.",
+ "if_ignored": "If you do not fix the issue, the engine may continue to run inefficiently, which could lead to higher fuel costs and potentially damage the engine over time. In the long term, the engine could experience more serious problems, such as overheating or misfiring. Repair costs could increase if the problem worsens, and there may be a risk of the engine not running properly in certain driving conditions.",
+ "quick_checks": "- Inspect the intake boot between the airflow sensor and the throttle body. Look for cracks or damage that could be letting air in.\n- Check PCV hoses and the intake manifold gasket for cracks or loose fittings. These can be sources of air leaks.\n- Check that the oil filler cap and dipstick seal properly. A loose seal can also let air into the system.",
+ "diy_fix": "This repair is NOT recommended for DIY because it requires specialized tools and knowledge to properly inspect and repair the intake system. A professional mechanic should handle this.",
+ "urgency": "This can wait a week or two, but don't forget about it. It is best to have it checked by a mechanic as soon as possible to prevent the issue from getting worse.",
+ "repair_cost": "Parts: $100 - $300\nLabor: $150 - $400\nTotal at independent shop: $250 - $700\nTotal at dealer: $350 - $1,000 (dealers charge more)",
+ "known_issues": "No verified issue history was available for this vehicle.",
+ "owner_reports": "Other owners of this vehicle have reported issues with the fuel/propulsion system, including failed fuel pumps, and problems with the powertrain, such as unexpected downshifting. These reports were retrieved from the NHTSA Complaints Database (api.nhtsa.gov).",
+ "data_sources": [
+  "NHTSA Complaints Database"
+ ],
+ "obd_source": "Synthetic fixture: EV-064",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fwww.nfiempire.com%2Fimagetag%2F1071%2F7%2Fl%2FUsed-2014-Ford-F150-Super-Cab-XLT-Pickup-4D-6-12-ft-1733871824.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [],
+ "code_definitions": [
+  {
+   "code": "P0171",
+   "description": "System Too Lean (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "fuel_air_metering",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [
+  {
+   "rule": "fuel_trim_triage",
+   "conclusion": "Air is entering the engine after the mass airflow sensor. A fixed-size leak is a large share of the small airflow at idle and a small share of the large airflow under load, which is exactly the pattern here.",
+   "confidence": "high",
+   "basis": "heuristic",
+   "next_checks": [
+    "Inspect the intake boot between the airflow sensor and the throttle body",
+    "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+    "Check that the oil filler cap and dipstick seal properly"
+   ],
+   "evidence": [
+    {
+     "pointer": "fuel_trims[idle].bank1",
+     "restatement": "total fuel trim at idle is +20.0% on bank 1"
+    },
+    {
+     "pointer": "fuel_trims[loaded].bank1",
+     "restatement": "total fuel trim under load is +7.0% on bank 1"
+    }
+   ]
+  }
+ ],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [
+  "Inspect the intake boot between the airflow sensor and the throttle body",
+  "Check PCV hoses and the intake manifold gasket for cracks or loose fittings",
+  "Check that the oil filler cap and dipstick seal properly"
+ ],
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_escalation",
+    "statement": "Codes are stored, but no measurement in this scan crossed a threshold that would make continued driving risky.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0171"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 246
+}
