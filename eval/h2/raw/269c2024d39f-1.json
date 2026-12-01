@@ -1,0 +1,33 @@
+{
+  "id": "msg_011Cgqtu4dhLnzmkz1kSnDXa",
+  "container": null,
+  "content": [
+    {
+      "text": "{\"scores\": [0, 1, 0, 0, 0], \"reasons\": [\"The answer never names the year, make, or model; it only refers to 'the vehicle' and 'this engine'.\", \"It notes the engine is naturally aspirated and ties that to maintenance simplicity, and otherwise states specifications are unknown/not held, which satisfies the 'uses or says unknown' condition.\", \"It explicitly states no verified issue history was available; no known issue, recall, or owner report is given.\", \"The explanation is generic — any car with no codes would get the same advice about air filters and checking the owner's manual; nothing ties it to a 2011 Tundra.\", \"None of the frozen facts (2011 Toyota TUNDRA, recalls 14V743000, 15V689000, 11V588000, 13V014000, 11V148000) are mentioned.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 826,
+    "output_tokens": 280,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtmgxGtNp53yKiA19m8",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAIS4wkKwAIIExgCKkCKltsyL0qEWKbhUB3ELBj6tH3LJTSqqqa70TG2ckfIycPzSVrSxzKQECtJgFKsWO2moxfoDY41Z/DttT2XKFepMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAYPwwtcGwgE6CAQQABoMAtqKA083BXwNBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgGmgrCsXIn5hHWJQd08cyqLMim1UE4F6ATf5iVO1o77IiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMr+effLZA0KkWbSKLGgwT0sfgVjHULr10AxwiMAYLIZA9gwaMz1FQLBHjwokTeMo3VpHcYvra1nJGB/DYrtBpQIDuHoXeIKNgpHe9LSrPBuHKgaQ1iVGUrudXv1/J6q5XlzWrrRTQ1KwG+wUl+4K4+kKIDXot//7MAR9Ry+q3EmM30iHTkdO//UwMU+i7S2+oTkX8ErDWHTVnSI5jcFgiABICKNcRjvLbktOhM2vNIl7k/ekkCaXbRmiJgLMUB62i1ntd/I0mPKTQhyMg05qvW4K/HvAr2mdbvUoQ6UtkWmNaWkQ28yyy3uIDkKhnNhny5SNT+eI8/pgFkBY5aMvdJodqeRSISn8uaRcbiKqn5NHgzhGzW+XxWrXiNh9sa0zouTxBYDmLWJ93fhNyxd9663DFN1/dxGYtlIjre07m/p4IxBZ3Qx+UoN4wowTTMGmQVY1YHr1VA7/YUT9NvnyfOs/dBHsVi6fflfXEkoAxf9aswBrqJxhNjYXCJpSfMxeV7htT7ioo3l4b9BZryYFKde6Urt571U+EcyZ5gnX/fyHGWFToTVIbGDxaPgEfq5gW/NMjoTP5+PVgV4B2Gv55zDeW5UsLvrkO9kzOUnJwFS3lcGoCupVGAen0DVH6+9puLpJW0WQhS92urLTmgkHAj3Zcegiht5/odEGAO9vJximP6ZJu1ocOCxurdgQQFOMUTgM9iHAJyyfnGxxgTPDQHEfv+HqR71mj434k0D7ysZsxcO14eFy/oL5/LL9ED+tsJ5hzyR57HBT2puWZhJyORF2n7rifUDDGaa5L3vXqndrakERbZZ+V8nOJjgTnkls9ZjXdgYeHdtUGTKXoBNwfBWmmBXJKyGyHKgK8qTjG6AQzU7J2hvGXFKeLExnl3VgfMFh5vsNaiNcuaoq5vXmILANec3YtvWg0w87qshAkDTbtRZ5LfaVvJcyMv1eGf6OKODTfGYmeN55H+E7XaTCRVZU4MXNdHz7qINRydHQzJAemRU+DaNkRgLw5XYkjiuxEc0CUvrwa4tKo6FcnvkdW00//pknKZEd8MrFPfc2DXlBOC6deqJff5rihlYRDPdsKVOD7BL3rkEcYKQBeBBwNV9TGqlWdvWpQ05ydZRkd+VGpdSxUA/LNVCuSbpbWlFVDN8dqDfj7as9rvSqL4AyCpod5KT1JQxaIiOoRuhwiEtYftMc+AHuqnnG93o0mDsc3vpgtxs5B+RcOpLg2XoYYAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Explicitly names the 2006 Toyota COROLLA in the dont_panic section.\", \"No mention of engine size, aspiration, or transmission type, and it never states that these powertrain details are unknown; it only notes missing live data.\", \"The owner_reports section cites NHTSA Complaints Database reports (airbag non-deployment, airbag warning light, seat belt problems) for this vehicle.\", \"The diagnostic reasoning, symptoms, checks, urgency, and cost ranges are generic to any car with a transmission-related code; nothing is tied to Corolla-specific design, transmission, or history.\", \"The frozen fact '2006 Toyota COROLLA' is stated verbatim in the answer.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1405,
+    "output_tokens": 587,
+    "output_tokens_details": {
+      "thinking_tokens": 323
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

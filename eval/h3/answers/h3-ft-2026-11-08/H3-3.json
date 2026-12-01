@@ -1,0 +1,72 @@
+{
+ "codes": [],
+ "vehicle": "2013 Ford Escape 1.6L EcoBoost",
+ "engine": "1.6L",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "SAFE",
+ "safety_meaning": "Low Urgency - Safe to Drive",
+ "safety_description": "This issue is minor and won't damage your vehicle. You can continue driving normally while scheduling a repair at your convenience.",
+ "safety_action": "Schedule service when convenient",
+ "dont_panic": "Good news: the scan found no trouble codes, so your car's computer is not reporting any problems right now. Your engine is a 1.6L EcoBoost (a small engine with a turbocharger, though this one is listed as naturally aspirated, meaning no forced induction). It is generally simpler and less expensive to maintain. Keep up with routine oil changes and have any warning light checked promptly.",
+ "likely_causes": "",
+ "symptoms": "",
+ "if_ignored": "",
+ "quick_checks": "",
+ "diy_fix": "",
+ "urgency": "",
+ "repair_cost": "",
+ "known_issues": "The NHTSA Recalls Database lists these recalls for certain vehicles of this model year:\n- Shifter cable bushing may detach (18S20).\n- Exterior door handle may make doors hard to close or open while driving (14S03).\n- Engine wiring harness splices to the MAP sensor may send incorrect signals (14S17-S1).\n- Door latches may break (16S30).\n- Air bag RCM (Restraint Control Module) coating may fail (14S21).\nThe NHTSA Complaints Database lists owner reports of difficulty switching from park to drive or reverse, failed steering assist, a fire under the hood, and performance issues after the Eco boost dash icon stopped appearing.",
+ "owner_reports": "",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: H3-3",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Ffile.kelleybluebookimages.com%2Fkbb%2Fbase%2Fevox%2FCP%2F8629%2F2013-Ford-Escape-front_8629_032_1804x911_J1_cropped.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [],
+ "differential": [],
+ "not_assessed": [],
+ "is_synthetic": true,
+ "safety": {
+  "verdict": "ok",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "no_codes",
+    "statement": "No trouble codes are stored, and no rule found a reason to escalate.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "no trouble codes stored"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 451
+}

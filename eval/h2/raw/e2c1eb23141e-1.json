@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtYTdE2u4yaPfd8SJZu",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAISlgkKwAIIExgCKkDPiC/Ij95yITbUAr3nECbI1Gz4NJrAlxQwxpuhvd224aMVnDwLr2dhpJ/JpOKCyKew0dAWb8xdmDsc4kxl1bVSMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAc7uwtcGwgE6CAQQABoMAtqKA083BWa2BCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgq7zk0dv7cMYn1D5MFYZip/q0Od9vqK3GAG1kYTl27OsiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMkkBayDRbS2M7QqE3GgxTeYXdXHRtGDGd5r0iMBz5naPSv/j0lVS5UMvj48btAMhwk1CoBzQORGC0ac/mTMcetHwlguG+Loeuc23HaSqCBjBWKT4UAQeIHN0hAmzLYKfc224y9ROzBg54Ol2dXIhqJzL1zkfPy5JgErF0qb71Wc9Bh2Cix8AVhrOvVSOoss44L4rsYyNru3WkmG8arrsE9TN1h5AzMqa/zbei+/v1UrZHnVufsEk0yH0jlMuVdBvmUnSFnRQOnMcgbKA037jAtCMvqN+lskEOxrso41/VJEancktErNa77/Rg7zrJ22hhZbwKJaVzHGZKPsRSW9xiBPcC3ZVSCNPCWyS/MTefrEQBZOweVrmTzmKsGISmxE0QcpRxHsSCIZQLHDbmFDbylZ7J3FITetB3Tiu9wZvMaFZip0qKSmubQ1B8qEsSUxXY0FQuirccckK9ogyAAyTibIU4+Nw8MRWZ+RnHueIGUxqbIgO9EHga34XZlv49x5Fbsd8hQ4cG6/qctl+dopy/KLwAnkI1mxJk8e7eyrvPwnF8fSn7TXcYVnEJe4RMsOUGCDDTuLMEOK2gPae6aR8kxY0lNlWXYVIRLOIhUvR8pxFsAxJJW6ajEJZ7ekoicw+o1hXRZC6A6vT5VvhrW3I08P5Gg30rs8ZSpPj1SfgwV7Lq/pwvHjynklcHQ5zBdFC2phHrPQs46z+Z/lS0k7RUAAszV/ucT+uZaEasfejBCXHadQOtwEpH/NnpyIGl1XI9I1genKwOkkWeuEcbOjnHFb80JFIpueCRm9P75p/wsWiMkL7xOHK0yRCWYBMDmbmerHYTGm7D6/tyRt4fZFbdI3cCsd1Gq8xeyX3HmzqEPbUqD/lT0lEx3De3DJSnVhAUQC8//kmIjzipdctsyBQ8Sc6Q0De3ThCZYPLZxkvbmS7A8fJSYTvz3zztaoggCjaY7BZwnU0Q8Iegdp+mBQhLLRulJD6lAozpak38PE+/PWKXS79ubmSIr7wkaEgn7hK056lGDAIIOI1VSWFA0D0iPI53sU62K5xQXy85Rkzcg7NUtGpN1ZiILWZy2LRQ9h+U2OVyA15LXMiK6q+TZlN4kJc//krqute0J5yGz64MfAy4GAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Explicitly names the 2022 GMC Sierra 1500 in the first line.\", \"No engine size, aspiration, or transmission details are given, and the answer never states that these powertrain specifics are unknown \\u2014 it only notes that live data and the code definition are missing.\", \"The owner_reports section cites NHTSA Complaints Database reports for this vehicle (engine failure/replacement, transmission failure, limp mode).\", \"The diagnostic reasoning, symptoms, checks, and cost estimates are generic P129F/fuel-air-metering boilerplate that would apply to any vehicle; the retrieved owner reports are not connected to the code or advice.\", \"Mentions the frozen specificity fact '2022 GMC SIERRA 1500' verbatim.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1503,
+    "output_tokens": 576,
+    "output_tokens_details": {
+      "thinking_tokens": 293
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

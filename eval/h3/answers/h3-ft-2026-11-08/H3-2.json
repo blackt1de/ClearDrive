@@ -1,0 +1,102 @@
+{
+ "codes": [
+  "P0420"
+ ],
+ "vehicle": "2011 Toyota Camry 2.5L",
+ "engine": "2.5L",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": null,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "standard",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "UNKNOWN",
+ "safety_meaning": "Could Not Be Determined",
+ "safety_description": "The scan did not return the measurements needed to judge how safe this vehicle is to drive. Treat this as unassessed, not as safe.",
+ "safety_action": "Have the vehicle checked rather than assuming it is fine",
+ "dont_panic": "Your 2011 Toyota Camry 2.5L is showing code P0420. It means the catalytic converter (the exhaust part that cleans emissions) is not cleaning as well as the engine computer expects. Our copy of this definition has not yet been verified against the standard. No live data or catalyst monitor results were captured, so we cannot tell whether the converter is borderline or has failed. It is often not an emergency, but it needs checking.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Check engine light on - the computer stored this code.\n2. Possibly nothing else - this fault can be silent.\n3. Rotten-egg exhaust smell - a struggling converter may not clean fully.\n4. Failed emissions test - the stored code can cause a fail.",
+ "if_ignored": "In the short term the car may drive normally, but the warning light stays on and can hide new faults. Over time, whatever is hurting the converter can damage it further and make the repair more expensive. We cannot judge safety because no live data was captured.",
+ "quick_checks": "No recommended checks list was provided for this scan. The missing evidence is the catalyst monitor test result (Mode 06, the car's own test scores). Ask a mechanic to read it with a scan tool and capture live data.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause has not been confirmed, and confirming it needs a scan tool that reads monitor results. A professional mechanic should handle this.",
+ "urgency": "The scan could not measure enough to judge urgency because coolant temperature was missing. Have a mechanic scan it properly soon.",
+ "repair_cost": "Cost figures were not available for this vehicle. A price needs a confirmed cause first, plus local parts and labour rates. Dealers usually charge more than independent shops.",
+ "known_issues": "ClearDrive local KB (keyed on make/model/year, not engine-specific): P0420 may be triggered by oil burning past piston rings and contaminating the catalytic converter. The 2AZ-FE 4-cylinder engine has a known oil consumption issue. Toyota extended warranty coverage for some VINs. Check oil every 1,000 miles.",
+ "owner_reports": "NHTSA Complaints Database: one owner reports odometer fraud. Others report air bags failing to deploy in a crash. Two owners report a sticky dashboard that caused glare on the windshield, with bubbles and a chemical odor. One owner reports dashboard glare from the sun.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database",
+  "ClearDrive Known Issues KB"
+ ],
+ "obd_source": "Synthetic fixture: H3-2",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fautoimage.capitalone.com%2Fstock-media%2Fevox%2F2011-Toyota-Camry-XLE-1F7-6726_cc2400_032_1F7.png",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0420",
+   "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "emissions",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "catalyst_assessment",
+   "reason": "On-board monitor results for the catalyst were not available, so how close the converter is to its limit could not be measured \u2014 that is the difference between a marginal reading and a failed converter: mode06 was not captured",
+   "missing": [
+    "Mode 06 catalyst monitor test result"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "insufficient_data",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "insufficient_data",
+    "statement": "A safety level could not be assigned because the payload is missing: coolant temperature.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0420"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 450
+}

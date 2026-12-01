@@ -1,0 +1,58 @@
+{
+ "serving": {
+  "model": "cleardrive-qwen-ft",
+  "think": "off"
+ },
+ "health": {
+  "status": "ok",
+  "ai": {
+   "status": "ok",
+   "models": [
+    "cleardrive-qwen-ft:latest",
+    "cleardrive-qwen:latest",
+    "qwen3:14b-q4_K_M",
+    "gemma4:e4b",
+    "sqlcoder:latest",
+    "mistral-large:123b",
+    "qwen3:30b",
+    "gpt-oss:120b",
+    "gpt-oss:20b"
+   ],
+   "host": "127.0.0.1"
+  },
+  "serving": {
+   "model": "cleardrive-qwen-ft",
+   "think": "off"
+  }
+ },
+ "calls": [
+  {
+   "case_id": "warmup",
+   "status": 200,
+   "error": null,
+   "seconds": 13.4,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "H3-1",
+   "status": 200,
+   "error": null,
+   "seconds": 12.2,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "H3-2",
+   "status": 200,
+   "error": null,
+   "seconds": 11.0,
+   "finish_reason": "stop"
+  },
+  {
+   "case_id": "H3-3",
+   "status": 200,
+   "error": null,
+   "seconds": 13.5,
+   "finish_reason": "stop"
+  }
+ ]
+}

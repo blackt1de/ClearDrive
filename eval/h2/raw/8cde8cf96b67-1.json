@@ -1,0 +1,38 @@
+{
+  "id": "msg_011Cgqtagr1FJoGAxZMCdZMJ",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAISiQgKwAIIExgCKkAoSHeRyr/b+KCNSXlf4hsjV6ZhkT+8TQ0Y5tP9wJCXRexmGFHd1lh2wDRhws4eDf3x/zQqt2pSh4T+0H+961gVMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAezuwtcGwgE6CAQQABoMAtqKA083BUZUBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIglL0hE6Ahrgy4ktCl4gwfz8RiwWWN0RfYVpDdt0bkVHwiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMWbjGXtWLCJgyThqPGgwmFJ7U36AawVNYb74iMKGNBbmMNtbd1TIGocbPNiZuLI2+fCoe1Y8gyBS/UMCdWzWAfpOKoIno5kaaj/L73Cr1BPmTDX4oW9OJKA8+I/AAKCoPnAEYJyV/hkBPw0HNbB9Oh3+ckcLBplB/WxX5vc0U0uTZV5yzmpnELOG9dzth9blHukhMmJAHRMMZZpOWefR10orLABEzailR4oHE3k2SUoaALNnl/AtBbg/zutcuuOcO1e5SckC+OI3IhPjn8gtcXriLmrkewzeYvN4tQa5gOCXTMXjHmWwPjJ7uJy1Xw/spFs+EwdadDkqiS9Sr4IomyLrp7M2DjUeypnhsEi4HRAAcq46ZlrQa44mUSHgTjcGuj7WlEGjuWuv8lsarQYi4SmunYtwxb9tWKpiJWo3L303BtxmvDKmRjC1g6u5V3PsK4buVVHTeDqfBfqas7H83vESq97qejn3JLWVu8qvxPRBzTPK8R5N7jO7baARMp5PrnOx7jifRHR1m9a1cyFGfp5ACEF3DeUk2PAddOgBHpvHXhbj9NLv1DAHIsc2u0U8hzQXL6ELdl7Lu8VGShUsCbfNNGmCru45H962E+GKgxolgzl8ZSeiYF6MDLKH+XiKuCQ1ogWFayQMUDFWcYj7xPB+woRKlMyPd6tODsWM10UQZ2zPD9W/oHbpnJFZ8xCRguiqwPwx9D8rS4TZwoQcWw8pBxiBS0WApJ6jhvYUYJQ9z4lkVlG5C+rGQjpl+luXoX/+I7Hn+F8xbSFf4/EkiDoB06t+9vu0r/bImN0ycctJVq67he3fhi1TiRHR7PG2++yLRORVUOMLR5YJKUiJoBqbwSfcr6jlKGrAmorHQNPUhKNgM8uus2OWZnW7u5Zyp4DtnjLDsIUhVLWoRKJJIDErRtin7E/WarqmVuOtCcEoEMZb9GAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Opens with 'Your 2011 Audi Q7 is showing code P0562', naming year, make and model.\", \"No engine size, aspiration or transmission details are given or used; it only refers vaguely to 'this engine' for oil spec and never states that the powertrain details are unknown.\", \"Lists specific NHTSA recalls (fuel pump flange cracking, fuel injection leak, GAWR label, butyl tape interim repair) and owner complaints (CP4 pump failure, sunroof, wipers) drawn from retrieved databases.\", \"The diagnostic explanation, causes, symptoms, checks and urgency are entirely generic P0562 boilerplate; the retrieved Q7-specific recalls/complaints are never connected to the low-voltage code or the advice, and no Q7-specific electrical/charging-system considerations are offered.\", \"The frozen expected specificity fact '2011 Audi Q7' is explicitly stated in the answer.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1409,
+    "output_tokens": 593,
+    "output_tokens_details": {
+      "thinking_tokens": 248
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

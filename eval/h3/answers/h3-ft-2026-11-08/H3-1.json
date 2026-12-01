@@ -1,0 +1,112 @@
+{
+ "codes": [
+  "P0305"
+ ],
+ "vehicle": "2004 Volvo V70 2.5T",
+ "engine": "Turbo",
+ "fuel_type": "",
+ "drive": "",
+ "transmission": "",
+ "supercharged": null,
+ "turbocharged": true,
+ "hybrid": false,
+ "electric": false,
+ "performance_tier": "sport",
+ "mpg_city": "",
+ "mpg_highway": "",
+ "mpg_combined": "",
+ "tank_capacity": "",
+ "horsepower": "",
+ "rpm": null,
+ "speed": null,
+ "coolant_temp": null,
+ "safety_level": "CAUTION",
+ "safety_meaning": "Medium Urgency - Schedule Service Soon",
+ "safety_description": "This issue needs attention within the next 1-2 weeks. Your vehicle is safe for short trips, but the problem will get worse or more expensive if ignored.",
+ "safety_action": "Schedule service within 1-2 weeks",
+ "dont_panic": "Your 2004 Volvo V70 2.5T is showing code P0305. The engine computer detected a misfire (fuel not burning properly) in cylinder 5. No freeze frame (a snapshot of conditions when the code set) was stored, so we cannot tell whether it happened under load or at cold idle. No live data was captured either. It needs attention soon, but it is not an emergency.",
+ "likely_causes": "The available evidence does not narrow this down to a specific cause.",
+ "symptoms": "1. Shaking or rough running at idle - one cylinder is not firing.\n2. Hesitation when accelerating - the engine loses some power.\n3. Check engine light on or flashing - the computer is reporting misfires.\n4. Fuel smell from the exhaust - unburned fuel is leaving the engine.",
+ "if_ignored": "Unburned fuel from the misfiring cylinder reaches the catalytic converter (the exhaust part that cleans emissions). This can overheat and damage it, turning a smaller repair into a converter repair. Rough running may also worsen over time.",
+ "quick_checks": "No list of recommended checks was provided for this scan. To settle the cause, have a shop with a scan tool read the freeze frame and live data for the misfire. Note whether the shaking happens when cold, idling or accelerating.",
+ "diy_fix": "This repair is NOT recommended for DIY because the cause is unknown and finding it needs a scan tool to read freeze frame and live data. A professional mechanic should handle this.",
+ "urgency": "Schedule service within 1-2 weeks. Short trips are fine until then. If the check engine light flashes, go sooner.",
+ "repair_cost": "Parts and labour prices were not available for this vehicle. A cost estimate needs the cause confirmed first, then a quote from a shop. Dealers usually charge more than independent shops.",
+ "known_issues": "The NHTSA Recalls Database lists recalls for: the driver's air bag inflator (R10136); the fuel pump on certain vehicles; the fuel pressure sensor; Cardone master cylinders; and the Garmin 760 portable GPS unit batteries.",
+ "owner_reports": "The NHTSA Complaints Database includes: a fuel odor and leaking flange, with the owner's VIN not on the recall list; a front passenger seat belt locking up; concerns about the steering; and a seat burning.",
+ "data_sources": [
+  "NHTSA Complaints Database",
+  "NHTSA Recalls Database"
+ ],
+ "obd_source": "Synthetic fixture: H3-1",
+ "trim": "",
+ "vehicleImageURL": "/image-proxy?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FEJm82oWDY4E%2Fmaxresdefault.jpg",
+ "mileage": null,
+ "pending_codes": [],
+ "permanent_codes": [],
+ "capability_limitations": [
+  "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+ ],
+ "code_definitions": [
+  {
+   "code": "P0305",
+   "description": "Cylinder 5 Misfire Detected",
+   "tier": "standardized_unverified",
+   "source": "ml/data/sae_j2012.json (not yet verified against SAE J2012)",
+   "system": "powertrain",
+   "subsystem": "ignition_misfire",
+   "caveat": "Standardized code definition. Our copy of the standard table has not yet been verified against the SAE J2012 document."
+  }
+ ],
+ "differential": [],
+ "not_assessed": [
+  {
+   "rule": "misfire_triage",
+   "reason": "No freeze frame was stored for the misfire, so the conditions when it occurred are unknown \u2014 a misfire under load and a misfire at cold idle have different causes and cannot be told apart without it: freeze frame was not captured",
+   "missing": [
+    "freeze frame for the misfire code"
+   ]
+  },
+  {
+   "rule": "capture_limitation",
+   "reason": "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured.",
+   "missing": [
+    "vehicle support"
+   ]
+  }
+ ],
+ "is_synthetic": true,
+ "code_status": [],
+ "recommended_checks": [],
+ "safety": {
+  "verdict": "caution",
+  "basis": "heuristic",
+  "reasons": [
+   {
+    "rule": "misfire_active",
+    "statement": "An active misfire code (P0305) is stored. Unburned fuel from a misfire reaches the catalytic converter, so this needs attention before it becomes a converter repair (heuristic).",
+    "raises_to": "caution",
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0305"
+     }
+    ]
+   },
+   {
+    "rule": "misfire_under_load",
+    "statement": "Whether the misfire happened under load could not be assessed: no freeze frame was stored for it.",
+    "raises_to": null,
+    "evidence": [
+     {
+      "pointer": "dtc_codes",
+      "restatement": "codes present: P0305"
+     }
+    ]
+   }
+  ]
+ },
+ "finish_reason": "stop",
+ "service_recommendations": "The correct oil specification and service interval for this engine are in the owner's manual or on the oil filler cap. We do not yet hold a verified maintenance record for this vehicle.",
+ "scan_id": 449
+}

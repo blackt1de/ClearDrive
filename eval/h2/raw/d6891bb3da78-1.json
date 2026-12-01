@@ -1,0 +1,33 @@
+{
+  "id": "msg_011CgqtkSkUBiUYqr7fqRKov",
+  "container": null,
+  "content": [
+    {
+      "text": "{\"scores\": [1, 0, 0, 0, 1], \"reasons\": [\"The answer explicitly names the 2007 Subaru OUTBACK in the dont_panic section.\", \"No mention of engine size, aspiration (the 2.5L boxer, turbo vs NA), or transmission, and it never states these are unknown; it only defers to the owner's manual for oil spec.\", \"Explicitly states no verified issue history and no owner reports were retrieved; no known issue or recall is given.\", \"The explanation and advice for P0340 are entirely generic and would apply to any vehicle with the code; nothing is tied to Subaru boxer engine layout, sensor location, or model-specific behavior.\", \"The frozen expected specificity fact '2007 Subaru OUTBACK' is stated in the answer.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1536,
+    "output_tokens": 267,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

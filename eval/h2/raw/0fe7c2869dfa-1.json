@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtfsU81PZCNfDSqmnX7",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAIS5goKwAIIExgCKkAASOEqwvP7fo82BhQC9e6UMwQhp90YpHIZVB+eio0whQZqfU7jHcXtQiGKYl53Ea042KTO2WI1CCJRmTF7Ef1FMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAbTvwtcGwgE6CAQQABoMAtqKA083BfemBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgXTBl+sTdgUWXpCFEfACFbrpOW7CPSACsa/MgIiynDloiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIM+i3FKWSdglN52LQUGgzcVzuT5bu0wMWsgnQiMIVU2Jzi7Xu9JW1R/xSIWkgX976wewSH8liLLlB2CLh+2TrsymNi/rni2yqEYkQAPyrSB8UTmuAI7K5EHkdyLL13smNEpv9M2FVPueTrMgfFioxX64iBxoGWRc34UAqz7Ouq2l2NNe5OcBXu5zzN0EkZv4PPfjSHzDR9193GqI0j9Ln0g3PV29wsuP2LbgAn6cIRLjYNoQBQYwqGFWbT0O/mkXsqsz+soK+AzczXngZjaYZwyPl7z3rvOmKDLIzoJy4zkq8/hiWq/W70wudgNbuC8JVNeM+plr/dzxQJFifxZRxX7zuh1yvOKw65J+SPDj6agBVvioF5k9g5fDVqI7Ee+AjzEnCKLEQcVsYVciFYIXRilPzOc5r5Cr/oNM62/n5JIRzJ6IEty3Lp3snst/gLn6gsxsY4c0nkeU4JWkq+EaVmGJZJCLqilsRcHJPxyZIgfVHFZyqLSRTIL5XpXBb0v+9CNf+9XjmrVPoouo3LKF39Uik+7xgAVvbZnZc5oQwjrbGFBu/CW5iFIy5bpV3foEm4Tmzt2sapn3eAmu0yeTxQzV7A4by6oxzT7BKfLXjaGpicXv4crCgGudM9xYkrMBiM4oFQZEonkTIdInLlM2Wri6wVoiaWsiIL+ahna3J0/IMaESMBv+QjBbi2foEYVLreEaSrdyKu7Jscupu3k8vB9ydwM3NyABJjwwPD8Jf915fOQcR6exh1MfZusDAvwAh9521Pce2y+eh74KUdtW9//wFelbitOIl0lGTe9wwSW8byNMyccU1eF6xQ2+ZL6MfCn1jVUKxgIFGYcgv4tmjWZZn1aCmE0Xsy+Wr7Se3JlR8jYh6+DcIXxu4jmKF/iMsZKb2IPNC4sAmtqBM85v4TNxuRVm6MmslZYL2K4wTpDoVJsN1ZF1nYGVCGmJy6/QrpyLdqbVG3Wi3mDF4gqbcf++j0pYoo1kgHI44tEaeOqAg814t8bFDST4L/ac+5FOr4LnF1SVf2+mMCMjT0Uz9iJncAKzT0Up5DcHTwE16MBe0VWxoBZR5LQmJ284FhPEdI+IrnNFhZ3DISEEJiELJo2Y2rEzeoWwL5FlPBqo3h8COxJCyM+YR9viyN7tr0RN5Lx34gEIR5pJj9Z6akmxHR6uoeSrgUEG5kS4gPr0smSPk+MZk1GyVEkAv+cFZX/RWsGNlN70n2sLGpk60utneiIY4IwB3Xy+CyHcMRwg6n3+KlSNGrxquh/d8iA/OErgvJ2PRAgu1K9pNaNf3xTCmPZbEDVN33x/+BIekT78k627Qs+dCM8APAOLDb7xZ+BHOrcqIXeoF0KckBA8IHXKn34Sdcj4KtojEVpUxyhGgndAm0d4rbKe7N/9ysKdvGm0cVnRgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 0, 0, 1], \"reasons\": [\"Explicitly names the 2012 Jeep PATRIOT in the opening line.\", \"No engine size, aspiration or transmission details are used or declared unknown; only says sensor readings could not be retrieved and refers vaguely to 'this engine'.\", \"States no verified issue history was available; the owner-reports note is about 'similar vehicles' with generic categories (fuel system, airbags, electrical, suspension) and gives no specific issue, recall or report for this vehicle.\", \"The diagnosis, symptoms, checks and cost ranges are generic P0335 content applicable to any car; nothing is tied to Patriot-specific sensor location, engine or wiring.\", \"The frozen fact '2012 Jeep PATRIOT' is stated verbatim in the answer.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1484,
+    "output_tokens": 638,
+    "output_tokens_details": {
+      "thinking_tokens": 355
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

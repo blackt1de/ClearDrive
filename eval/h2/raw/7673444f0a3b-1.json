@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtjW5ctkuqJcrZrpE1L",
+  "container": null,
+  "content": [
+    {
+      "signature": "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",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Explicitly names the 2009 Toyota COROLLA in the opening line.\", \"Gives no engine size, aspiration, or transmission details and does not state that the powertrain specifics are unknown; it only notes that live sensor readings were unavailable, which is a different matter.\", \"Owner_reports cites NHTSA complaints (oil consumption, steering drift, electrical starting, airbag failures) and airbag inflator recalls for 2009–2013 Corollas, which is a model-specific known issue/recall report.\", \"The causes, symptoms, checks, urgency, and cost estimates are generic P0121 boilerplate ('does not narrow this down'), with no reasoning tied to the Corolla's specific throttle body, ETCS-i system, or model-year characteristics.\", \"The frozen fact '2009 Toyota COROLLA' is stated verbatim in the answer.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1388,
+    "output_tokens": 731,
+    "output_tokens_details": {
+      "thinking_tokens": 412
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

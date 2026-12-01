@@ -1,0 +1,38 @@
+{
+  "id": "msg_011Cgqtpi747X2UgJsPsbTMj",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAIS8ggKwAIIExgCKkBoQjV5kasyuYMkWr7EEP0FQyeBdVu0j20xbOKrZ84AZAQMkLxIyaAEFgKWeAFZ8BUnsHb8bUNA8qFgszQGktx5Mg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAavwwtcGwgE6CAQQABoMAtqKA083BTlqBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgZfQavpL0cPscdHvD2ggKKGO/HKGPNHBOoWImmE5iwaEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMyyC1PCVoOvUPmIqbGgxezlucWI5YUHlAXPYiMPYb1YU8/44Dto3vf4bYOhdGdSo5B6UUfAMBvq8Wqis2qMndjOKpFX/FqOHG9IL5wyreBUOlkpm3D5dgc7D3+6DI4D1vYLz52T8q6uLndV0kBeBgGYth4d4Q7Rq1g/Y6nYxOwOi7cKoXeyFypqRLi68OHJGXzF3O2TxaUX6in9Apa2YgygRTKS0eDGpEN8bxU0BQTdRBtMz0BAZY0Las5EZGdiPQjHrQ9v8KIGq6OeFwPARfzdVf8e8/sfi/l7tf2SibfK4DhfwUfRSeSPe7RVUUU4nps/IzXK+mpOgTtMsB/QpNa1OyJ9mo3OFuMhcbEH3oJouE4P/Npq3Fh8YJaUiMxXn+klZ6Dpi+F60Z5dyWzWqBTDfH3ZRqG5wh0CbXvADZ8MNrTORq9zSxw7vxedmR6KeikJzcqDDoju/l2be6OQjsmYK7wm+52advbKG0Knut4B/bjyLRcaYexkWvu5JtgImu+DPIhLQY3vfRnZGuWh+DBgAwzD/go5KJDaSej9zZq7ZgUSK52ISi83oysZfzaGXQLtLIpt46mAcZLyMLWIPqBu3qKyFu10MBAF9LlW9vHOsAZmldiNiGGMEBFuVHPVr12qqji+HkQi7bIuu0+N6C6vaPOFrUhEY4NkqHoo9620xlE1FL6FB6ez5WTv0l8rftuq+PYlex22wTVTUI4LAGF/3kIwyhfRHrYdwZWUoNpwC73Hdd0nFe7ylYRixzaNghPytaBBe+SmR79wBp8q+0gs9H9U+Vzn8gaKPJXe2XVgsvjdFLFdoVJ9bYx3veGFfn+eJXcNHJkrYBuwki5Ks7by6u/HibwdcFtz0AsgWOmVv/PHGSsH7DqwbGT0iVq5mZQVoz6E3i8i7lZSAp1egO2TdQn32VInVQ/wIZxsjkQVTdwx/ShMLTvBg+AUQPkgKH4wol1xqf1U/lQM6ldftp9spg9Fq9uHzVr8GBgl4wI8TRa1+3JZawBGRGKpiWAwupRWOw9K/awJKfDO4gXAYJcS8gb9dP7GEJjqcW3xiyLutvRHJmajWVyo15mzsHGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Explicitly names the 2022 Hyundai TUCSON in the opening line.\", \"Gives live data (720 RPM, 195\\u00b0F) but never states engine size, aspiration, or transmission, nor declares them unknown; the oil note defers to the manual rather than identifying the powertrain.\", \"Cites NHTSA Complaints Database owner reports for this vehicle (hybrid starter generator failure, sunroof glass shattering, wiper blade breakage, airbag non-deployment).\", \"The P0456 explanation, causes, checks, urgency, and cost ranges are generic boilerplate applicable to any vehicle; the retrieved owner reports are unrelated to the EVAP code and no Tucson-specific EVAP component, design, or TSB is tied to the advice.\", \"Includes the frozen expected specificity fact '2022 Hyundai TUCSON'.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1336,
+    "output_tokens": 618,
+    "output_tokens_details": {
+      "thinking_tokens": 296
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtxZMvjmdB6qVFuYF4G",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAIS1QgKwAIIExgCKkD14u6Stqrt7I1MmZrXvrrp2c6a3cJkGWrBxErg1fe3lFWeq9vjym5V8v20B4OJZLJA5IBnPOXifpH/vjZGudQaMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAZXxwtcGwgE6CAQQABoMAtqKA083BUujBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgKQnqo/FMTn2RshfGNutaDsjJsDrRPEBwBmnpvjVBjvMiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMUSWEMlVR9Fg+/YuEGgzfk0eyFH8fJnJbG/giMHvr5zNL8pZq3Xan69FAk8AvEb+irtY8DRs6SFGiu0hMZ+9FmJdZq3qkQdcgWGNxzSrBBZNBfVAfW0bSxI7oYtfvXUT3cCOuX18La8enRm0XVx6set83ieWEnGyY3fKPM0vvp0fhq8DhoOz1oIpVhu0UoJ8BZmxM5zYHNNuAErDiPfLrDoCUnMrlppCJurU6cWLbPQWfNAZ/1L9IDM6qHpafRsCwZ5YpYLeVuwKPBsLfdS4WBN/FPidVl7FOxb40cSJ5BVfAQytqcP/kHaGnr1VT8n47NnJhaHy4xahwpaCp27pjKTwQQf1fKihd6QnfexNoTh+nJROb6UlrJeuAx9j6r76G2AU800wjGDLRfjUZDZ0ZmMVsTIM0JBnmWWwcfNJq0Z3sbj4s9L2F3MMHZathjKO0I6iooQ5OlcqQX4ZjWaQGc5hXftUJBNOQYWGKLM3gjhPBuE297K3TR6mSs2sCJjDMXdBHVv48CJfMP1tWBMe6iVej9X+8mlkBL8dG9fbSaYFVSOXvEOHB5g96rbqIz2nyt8KRhwU5hAZI6FEo1+i9xsJSTS49QlO3pk9OF8ay5OjKimZI0KazljOM8EmjWflxye/iyMiW/PVNQvIzH/TYnyutgdXbgtYXKDXHJfzIby6lX63cW3qSDTOwepZhr7ifuuz300BNIEpIEj4geMCNxxCJe0QEKjUopacm7WJ3iVGL5aDPmX7HTqel0S0vYF+VM/CU7FrTwxFrsw73YsOh/1k7fO/HTNx3KbDmlEOSGqnDUEbP96MRvM3yGm4Nrl20h00BvbhltWVd93ShQdtlmop+0+9wyO2WXW1SpDD4DlZsoisOBtgqTr2xB5bFYVsvPOIbZodUtNoYRLzfXavxfU1f8zQTQf0EyNrp/OAbhStST4ZpSvXLr4Q6YNTR/eKwiAhxCcpym6oMNaR5OH1vmZ+rDw/73gK5lAUbLCALXXYa8s5QmqqSnQnUfxHKDTMWzc3lqIi1O13LtUHc1oHVDhgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 1, 1, 1, 0], \"reasons\": [\"Explicitly names the 2011 Toyota Tundra.\", \"States the engine is naturally aspirated and explains the relevance to maintenance cost/simplicity, though displacement and transmission are not given.\", \"Lists several recalls drawn from the retrieved NHTSA Recalls Database plus owner complaints from the Complaints Database for this vehicle.\", \"Advice and known-issue discussion are framed around this specific truck's retrieved recall/complaint records rather than generic code advice.\", \"Does not cite the frozen recall identifiers (14V743000, 15V689000, 11V588000, 13V014000, 11V148000); recalls are only described in prose without numbers.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1022,
+    "output_tokens": 525,
+    "output_tokens_details": {
+      "thinking_tokens": 273
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

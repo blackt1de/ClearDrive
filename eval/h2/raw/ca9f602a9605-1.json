@@ -1,0 +1,38 @@
+{
+  "id": "msg_011Cgqtj1p1HWdDSPufHRj4x",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAISsgoKwAIIExgCKkCwYtYstvDySJ+qgB0unwDBcESiu+T86F836QpWvTvH7rKoL90RiwjdPrbMXLL8aULERsrTTu+ciQ2NYhk8g2OQMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAd/vwtcGwgE6CAQQABoMAtqKA083BV/LBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgqq3vZpuOOpqv5HpjBvA7VV8vksKGcgULBemU2Zafht4iADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMVb/OkW1VFu4c7k2fGgxJIY4YB9gOvLg0pqEiMH/PUy+AUXN7RN4Aeknr75BEEbavYHA8HDr3PR52HDnaKNlNL4LuOrbpYu12fyBReCqeB91PZ1MwV2qQL1jv6cbdkCYxD7n/bX2baHm9ulk/vzeYyLrS1Y6YLY/lskUKELSwQh5bgIpSGFgxUC4862Ge7/cUzf6d44EdnpzWBB421cf79GRDAxeifo8aGFTdqRwLcduVGM47y6V+cAv5NZw76NGAnup01Ji3bf2HQiRpPCUlwnruQGqIA8UC9ytPSsl2iG5F1etarS6uSl/fKaKIFb8q5oMFoGMqcVm11zhToN48br2Uqtu6dTgyV2M450AJLSQ5zIXV0AiJ+f5fa1vdKj66GQp22ErAyvPsar7iEV/NsdcZDvGRGc1QuAKVh9jtKAJBI+FFuy/okMI1SRmqbe7M+Dnowt/2jRNn/aCJuDS0xhGxoVrRn1JZbIGA8r7CxGsvoD/LE/7wc0m0Ybi2vQOHZaBSrv92n5g9pl8EsOgjeusevST12ic9c49TVzHCVIR0SoIJTO+ZN4AGk6xd/vZBf+/yZo+KibQ3B8d1gaVmhSI1c5tLHSc1Hoyg3gC24VLEedUB0IgrXxBqWFTtx5BHbFiVbU1n+HzRL0oeMdkPZgWO1LRBNgGYkq17EjwMIPemiJD/x/diI/tm+mKuouXe6thcagXG9lVTHJogPfcP5dl+D9C6ibLYqDfOZ/cNvHtHan3zTHRJeRRNXKubugh0WgfoyOGvbW8kTm6WJNIxHfiGFCy1cQdNumTCAYK/GCLf16AwcfNK9WnyuWX/pmc9DPtyj34nS92jhB+ZHh+1i4ExE7h4h12VMCgxZU6K9JVjNw25h8+aFPxDdC5UiCPFBuX9VHJXs8zVugYmOzvn1YbTQ7dbaFZ9DxpgLStL4aiV/a6VR/V/RdDtvpu0RLPoKs09b2adJmKEtzQcqE+Bp5LUQF1B6Lm8pU2MLqu8q4DDPFvy2PGVKn2FGpijTLOsVw0n0q6fZ3B/Rz8hxaMeYC3n/jmoT+zl0krq9lBbentrE+ilwcFsSznQ3TM9Ni91bR4MmMsO90HdMupvCYpImoR3m14AVxOtGNFovqNFFJ77fF0Mg0CQX9Ipa+TLfrj6/GIMfDbbWB4eR41Xa0gvTadANxb77uC838cNPx3Tmrr2zyq44QGPF7oG4ty3r3ThsnpCDhvP4H8a9ndhIL6Q8iOfXNxvlKNJJ0qOgxn1yAxlMKu0CK+LB8PAPhVSgK+W3UNjJxqNV7cBiredmueFfncpbK1wYMR2jrbOK9z63SgWQh+uzoqLX6BNdMVUGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Opens with 'Your 2006 Toyota COROLLA', naming year, make and model.\", \"No engine size, aspiration or transmission type is given, and the answer never states that these powertrain details are unknown; it only refers vaguely to 'this engine' and the transmission code group.\", \"Cites retrieved NHTSA recall data (Corolla passenger airbag inflator recalls, replacement assembly, Do Not Drive advisory) and NHTSA complaints (airbag warning light, non-deployment, seat belt buckle).\", \"The P2716 discussion is generic boilerplate applicable to any vehicle with a transmission code; the only tie is a passing mention that Toyota defines the code, and the recall/complaint content is unrelated to the actual fault being explained.\", \"Explicitly states the frozen fact '2006 Toyota COROLLA'.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1417,
+    "output_tokens": 670,
+    "output_tokens_details": {
+      "thinking_tokens": 358
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

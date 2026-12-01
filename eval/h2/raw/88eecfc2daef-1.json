@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtqdE9H9JzYjDFDvE8u",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAISqQsKwAIIExgCKkAnpXhbOaS8xJdUTv8ys8g/yvfSMe71S6iguGFUQOgpRQFkO8bVYfTgbCWKMT7yoqdKWStOIeEChnyQXtUAf3ijMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAbnwwtcGwgE6CAQQABoMAtqKA083BQocBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg+B6Kpgh+T+nvSF9z42sTsR6GhtL3aQjHrcex3IquZewiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMMX5YoVXDVHR+++hsGgySHkjtRQKu+hd0uwMiMGjyaLV0sbavdt+Z55xXdGL5jIgDXLPNvHdBP5F3Fkwxa4xGWzNVUGfRgVGvhMWU+yqVCNs8f8Rl7AlTb5VCNWcIp/hPFCa6wlCwbfvNNdE/H91bm2F+uV92O/wKLOAJMENuivYKQWQmeRdjlHMG58D8gpcRc/xAo1T6KLHvwDtYAfP5MIPN3bHxS1RJucHSF3g0mOH6bJUpe2MCbP07GE0sFVEEZvw20zw6V7rn+4m+se5rnFpz4Cid3RwzbkSWgEaEPC4bX8OmarzM+KILc0axKIVOUBqsCz4HxmYR9USRL4uSrIBnqImu3VJZi9w56+FwsoQyutkWUozlizrB8HFwg8+kZFea3u7nQEBdhFfyxs37y8Jff3tyW81yGOPNNjVQ8knVYmRrFvnuFi5j/Sw582C6p0PUhBirKoetOSpLJngT60+Kk92cofw3flQlFpBw/7iMiwTUaOGwZ1IfX8OT+Lcp6swL3PNmqBetMKMpgNavA8lrkdB0f1TFf8nF23tfptd63GJ8m28icJsykdVt/j1frB4XFj+E+dwLHqPvGpOp4pZ8AwfI2o4CNOGtYbVJ5FJIUN0oNEXAVj5xm8GyCrtoO7MK1XFQ19JrTU5RXLoueYPwq2NkWNbA2YuATFgvdnxA+pm5LqxELARAgXMdUb/xV2GTCXrUqe5byist0ighHyZfmSdejXjEReArHKtsoVpptyXEq+O+Hb59N5k4Gle2z2QpVMAh4zQMsabIS63MK6OOVY0Kibz7OhiBxf/X3kx/R7vTiwuqXP8cMNa8Vvw3M7/C32dG69mIcvTuf7szOSwrjIWJHzdNbyRz+w/jZJDt46Jyv1mVqeOtfCxWxA34IKS52UbsDM2oo334NojhXBwvUh7URQe0FNcnP/dXRjPXVMpRBGYH6vfrDcfyBRh0X8g5t4f86LhVeyD0iGN7MAJSwTtXFBjXKqi47TtvD4VYfPr/Yt5iVPbu3ecoUMWJem3jpdx3ShH6hwPs/4U3ons21qH7gsw3oKSoKeiAT7YtB418gYnGGxi90BSu1iG20L4dnUg9IiTkhOLXlputjM8ZkjzYmSKPmgkwHCn0se1q2ZxGCHelf2BE3DPdY/oq+7nGVT5QUJU83qYZP7MuXVxKZ/zPt1IWyzeurPRf1YoId9COu2Ufqlx0Ri6mlw7xieCAH8rLr8EazEFPH+1SwEBiqMvDi9N7I7cBJ2mD4vgzxmuRhEd6ln7IgoUqw2mcHILZz5bDXapneqYLBLjr/CELrRU/3yusUwpORKMg66FD2PNhDPZjS3rUxmIhxrnGTLpt+RcNksE2Jwr0l9fVlBHOETdHTaZ+2D+peW0hXOUpjyQ1ypEX5xtX0kCcekVZZexoNhJ502+0+8ea7ofbM4k7QF9hQVMUcRUz6apxL68tOROgUODfwYjn7XW2F3+/vzilqkRpvphLDnIRK0q7mka3GpAYAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 1, 1, 1, 0], \"reasons\": [\"Explicitly names the 2014 Audi A6.\", \"Uses powertrain detail (aspiration — describes the engine as naturally aspirated) and ties the air-filter advice to it, though displacement/transmission are not given.\", \"Lists specific retrieved known issues/recalls: PODS seat mat, 2.0T electric coolant pump (19N3/19N4), fuel line compression point leak (20AR), plus NHTSA complaint data.\", \"Advice and issue list are framed around this vehicle's recalls and complaints rather than a generic code-based response.\", \"Does not cite any of the frozen NHTSA recall numbers (18V370000, 17V002000, 18V229000, 17V781000); only manufacturer campaign codes are mentioned.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 994,
+    "output_tokens": 694,
+    "output_tokens_details": {
+      "thinking_tokens": 415
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

@@ -58,3 +58,19 @@ median 289 / 596 tokens (notes/reports/probes/ft-smoke-2026-11-05/).
 - eval_stats.py: every arm's recompute matched its committed scores.json; results/stats.json.
   Write-up: results/results.md (H1 not supported; H4 supported vs both base runs on the
   pre-registered bootstrap CI, McNemar p 0.125 vs thinking on, below the 0.50 bar; H2, H3 pending).
+
+=== H2 JUDGE, 2026-11-08 (local time)
+- scripts/h2_judge.py blind 12:53, judge to 13:00, results 13:00. Judge claude-opus-5, effort
+  medium, rubric eval/h2/rubric.md verbatim. Item 3 is zeroed mechanically when the saved
+  response has no data_sources (pre-registered in rubric line 8).
+- 498 items (102 coded x 4 arms + 30 codeless x 3 model arms), 0 failed. eval/h2/raw holds 493
+  files because raw is keyed by blinded-text hash.
+- Coded means: ft 3.24, base on 3.16, base off 2.75, rule-based 0.00. All model-vs-code-only CIs
+  exclude 0. ft vs base on +0.08 (-0.03 to +0.19). Output eval/h2/results.json.
+
+=== H3 STIMULI, 2026-11-08 13:12 (local time)
+- scripts/h3_generate.py --run-id h3-ft-2026-11-08 through scripts/local_ollama.py; /health
+  host 127.0.0.1, serving cleardrive-qwen-ft think off. Warmup plus 3 calls, all 200, stop.
+- /interpret logged them as scans rows 449-451 in the local 5090 cleardrive.db (every
+  /interpret call does this). No research_scans rows written.
+- Output eval/h3/answers/h3-ft-2026-11-08/. Content problems listed in results/results.md H3.

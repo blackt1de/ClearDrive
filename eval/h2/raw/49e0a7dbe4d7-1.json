@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtvVPkD9zL5LcJNkXxF",
+  "container": null,
+  "content": [
+    {
+      "signature": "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",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Explicitly names the 2020 Chevrolet BLAZER in the opening and in owner_reports.\", \"No engine size, aspiration or transmission details are used or explicitly flagged as unknown; it only says live readings could not be measured and refers vaguely to 'this engine'.\", \"Cites owner reports from the NHTSA Complaints Database specific to the 2020 Blazer (thermostat, temperature sensor, radiator/thermostat replacement under 35,000 miles).\", \"The diagnosis, symptoms, quick checks, urgency and cost estimates are generic P0128 boilerplate applicable to any vehicle; causes are explicitly not narrowed and nothing in the advice is tied to Blazer-specific design or the cited complaints.\", \"The frozen expected specificity fact '2020 Chevrolet BLAZER' is stated verbatim.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1553,
+    "output_tokens": 750,
+    "output_tokens_details": {
+      "thinking_tokens": 434
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

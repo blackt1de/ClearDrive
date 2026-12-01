@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtvyGHuangUY7tnNoxJ",
+  "container": null,
+  "content": [
+    {
+      "signature": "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",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 1, 1, 1, 0], \"reasons\": [\"Explicitly names the 2005 Toyota Camry in the opening line.\", \"Uses aspiration (naturally aspirated, no turbo/supercharger) and references the 1MZ-FE/3MZ-FE engine variants in the recall discussion, though displacement and transmission are not covered.\", \"Lists several specific recalls (seat heater, crankshaft pulley, tire load labels, seatbelt buckle switch) and owner complaints attributed to the NHTSA databases it retrieved.\", \"The known-issues content and engine-family references are specific to this Camry rather than generic; recall and complaint details are tied to the vehicle.\", \"Does not cite any of the frozen recall campaign numbers (16V396000, 11V539000, 10V035000, 10V036000, 04V595000) \\u2014 only unnumbered descriptions are given.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1036,
+    "output_tokens": 754,
+    "output_tokens_details": {
+      "thinking_tokens": 446
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

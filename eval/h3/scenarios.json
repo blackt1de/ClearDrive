@@ -1,0 +1,191 @@
+{
+ "source": "Conor Brennan, from the IRB-approved H3 quiz (Understanding Vehicle Diagnostic Information, reports 1-3)",
+ "verified_by": "Conor Brennan (hand-chosen; screenshots 2026-11-08)",
+ "verified_at": "2026-11-08",
+ "overlap_note": "No exact vehicle in eval-v1. Models appear in training pairs (Camry 341, Escape 787, V70 38 mentions).",
+ "items": [
+  {
+   "case_id": "H3-1",
+   "vehicle": "2004 Volvo V70 2.5T",
+   "quiz_code": "P0305",
+   "quiz_definition": "Cylinder 5 Misfire Detected",
+   "payload": {
+    "vehicle": {
+     "year": "2004",
+     "make": "Volvo",
+     "model": "V70",
+     "full_name": "2004 Volvo V70 2.5T",
+     "engine": "2.5T",
+     "displacement": null,
+     "cylinders": null,
+     "transmission": null,
+     "drive": null,
+     "fuel_type": null,
+     "turbocharged": null,
+     "supercharged": null,
+     "horsepower": null
+    },
+    "trim": "",
+    "snapshot": {
+     "timestamp": "2026-11-08T00:00:00",
+     "dtc_codes": [
+      {
+       "code": "P0305",
+       "description": "",
+       "status": "confirmed"
+      }
+     ],
+     "rpm": null,
+     "speed_mph": null,
+     "coolant_temp_f": null,
+     "engine_load_pct": null,
+     "intake_air_temp_f": null,
+     "maf_rate_gs": null,
+     "fuel_pressure_psi": null,
+     "control_module_voltage": null,
+     "pending_codes": [],
+     "permanent_codes": [],
+     "fuel_trims": [],
+     "freeze_frames": [],
+     "mode06": [],
+     "mileage": null,
+     "capability": {
+      "protocol": null,
+      "supported_pids": [],
+      "unsupported_pids": [],
+      "freeze_frame_available": null,
+      "mode06_available": null,
+      "pending_codes_available": null,
+      "permanent_codes_available": null,
+      "fuel_trim_available": null,
+      "limitations": [
+       "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+      ]
+     },
+     "is_mock": true,
+     "fixture_name": null
+    }
+   }
+  },
+  {
+   "case_id": "H3-2",
+   "vehicle": "2011 Toyota Camry 2.5L",
+   "quiz_code": "P0420",
+   "quiz_definition": "Catalyst System Efficiency Below Threshold (Bank 1)",
+   "payload": {
+    "vehicle": {
+     "year": "2011",
+     "make": "Toyota",
+     "model": "Camry",
+     "full_name": "2011 Toyota Camry 2.5L",
+     "engine": "2.5L",
+     "displacement": null,
+     "cylinders": null,
+     "transmission": null,
+     "drive": null,
+     "fuel_type": null,
+     "turbocharged": null,
+     "supercharged": null,
+     "horsepower": null
+    },
+    "trim": "",
+    "snapshot": {
+     "timestamp": "2026-11-08T00:00:00",
+     "dtc_codes": [
+      {
+       "code": "P0420",
+       "description": "",
+       "status": "confirmed"
+      }
+     ],
+     "rpm": null,
+     "speed_mph": null,
+     "coolant_temp_f": null,
+     "engine_load_pct": null,
+     "intake_air_temp_f": null,
+     "maf_rate_gs": null,
+     "fuel_pressure_psi": null,
+     "control_module_voltage": null,
+     "pending_codes": [],
+     "permanent_codes": [],
+     "fuel_trims": [],
+     "freeze_frames": [],
+     "mode06": [],
+     "mileage": null,
+     "capability": {
+      "protocol": null,
+      "supported_pids": [],
+      "unsupported_pids": [],
+      "freeze_frame_available": null,
+      "mode06_available": null,
+      "pending_codes_available": null,
+      "permanent_codes_available": null,
+      "fuel_trim_available": null,
+      "limitations": [
+       "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+      ]
+     },
+     "is_mock": true,
+     "fixture_name": null
+    }
+   }
+  },
+  {
+   "case_id": "H3-3",
+   "vehicle": "2013 Ford Escape 1.6L EcoBoost",
+   "quiz_code": null,
+   "quiz_definition": null,
+   "payload": {
+    "vehicle": {
+     "year": "2013",
+     "make": "Ford",
+     "model": "Escape",
+     "full_name": "2013 Ford Escape 1.6L EcoBoost",
+     "engine": "1.6L EcoBoost",
+     "displacement": null,
+     "cylinders": null,
+     "transmission": null,
+     "drive": null,
+     "fuel_type": null,
+     "turbocharged": null,
+     "supercharged": null,
+     "horsepower": null
+    },
+    "trim": "",
+    "snapshot": {
+     "timestamp": "2026-11-08T00:00:00",
+     "dtc_codes": [],
+     "rpm": null,
+     "speed_mph": null,
+     "coolant_temp_f": null,
+     "engine_load_pct": null,
+     "intake_air_temp_f": null,
+     "maf_rate_gs": null,
+     "fuel_pressure_psi": null,
+     "control_module_voltage": null,
+     "pending_codes": [],
+     "permanent_codes": [],
+     "fuel_trims": [],
+     "freeze_frames": [],
+     "mode06": [],
+     "mileage": null,
+     "capability": {
+      "protocol": null,
+      "supported_pids": [],
+      "unsupported_pids": [],
+      "freeze_frame_available": null,
+      "mode06_available": null,
+      "pending_codes_available": null,
+      "permanent_codes_available": null,
+      "fuel_trim_available": null,
+      "limitations": [
+       "Quiz stimulus: only the stated vehicle and trouble codes are known. No live data, freeze frame, fuel trims or Mode 06 were captured."
+      ]
+     },
+     "is_mock": true,
+     "fixture_name": null
+    }
+   }
+  }
+ ]
+}

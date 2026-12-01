@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtoKk7VsDN93UenGtGU",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAIS8wkKwAIIExgCKkAoS1Otyr30mpU9BkdBDVX2cQ0ojuKpia+CuxMUyj5W6Qt90vLkY1xpcWzCJbSuP3brXqMCt5e6OIexntRI2/cYMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAZjwwtcGwgE6CAQQABoMAtqKA083BdOTBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIg0mZiuDVTasJNnAR+n7Qj6ViWAu98xq4aysrNE+ghs3kiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMmzOKnwDkgQQ4FihfGgwgHHpQqKidruRTBlgiMObvSt9WuAOYg2Qyg4gOI/cQAJGk8I+fhaCBKpZ36O/8qDq+TqiKKeSi3tBmFEEYfSrfBjLRzIPcC3c+OhBA3nzoisufKMsYlu+TI+F08Fvr3MfG6B2fZHiM4n13er53GTdUPBNY6/r4lAR09Dyw/cLnO9TizhXxgcZ+SL1ovi8hfp1ZZ925575hKAmXSYf7EB1TXVGq7u4YDw2mN6s+zVQUstX54m5N8v/3halxA06U4AijkRrgP5ECPseV3+gseMWD1BfJYXXZGRzjBMfO7ejSF7WPIrgaBW8H3z2N7SHZIj7RCSZnxM0e7xZyNXOJCjmXewj8k/pj/8FhKU9q8vOrjF9Mwz1owZahD5aCYhOnEdaawvXF4mMyIrHUuQihYQDl8qEf4iZQFD1yTASC28QcUGN8RZymgHAfsCEeCPhqEzuKs1XaOQnxruuOLv8DX2zqh+oTcpGzHOoIN/MR5iVtca53/4JOZGi8R00OCkaluty5t+IIrUi1S7ZDbDDUYn1tNkLb6gxlA1SM1Q3APqrkF/9lYBKJoV3ujnKHEvCCeBXto4i1GjSpPDneHbOOhpZiWakH40Wn6JyXmIEYMTDrUrt7MR1WvEo0ELwoCKsantWDzdAWe6tQx+zyItusBHEdh8mVAEg2gZg8uMnr7xczATz8GNk5xNzmDe6ANIgO9w1bFsQvvxoyrRwBUEHjLw0bds/7rTjxzXkrzrdNok3IhmpyM1oRNbtSBX61FVaXDkkq1boeUfp9OAq6z1NnkYTQDAV/fRLd9UtwXV/srYrExxdFUcKOfMwNGomFsz0yqQRQoufaa1c+ZssFnXRd9x24el9nwnhmaWtl1oQSykIjzm3mZjhIVHcdy8aBKFC1WNyyqdvT/4B9hb71l2jaDygk7jWp5WTIJX9ktBV3iB93/3Xn4Kn1xw2f0qf2lLp6+KOlfGCJtlMI8XZ65nYSRqNwKxo6cb/JxD5AF7Gyom+OK5NIpnud9vB1O7TNu0MsuDDvkUqx1fCnNC+XmX23E1Lt5gCIlcgeEEOg8cKn4AuStEazHSXGGy0/PWnREMev4ztiyXW8H9oVLgcH8cGnIfk2HhPHjnpAq/0myoLJzrrikoTsIyEuMCIXwO+2pNaQ3rJhJaUrAkGq6MKZgzP42JPI1RHSHpG5TuqYE7aeCoD9PB9IYQZRzqTln9PLWF2DiyBb2plxitwTmrpEhvoovsolGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Opens by naming the 2002 Toyota AVALON explicitly.\", \"Never states engine size, aspiration, or transmission, and does not say these details are unknown; only notes mileage is unavailable and defers oil spec to the owner's manual.\", \"Cites NHTSA complaint database items for 2002-2004 Avalons (ABS module failures, airbag issues, steering lock bar recalls for 2000-2004), presented as retrieved owner reports.\", \"The causes, symptoms, checks, and cost estimates are generic P0102/P0171 boilerplate applicable to any vehicle; nothing connects the diagnosis to Avalon-specific MAF, fuel system, or known failure patterns.\", \"The frozen fact '2002 Toyota AVALON' is stated in the don't_panic section and referenced again in owner_reports.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1740,
+    "output_tokens": 635,
+    "output_tokens_details": {
+      "thinking_tokens": 328
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

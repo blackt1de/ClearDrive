@@ -1,0 +1,38 @@
+{
+  "id": "msg_011CgqtYdqNwrC7f6dvvpMWY",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAISvQsKwAIIExgCKkCuCYwL3OAW0mGH2f1r1BtDHZsIceu67DU5RaGzQ3FLo1QbtFQp9tiPpJn1ZECC6mecQKWTY+cxcv9LULhHOXPNMg1jbGF1ZGUtb3B1cy01OAFCCHRoaW5raW5nWiRmYzIwZTRjNi1lMDQyLTQ4Y2UtOTQ5MS1iZDc2NWM1NmY0MjaaAQ8KDWNsYXVkZS1vcHVzLTWoAdLuwtcGwgE6CAQQABoMAtqKA083BRPLBCatIAEyBBJxzyU6BDgzI4pCBDgzI4pKBDgzI4pQAFoE2QXhVmACaAFwANoBYAoWcHJlZml4X2JlZm9yZV9ibG9ja192MRIgfOzNyOlQ2ZxFK6GqsFQ/TuAK33Dz73aYNRcPZP/VTOEiADIgwsATyGqckuIvlm89hhd2j4t6RMkCrcwJe/oeCYr7Th9IAxIMG+LMxsr6ay/1T0dbGgzFPQH9E/+9lbRm0kciMC3v4/wLp0pHax5wZt9iI1lweg18ovMNZEHSXsf7MYxpeJJSTOMc0WFO7t3K9yh06CqpCOzhXpACGFYzXgkHwqGwJMWro3tALuZbv3wa5hPIRb8poWxAxtkomdHaE5cP7TjdfsdZu0yBR/Q8QX7g4ePubcgJusEKTeWS/jRAXMjPPn9aU0Vb0zMUco/DpfKJt60eC2wDy8mcCzLds99o8elQbv3/QdotIZ5AixNGY/MqVJtfXIaQH/gHKa3cwGf6irp96HDNKw4ayOCf+0K1AfLDoXAZQUNNtS/mud1rQ7LVfuMR5tHjITSFZ86JWvSbek+1qcx/CKCl1naodDZinU2mSiEj9eFrTqPNU5lvcxJhlmmm2Us1vJwOtjXRS0lOPMj1GeEN9tknYwzzAslklB3YROSCwv4m/ox5EeWQNtXvkc6oWtuEGimnmJtM+SxU4XpRkHt2MUg0SESGJ5PPBgjBvIspT+g0mdV/TXhJyE3yPx2DxTh1J8lYclzDbhe42F9MZDnuaURLeWbusEt+TIxoifvGOYwIM9EF4lefMjtW4gwGWryJTOdmng00o+uiyj4Zms5YhSE+ETapeUJsOKRfolsehv0zAnp0WAvB5T7BZgTpJGH0StBHaQqJgKQGlmGyvWPj+E2Pi+ez0ehE6LRYuNHBcMvDQ5CEGYwhwNcP2RqpL29qnNTSk1iVdokqCdvxeuQ6w5z7FOVpq7ia5Ezj6wgXyVO1inPfDEqz7ALrMzEHu0NNB1/mF0N0UfdE0DwsI7DxGQvZw5+9wpnQmEQQaEEpIs7+YCyeKx5jrSh1cTPzaBvSxBFWoH7V1VN3886t/Q96kEtggsSNZQjZupH+f3SRA/ue2Iq5qZ5fKKpJrlGeSNxyn1AMOSGS+CL8SkniB8dxiFDUI2i6wOW8YXYB/RimqROziX5UbyafaZbpDzahJYgSAaJ7dpcuG4Ii9kmhvI+bkkusXQctOd8obPWZUZjv64N4hfUczT1vJe8T6TR2UNwdGIOvlxiyVivEhaDEwKo835Dvn+xP24WcPF04fQNk19rkTAO3a9xo091cZVgUnQ3WFpLa7LTypdHO/ZGFZKUewkuA2XAiWYvhvaxDCw1Os2+Osy+NBgaEu/axuOMrJZdYLMx4QXzzNbzV3XOTkH1px5SXJgcSvkOJR9/v7OJ+26RNI97LIaDjJ30LD0QNbUtqokqiv5JvtUeKnBUYpWFSk4jPfMDj8PhXHM2qnzknTN516omOtiXW5GkIX+fgapSHuBkhGpcNVzz02gqBAZ4fVGYCU3JNzg/EqlIiCK7rwNsZtfT6on+6xjzHpChd30lDGDVepy/DTl/OrK7w6RNraCXyqVNNF7AMt1yucQ09A6zdC7QWoNCWX0DjLfAN7SLIpNiOWgAD4Sq0/Q8MKe5gZc7JB8kroZK8pdd0FJ9kFxRGsGkGQq0D94y2JBFdGJc+CtTCOd8WBxQOdPshAnYHH6jVdTqSkhgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "text": "{\"scores\": [1, 0, 1, 0, 1], \"reasons\": [\"Opens with 'Your 2006 Toyota COROLLA', naming year, make and model.\", \"No engine size, aspiration or transmission type is given or explicitly flagged as unknown; it only notes that live sensor readings (engine speed, coolant temp, mileage) are unavailable, and vaguely refers to 'this engine' in the oil note without stating the powertrain details are unknown.\", \"Cites NHTSA Complaints Database owner reports of airbag problems for this vehicle, an actual retrieved owner-report item.\", \"The causes, symptoms, checks, cost and urgency advice are entirely generic to any car with a transmission code; the one vehicle-specific item (airbag complaints) is explicitly stated to be unrelated, and known_issues says none were available.\", \"States the frozen fact '2006 Toyota COROLLA' verbatim in the opening line.\"]}",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-opus-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 1405,
+    "output_tokens": 706,
+    "output_tokens_details": {
+      "thinking_tokens": 389
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

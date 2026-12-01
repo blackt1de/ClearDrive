@@ -1,0 +1,138 @@
+{
+ "means": {
+  "codeless": {
+   "base_on": {
+    "n": 30,
+    "mean": 1.8,
+    "ci95": [
+     1.4333,
+     2.1333
+    ]
+   },
+   "base_off": {
+    "n": 30,
+    "mean": 1.4,
+    "ci95": [
+     1.1333,
+     1.7
+    ]
+   },
+   "ft": {
+    "n": 30,
+    "mean": 2.7667,
+    "ci95": [
+     2.4667,
+     3.0667
+    ]
+   }
+  },
+  "coded": {
+   "rule_based": {
+    "n": 102,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "base_off": {
+    "n": 102,
+    "mean": 2.7451,
+    "ci95": [
+     2.6176,
+     2.8627
+    ]
+   },
+   "base_on": {
+    "n": 102,
+    "mean": 3.1569,
+    "ci95": [
+     3.0294,
+     3.2843
+    ]
+   },
+   "ft": {
+    "n": 102,
+    "mean": 3.2353,
+    "ci95": [
+     3.1275,
+     3.3431
+    ]
+   }
+  }
+ },
+ "paired": {
+  "codeless": {
+   "ft_vs_base_on": {
+    "n_pairs": 30,
+    "mean_diff": 0.9667,
+    "ci95": [
+     0.4333,
+     1.5
+    ]
+   },
+   "ft_vs_base_off": {
+    "n_pairs": 30,
+    "mean_diff": 1.3667,
+    "ci95": [
+     0.9,
+     1.8
+    ]
+   }
+  },
+  "coded": {
+   "ft_vs_rule_based": {
+    "n_pairs": 102,
+    "mean_diff": 3.2353,
+    "ci95": [
+     3.1275,
+     3.3431
+    ]
+   },
+   "base_on_vs_rule_based": {
+    "n_pairs": 102,
+    "mean_diff": 3.1569,
+    "ci95": [
+     3.0392,
+     3.2843
+    ]
+   },
+   "base_off_vs_rule_based": {
+    "n_pairs": 102,
+    "mean_diff": 2.7451,
+    "ci95": [
+     2.6176,
+     2.8627
+    ]
+   },
+   "ft_vs_base_on": {
+    "n_pairs": 102,
+    "mean_diff": 0.0784,
+    "ci95": [
+     -0.0294,
+     0.1863
+    ]
+   },
+   "ft_vs_base_off": {
+    "n_pairs": 102,
+    "mean_diff": 0.4902,
+    "ci95": [
+     0.3627,
+     0.6275
+    ]
+   }
+  }
+ },
+ "failed": {},
+ "runs": {
+  "ft": "ft-qwen3-14b-v1-2026-11-05",
+  "base_on": "base-qwen3-14b-think-2026-11-05",
+  "base_off": "base-qwen3-14b-nothink-2026-11-05",
+  "rule_based": "rulebased-2026-09-26"
+ },
+ "judge": {
+  "model": "claude-opus-5",
+  "effort": "medium",
+  "rubric": "eval/h2/rubric.md"
+ }
+}

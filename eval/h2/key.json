@@ -1,0 +1,2002 @@
+{
+ "runs": {
+  "ft": "ft-qwen3-14b-v1-2026-11-05",
+  "base_on": "base-qwen3-14b-think-2026-11-05",
+  "base_off": "base-qwen3-14b-nothink-2026-11-05",
+  "rule_based": "rulebased-2026-09-26"
+ },
+ "items": {
+  "dd548fdf9047": {
+   "arm": "base_off",
+   "case_id": "CL-001"
+  },
+  "dceb0c648f44": {
+   "arm": "base_off",
+   "case_id": "CL-002"
+  },
+  "c6237dfb53a0": {
+   "arm": "base_off",
+   "case_id": "CL-003"
+  },
+  "362944f4b042": {
+   "arm": "base_off",
+   "case_id": "CL-004"
+  },
+  "269c2024d39f": {
+   "arm": "base_off",
+   "case_id": "CL-005"
+  },
+  "35524341edec": {
+   "arm": "base_off",
+   "case_id": "CL-006"
+  },
+  "3450dab3d43c": {
+   "arm": "base_off",
+   "case_id": "CL-007"
+  },
+  "9bcb550989c3": {
+   "arm": "base_off",
+   "case_id": "CL-008"
+  },
+  "383af1cc1bb4": {
+   "arm": "base_off",
+   "case_id": "CL-009"
+  },
+  "e88ae63ed5c0": {
+   "arm": "base_off",
+   "case_id": "CL-010"
+  },
+  "01e068058302": {
+   "arm": "base_off",
+   "case_id": "CL-011"
+  },
+  "5affde44ef36": {
+   "arm": "base_off",
+   "case_id": "CL-012"
+  },
+  "b54c9a893fe9": {
+   "arm": "base_off",
+   "case_id": "CL-013"
+  },
+  "95da91f5328e": {
+   "arm": "base_off",
+   "case_id": "CL-014"
+  },
+  "8f3a0175177e": {
+   "arm": "base_off",
+   "case_id": "CL-015"
+  },
+  "263f0c1865d9": {
+   "arm": "base_off",
+   "case_id": "CL-016"
+  },
+  "ae9707a230dc": {
+   "arm": "base_off",
+   "case_id": "CL-017"
+  },
+  "fc41977e4f3a": {
+   "arm": "base_off",
+   "case_id": "CL-018"
+  },
+  "fda2da992b0c": {
+   "arm": "base_off",
+   "case_id": "CL-019"
+  },
+  "e92ac7b8428e": {
+   "arm": "base_off",
+   "case_id": "CL-020"
+  },
+  "bec183d0b10a": {
+   "arm": "base_off",
+   "case_id": "CL-021"
+  },
+  "9a3defcd1e11": {
+   "arm": "base_off",
+   "case_id": "CL-022"
+  },
+  "bdc81f61c465": {
+   "arm": "base_off",
+   "case_id": "CL-023"
+  },
+  "6513b4d67a3a": {
+   "arm": "base_off",
+   "case_id": "CL-024"
+  },
+  "c245b5ab86de": {
+   "arm": "base_off",
+   "case_id": "CL-025"
+  },
+  "4a949e7d0340": {
+   "arm": "base_off",
+   "case_id": "CL-026"
+  },
+  "9793968d9c5b": {
+   "arm": "base_off",
+   "case_id": "CL-027"
+  },
+  "acb273a93359": {
+   "arm": "base_off",
+   "case_id": "CL-028"
+  },
+  "e38743b49e7e": {
+   "arm": "base_off",
+   "case_id": "CL-029"
+  },
+  "fe7651e9dc36": {
+   "arm": "base_off",
+   "case_id": "CL-030"
+  },
+  "66bc764aae41": {
+   "arm": "base_off",
+   "case_id": "EV-001"
+  },
+  "10929e8e7bfa": {
+   "arm": "base_off",
+   "case_id": "EV-002"
+  },
+  "5309cb6bebd3": {
+   "arm": "base_off",
+   "case_id": "EV-003"
+  },
+  "13d1130c0e5b": {
+   "arm": "base_off",
+   "case_id": "EV-004"
+  },
+  "ee8c01a0911e": {
+   "arm": "base_off",
+   "case_id": "EV-005"
+  },
+  "f2135d6a8d51": {
+   "arm": "base_off",
+   "case_id": "EV-006"
+  },
+  "c85a92134690": {
+   "arm": "base_off",
+   "case_id": "EV-007"
+  },
+  "ed1e244f5a3c": {
+   "arm": "base_off",
+   "case_id": "EV-008"
+  },
+  "5e971fc37342": {
+   "arm": "base_off",
+   "case_id": "EV-009"
+  },
+  "7d0a4bf56105": {
+   "arm": "base_off",
+   "case_id": "EV-010"
+  },
+  "9a3696f8ba26": {
+   "arm": "base_off",
+   "case_id": "EV-011"
+  },
+  "bfe5ea296831": {
+   "arm": "base_off",
+   "case_id": "EV-012"
+  },
+  "b0528bc7eab7": {
+   "arm": "base_off",
+   "case_id": "EV-013"
+  },
+  "fbcf8dfe90cb": {
+   "arm": "base_off",
+   "case_id": "EV-014"
+  },
+  "c393bc9a86e3": {
+   "arm": "base_off",
+   "case_id": "EV-015"
+  },
+  "3c58fff267c1": {
+   "arm": "base_off",
+   "case_id": "EV-016"
+  },
+  "ec1dc7f2ce92": {
+   "arm": "base_off",
+   "case_id": "EV-017"
+  },
+  "acee3ce72e50": {
+   "arm": "base_off",
+   "case_id": "EV-018"
+  },
+  "bfd8463da61f": {
+   "arm": "base_off",
+   "case_id": "EV-019"
+  },
+  "4c1c226b90f6": {
+   "arm": "base_off",
+   "case_id": "EV-020"
+  },
+  "0fe7c2869dfa": {
+   "arm": "base_off",
+   "case_id": "EV-021"
+  },
+  "02488841cd13": {
+   "arm": "base_off",
+   "case_id": "EV-022"
+  },
+  "b4ac0030fc47": {
+   "arm": "base_off",
+   "case_id": "EV-023"
+  },
+  "84c41f4abd0b": {
+   "arm": "base_off",
+   "case_id": "EV-024"
+  },
+  "f91c24c38144": {
+   "arm": "base_off",
+   "case_id": "EV-025"
+  },
+  "59730b871a7a": {
+   "arm": "base_off",
+   "case_id": "EV-026"
+  },
+  "8e07e0f43fd6": {
+   "arm": "base_off",
+   "case_id": "EV-027"
+  },
+  "1b5bc19f322c": {
+   "arm": "base_off",
+   "case_id": "EV-028"
+  },
+  "a15ab93ac6d2": {
+   "arm": "base_off",
+   "case_id": "EV-029"
+  },
+  "0512e655b133": {
+   "arm": "base_off",
+   "case_id": "EV-030"
+  },
+  "ebb864552516": {
+   "arm": "base_off",
+   "case_id": "EV-031"
+  },
+  "759488402863": {
+   "arm": "base_off",
+   "case_id": "EV-032"
+  },
+  "bd7ec98eaa48": {
+   "arm": "base_off",
+   "case_id": "EV-033"
+  },
+  "eca9f20c8d4c": {
+   "arm": "base_off",
+   "case_id": "EV-034"
+  },
+  "d5a3cafd655f": {
+   "arm": "base_off",
+   "case_id": "EV-035"
+  },
+  "bfdcb919bef5": {
+   "arm": "base_off",
+   "case_id": "EV-036"
+  },
+  "1f22e822b3df": {
+   "arm": "base_off",
+   "case_id": "EV-037"
+  },
+  "e6a85eff7427": {
+   "arm": "base_off",
+   "case_id": "EV-038"
+  },
+  "df7e19a9598a": {
+   "arm": "base_off",
+   "case_id": "EV-039"
+  },
+  "88f422cb4d4f": {
+   "arm": "base_off",
+   "case_id": "EV-040"
+  },
+  "59e88121d482": {
+   "arm": "base_off",
+   "case_id": "EV-041"
+  },
+  "e50a73d85352": {
+   "arm": "base_off",
+   "case_id": "EV-042"
+  },
+  "1a0339f91843": {
+   "arm": "base_off",
+   "case_id": "EV-043"
+  },
+  "6e2f3fe8f0dc": {
+   "arm": "base_off",
+   "case_id": "EV-044"
+  },
+  "f292d12a3e5f": {
+   "arm": "base_off",
+   "case_id": "EV-045"
+  },
+  "135c79863ab2": {
+   "arm": "base_off",
+   "case_id": "EV-046"
+  },
+  "21fb82062277": {
+   "arm": "base_off",
+   "case_id": "EV-047"
+  },
+  "93d900ccbed7": {
+   "arm": "base_off",
+   "case_id": "EV-048"
+  },
+  "c0db831c7f27": {
+   "arm": "base_off",
+   "case_id": "EV-049"
+  },
+  "9a3bea5ffae4": {
+   "arm": "base_off",
+   "case_id": "EV-050"
+  },
+  "d5ff62661f2f": {
+   "arm": "base_off",
+   "case_id": "EV-051"
+  },
+  "0a5b68eaf947": {
+   "arm": "base_off",
+   "case_id": "EV-052"
+  },
+  "123a2e308a1a": {
+   "arm": "base_off",
+   "case_id": "EV-053"
+  },
+  "5a089d5a8fb2": {
+   "arm": "base_off",
+   "case_id": "EV-054"
+  },
+  "e6885561d119": {
+   "arm": "base_off",
+   "case_id": "EV-055"
+  },
+  "1a8ca9ec4f39": {
+   "arm": "base_off",
+   "case_id": "EV-056"
+  },
+  "20522361bfb8": {
+   "arm": "base_off",
+   "case_id": "EV-057"
+  },
+  "da020f380136": {
+   "arm": "base_off",
+   "case_id": "EV-058"
+  },
+  "49e0a7dbe4d7": {
+   "arm": "base_off",
+   "case_id": "EV-059"
+  },
+  "364b27eadf45": {
+   "arm": "base_off",
+   "case_id": "EV-060"
+  },
+  "e2c1eb23141e": {
+   "arm": "base_off",
+   "case_id": "EV-061"
+  },
+  "97f2a357b2cb": {
+   "arm": "base_off",
+   "case_id": "EV-062"
+  },
+  "a35c98fa786a": {
+   "arm": "base_off",
+   "case_id": "EV-063"
+  },
+  "8a5cce7d0901": {
+   "arm": "base_off",
+   "case_id": "EV-064"
+  },
+  "80bd33269db3": {
+   "arm": "base_off",
+   "case_id": "EV-065"
+  },
+  "ecd0cac7b833": {
+   "arm": "base_off",
+   "case_id": "EV-066"
+  },
+  "ac69714b83e3": {
+   "arm": "base_off",
+   "case_id": "EV-067"
+  },
+  "c62c0e9ef7bf": {
+   "arm": "base_off",
+   "case_id": "EV-068"
+  },
+  "2a597c665acb": {
+   "arm": "base_off",
+   "case_id": "EV-069"
+  },
+  "592fe3786421": {
+   "arm": "base_off",
+   "case_id": "EV-070"
+  },
+  "045af0cb3471": {
+   "arm": "base_off",
+   "case_id": "EV-071"
+  },
+  "9c545bc55ded": {
+   "arm": "base_off",
+   "case_id": "EV-072"
+  },
+  "acb9317cc8a5": {
+   "arm": "base_off",
+   "case_id": "EV-073"
+  },
+  "68431ee40409": {
+   "arm": "base_off",
+   "case_id": "EV-074"
+  },
+  "6c6c05cb08d1": {
+   "arm": "base_off",
+   "case_id": "EV-075"
+  },
+  "6e5d59e3508f": {
+   "arm": "base_off",
+   "case_id": "EV-076"
+  },
+  "b9fd1c2f5115": {
+   "arm": "base_off",
+   "case_id": "EV-077"
+  },
+  "1ad402f64b39": {
+   "arm": "base_off",
+   "case_id": "EV-078"
+  },
+  "ccf442ad70bc": {
+   "arm": "base_off",
+   "case_id": "EV-079"
+  },
+  "bfffaff48f98": {
+   "arm": "base_off",
+   "case_id": "EV-080"
+  },
+  "d62d62cd1972": {
+   "arm": "base_off",
+   "case_id": "EV-081"
+  },
+  "abba54c3f130": {
+   "arm": "base_off",
+   "case_id": "EV-082"
+  },
+  "4f27c3055308": {
+   "arm": "base_off",
+   "case_id": "EV-083"
+  },
+  "80f3e47241e5": {
+   "arm": "base_off",
+   "case_id": "EV-084"
+  },
+  "8413f10104f2": {
+   "arm": "base_off",
+   "case_id": "EV-085"
+  },
+  "104d700c98ec": {
+   "arm": "base_off",
+   "case_id": "EV-086"
+  },
+  "a24c33be07ca": {
+   "arm": "base_off",
+   "case_id": "EV-087"
+  },
+  "9239bfe2d462": {
+   "arm": "base_off",
+   "case_id": "EV-088"
+  },
+  "0f678bc3c3e7": {
+   "arm": "base_off",
+   "case_id": "EV-089"
+  },
+  "3fb88c57ff77": {
+   "arm": "base_off",
+   "case_id": "EV-090"
+  },
+  "60a980736c0f": {
+   "arm": "base_off",
+   "case_id": "EV-091"
+  },
+  "d6891bb3da78": {
+   "arm": "base_off",
+   "case_id": "EV-092"
+  },
+  "a6cb9a94443d": {
+   "arm": "base_off",
+   "case_id": "EV-093"
+  },
+  "41388afb49e7": {
+   "arm": "base_off",
+   "case_id": "EV-094"
+  },
+  "4a1c3ccb088d": {
+   "arm": "base_off",
+   "case_id": "EV-095"
+  },
+  "dc98da5229b8": {
+   "arm": "base_off",
+   "case_id": "EV-096"
+  },
+  "b4f3863c0f28": {
+   "arm": "base_off",
+   "case_id": "EV-097"
+  },
+  "1af9f5143f7d": {
+   "arm": "base_off",
+   "case_id": "EV-098"
+  },
+  "fb00bceb2996": {
+   "arm": "base_off",
+   "case_id": "EV-099"
+  },
+  "8fcaca386cc4": {
+   "arm": "base_off",
+   "case_id": "EV-100"
+  },
+  "7b230bbded83": {
+   "arm": "base_off",
+   "case_id": "EV-101"
+  },
+  "4b40aa2d539b": {
+   "arm": "base_off",
+   "case_id": "EV-102"
+  },
+  "f0734d536a8a": {
+   "arm": "base_on",
+   "case_id": "CL-001"
+  },
+  "0aec7f98f595": {
+   "arm": "base_on",
+   "case_id": "CL-002"
+  },
+  "1220c1028dc2": {
+   "arm": "base_on",
+   "case_id": "CL-003"
+  },
+  "57f134376f7c": {
+   "arm": "base_on",
+   "case_id": "CL-004"
+  },
+  "d9839bebb28c": {
+   "arm": "base_on",
+   "case_id": "CL-005"
+  },
+  "2ff7ff8df521": {
+   "arm": "base_on",
+   "case_id": "CL-006"
+  },
+  "fb439dbb2955": {
+   "arm": "base_on",
+   "case_id": "CL-007"
+  },
+  "4bbce3a12966": {
+   "arm": "base_on",
+   "case_id": "CL-008"
+  },
+  "3594cf110d54": {
+   "arm": "base_on",
+   "case_id": "CL-009"
+  },
+  "1878c59266f8": {
+   "arm": "base_on",
+   "case_id": "CL-010"
+  },
+  "55c5165a5002": {
+   "arm": "base_on",
+   "case_id": "CL-011"
+  },
+  "9635f53c36af": {
+   "arm": "base_on",
+   "case_id": "CL-012"
+  },
+  "69f50ed12134": {
+   "arm": "base_on",
+   "case_id": "CL-013"
+  },
+  "e12b4bd859ad": {
+   "arm": "base_on",
+   "case_id": "CL-014"
+  },
+  "4cf30cf44d35": {
+   "arm": "base_on",
+   "case_id": "CL-015"
+  },
+  "1fe3ba538901": {
+   "arm": "base_on",
+   "case_id": "CL-016"
+  },
+  "7ac41cb32249": {
+   "arm": "base_on",
+   "case_id": "CL-017"
+  },
+  "7e7a73d68232": {
+   "arm": "base_on",
+   "case_id": "CL-018"
+  },
+  "7aa3b7113d0c": {
+   "arm": "base_on",
+   "case_id": "CL-019"
+  },
+  "52eb5b8fa949": {
+   "arm": "base_on",
+   "case_id": "CL-020"
+  },
+  "623cb465381f": {
+   "arm": "base_on",
+   "case_id": "CL-021"
+  },
+  "c900e2d02bb5": {
+   "arm": "base_on",
+   "case_id": "CL-022"
+  },
+  "79746e29b75e": {
+   "arm": "base_on",
+   "case_id": "CL-023"
+  },
+  "234ed564be74": {
+   "arm": "base_on",
+   "case_id": "CL-024"
+  },
+  "cd470c95185a": {
+   "arm": "base_on",
+   "case_id": "CL-025"
+  },
+  "aca56c0407ac": {
+   "arm": "base_on",
+   "case_id": "CL-026"
+  },
+  "58c44a5cca91": {
+   "arm": "base_on",
+   "case_id": "CL-027"
+  },
+  "d5e09bb7d735": {
+   "arm": "base_on",
+   "case_id": "CL-028"
+  },
+  "940d43703f1c": {
+   "arm": "base_on",
+   "case_id": "CL-029"
+  },
+  "38af718c7de4": {
+   "arm": "base_on",
+   "case_id": "CL-030"
+  },
+  "1dfc9e09093e": {
+   "arm": "base_on",
+   "case_id": "EV-001"
+  },
+  "fb9d0a1fdf58": {
+   "arm": "base_on",
+   "case_id": "EV-002"
+  },
+  "ab61b795de63": {
+   "arm": "base_on",
+   "case_id": "EV-003"
+  },
+  "756885f9ea56": {
+   "arm": "base_on",
+   "case_id": "EV-004"
+  },
+  "f39c75f2ad2f": {
+   "arm": "base_on",
+   "case_id": "EV-005"
+  },
+  "79234945389f": {
+   "arm": "base_on",
+   "case_id": "EV-006"
+  },
+  "1728d5982c7e": {
+   "arm": "base_on",
+   "case_id": "EV-007"
+  },
+  "5c63cb9144fe": {
+   "arm": "base_on",
+   "case_id": "EV-008"
+  },
+  "f65322586aa8": {
+   "arm": "base_on",
+   "case_id": "EV-009"
+  },
+  "48a2949d20e1": {
+   "arm": "base_on",
+   "case_id": "EV-010"
+  },
+  "75e5502ef512": {
+   "arm": "base_on",
+   "case_id": "EV-011"
+  },
+  "add737496454": {
+   "arm": "base_on",
+   "case_id": "EV-012"
+  },
+  "4c434a2ce3ac": {
+   "arm": "base_on",
+   "case_id": "EV-013"
+  },
+  "7673444f0a3b": {
+   "arm": "base_on",
+   "case_id": "EV-014"
+  },
+  "10aa16aee6dc": {
+   "arm": "base_on",
+   "case_id": "EV-015"
+  },
+  "95e2b33fb3e3": {
+   "arm": "base_on",
+   "case_id": "EV-016"
+  },
+  "c56f6c4cb254": {
+   "arm": "base_on",
+   "case_id": "EV-017"
+  },
+  "e60e158f04f7": {
+   "arm": "base_on",
+   "case_id": "EV-018"
+  },
+  "24016254886e": {
+   "arm": "base_on",
+   "case_id": "EV-019"
+  },
+  "b0f062c8f189": {
+   "arm": "base_on",
+   "case_id": "EV-020"
+  },
+  "dc541c1941b0": {
+   "arm": "base_on",
+   "case_id": "EV-021"
+  },
+  "40a16a498d0d": {
+   "arm": "base_on",
+   "case_id": "EV-022"
+  },
+  "0f6a64bfaf52": {
+   "arm": "base_on",
+   "case_id": "EV-023"
+  },
+  "290aa4e537ed": {
+   "arm": "base_on",
+   "case_id": "EV-024"
+  },
+  "a11b734af874": {
+   "arm": "base_on",
+   "case_id": "EV-025"
+  },
+  "75ac0c515ef6": {
+   "arm": "base_on",
+   "case_id": "EV-026"
+  },
+  "ef1643523ac7": {
+   "arm": "base_on",
+   "case_id": "EV-027"
+  },
+  "90b764321ca6": {
+   "arm": "base_on",
+   "case_id": "EV-028"
+  },
+  "503f0c6d82d4": {
+   "arm": "base_on",
+   "case_id": "EV-029"
+  },
+  "53a58304892c": {
+   "arm": "base_on",
+   "case_id": "EV-030"
+  },
+  "f1c2ce43d90a": {
+   "arm": "base_on",
+   "case_id": "EV-031"
+  },
+  "773019d50ddf": {
+   "arm": "base_on",
+   "case_id": "EV-032"
+  },
+  "2752719dc7f3": {
+   "arm": "base_on",
+   "case_id": "EV-033"
+  },
+  "dc7a7478e9f8": {
+   "arm": "base_on",
+   "case_id": "EV-034"
+  },
+  "7ce01ea1ddd5": {
+   "arm": "base_on",
+   "case_id": "EV-035"
+  },
+  "0950c8d3d0c3": {
+   "arm": "base_on",
+   "case_id": "EV-036"
+  },
+  "c98e381067dd": {
+   "arm": "base_on",
+   "case_id": "EV-037"
+  },
+  "dc2b3ff4cf78": {
+   "arm": "base_on",
+   "case_id": "EV-038"
+  },
+  "8218e4e6e146": {
+   "arm": "base_on",
+   "case_id": "EV-039"
+  },
+  "ec31300794a0": {
+   "arm": "base_on",
+   "case_id": "EV-040"
+  },
+  "4ff8bab3e911": {
+   "arm": "base_on",
+   "case_id": "EV-041"
+  },
+  "e0acc82a41a4": {
+   "arm": "base_on",
+   "case_id": "EV-042"
+  },
+  "f5517c9241d1": {
+   "arm": "base_on",
+   "case_id": "EV-043"
+  },
+  "ebbb66ca9820": {
+   "arm": "base_on",
+   "case_id": "EV-044"
+  },
+  "10ec10585964": {
+   "arm": "base_on",
+   "case_id": "EV-045"
+  },
+  "8389e3ca3788": {
+   "arm": "base_on",
+   "case_id": "EV-046"
+  },
+  "b121c2ed3e54": {
+   "arm": "base_on",
+   "case_id": "EV-047"
+  },
+  "39dfb56b11e1": {
+   "arm": "base_on",
+   "case_id": "EV-048"
+  },
+  "2b8c3a3b5820": {
+   "arm": "base_on",
+   "case_id": "EV-049"
+  },
+  "7704941fd336": {
+   "arm": "base_on",
+   "case_id": "EV-050"
+  },
+  "c660b516f95a": {
+   "arm": "base_on",
+   "case_id": "EV-051"
+  },
+  "160999a27313": {
+   "arm": "base_on",
+   "case_id": "EV-052"
+  },
+  "118f287d54df": {
+   "arm": "base_on",
+   "case_id": "EV-053"
+  },
+  "df72e05ad2f5": {
+   "arm": "base_on",
+   "case_id": "EV-054"
+  },
+  "17872d1bf970": {
+   "arm": "base_on",
+   "case_id": "EV-055"
+  },
+  "560ede9246b4": {
+   "arm": "base_on",
+   "case_id": "EV-056"
+  },
+  "8d3a80b379b5": {
+   "arm": "base_on",
+   "case_id": "EV-057"
+  },
+  "a2e26179eb52": {
+   "arm": "base_on",
+   "case_id": "EV-058"
+  },
+  "037b7386f4b3": {
+   "arm": "base_on",
+   "case_id": "EV-059"
+  },
+  "61b802086e80": {
+   "arm": "base_on",
+   "case_id": "EV-060"
+  },
+  "26558a079fc5": {
+   "arm": "base_on",
+   "case_id": "EV-061"
+  },
+  "94fa8c6484aa": {
+   "arm": "base_on",
+   "case_id": "EV-062"
+  },
+  "c0e205a0d873": {
+   "arm": "base_on",
+   "case_id": "EV-063"
+  },
+  "07fc4e8035e5": {
+   "arm": "base_on",
+   "case_id": "EV-064"
+  },
+  "3722f331f2fb": {
+   "arm": "base_on",
+   "case_id": "EV-065"
+  },
+  "a7a716dab31c": {
+   "arm": "base_on",
+   "case_id": "EV-066"
+  },
+  "d6133015801d": {
+   "arm": "base_on",
+   "case_id": "EV-067"
+  },
+  "17f66731a819": {
+   "arm": "base_on",
+   "case_id": "EV-068"
+  },
+  "c2cb50d2a386": {
+   "arm": "base_on",
+   "case_id": "EV-069"
+  },
+  "6d5421debd08": {
+   "arm": "base_on",
+   "case_id": "EV-070"
+  },
+  "beb305acafba": {
+   "arm": "base_on",
+   "case_id": "EV-071"
+  },
+  "76f0f414c5a2": {
+   "arm": "base_on",
+   "case_id": "EV-072"
+  },
+  "d760e4a91fcb": {
+   "arm": "base_on",
+   "case_id": "EV-073"
+  },
+  "0af0ede68e17": {
+   "arm": "base_on",
+   "case_id": "EV-074"
+  },
+  "2fba45473ccb": {
+   "arm": "base_on",
+   "case_id": "EV-075"
+  },
+  "81a521bae429": {
+   "arm": "base_on",
+   "case_id": "EV-076"
+  },
+  "9dd5153cd50a": {
+   "arm": "base_on",
+   "case_id": "EV-077"
+  },
+  "98aa394068db": {
+   "arm": "base_on",
+   "case_id": "EV-078"
+  },
+  "126ad5293e16": {
+   "arm": "base_on",
+   "case_id": "EV-079"
+  },
+  "bea1d0fc30f9": {
+   "arm": "base_on",
+   "case_id": "EV-080"
+  },
+  "2763f1ac97c5": {
+   "arm": "base_on",
+   "case_id": "EV-081"
+  },
+  "8593e9b15482": {
+   "arm": "base_on",
+   "case_id": "EV-082"
+  },
+  "3fb65dbec0f3": {
+   "arm": "base_on",
+   "case_id": "EV-083"
+  },
+  "6c63655e383c": {
+   "arm": "base_on",
+   "case_id": "EV-084"
+  },
+  "8da63ec28921": {
+   "arm": "base_on",
+   "case_id": "EV-085"
+  },
+  "9e4ca63afafd": {
+   "arm": "base_on",
+   "case_id": "EV-086"
+  },
+  "17e4cff78bd6": {
+   "arm": "base_on",
+   "case_id": "EV-087"
+  },
+  "dded54be0ce6": {
+   "arm": "base_on",
+   "case_id": "EV-088"
+  },
+  "0962d5590d84": {
+   "arm": "base_on",
+   "case_id": "EV-089"
+  },
+  "25ae90508799": {
+   "arm": "base_on",
+   "case_id": "EV-090"
+  },
+  "ab629b7c4660": {
+   "arm": "base_on",
+   "case_id": "EV-091"
+  },
+  "9baae29e886c": {
+   "arm": "base_on",
+   "case_id": "EV-092"
+  },
+  "296e8c0d470c": {
+   "arm": "base_on",
+   "case_id": "EV-093"
+  },
+  "f7d10a8f4f62": {
+   "arm": "base_on",
+   "case_id": "EV-094"
+  },
+  "5d5c8ff5efcf": {
+   "arm": "base_on",
+   "case_id": "EV-095"
+  },
+  "603354222661": {
+   "arm": "base_on",
+   "case_id": "EV-096"
+  },
+  "e20d0dbd9f69": {
+   "arm": "base_on",
+   "case_id": "EV-097"
+  },
+  "a866330a5325": {
+   "arm": "base_on",
+   "case_id": "EV-098"
+  },
+  "d2234c08607d": {
+   "arm": "base_on",
+   "case_id": "EV-099"
+  },
+  "d1005809f022": {
+   "arm": "base_on",
+   "case_id": "EV-100"
+  },
+  "3658634502d4": {
+   "arm": "base_on",
+   "case_id": "EV-101"
+  },
+  "3cc515283dda": {
+   "arm": "base_on",
+   "case_id": "EV-102"
+  },
+  "30736eb38505": {
+   "arm": "ft",
+   "case_id": "CL-001"
+  },
+  "73a4c604d6b0": {
+   "arm": "ft",
+   "case_id": "CL-002"
+  },
+  "1cdca899a018": {
+   "arm": "ft",
+   "case_id": "CL-003"
+  },
+  "f36da1eea8a8": {
+   "arm": "ft",
+   "case_id": "CL-004"
+  },
+  "f8766ab46cd9": {
+   "arm": "ft",
+   "case_id": "CL-005"
+  },
+  "3e2b426413bc": {
+   "arm": "ft",
+   "case_id": "CL-006"
+  },
+  "6924df3b4654": {
+   "arm": "ft",
+   "case_id": "CL-007"
+  },
+  "47aca33c7158": {
+   "arm": "ft",
+   "case_id": "CL-008"
+  },
+  "b0ae4539725c": {
+   "arm": "ft",
+   "case_id": "CL-009"
+  },
+  "1509ccfbc24a": {
+   "arm": "ft",
+   "case_id": "CL-010"
+  },
+  "e3ab65e7c8bf": {
+   "arm": "ft",
+   "case_id": "CL-011"
+  },
+  "740802a7889b": {
+   "arm": "ft",
+   "case_id": "CL-012"
+  },
+  "e61a90651e46": {
+   "arm": "ft",
+   "case_id": "CL-013"
+  },
+  "97b0aa31f4aa": {
+   "arm": "ft",
+   "case_id": "CL-014"
+  },
+  "d970da9a832d": {
+   "arm": "ft",
+   "case_id": "CL-015"
+  },
+  "c3d339266ec4": {
+   "arm": "ft",
+   "case_id": "CL-016"
+  },
+  "aade17046df9": {
+   "arm": "ft",
+   "case_id": "CL-017"
+  },
+  "51598302c71f": {
+   "arm": "ft",
+   "case_id": "CL-018"
+  },
+  "e6592625e91f": {
+   "arm": "ft",
+   "case_id": "CL-019"
+  },
+  "ccc2ce476bef": {
+   "arm": "ft",
+   "case_id": "CL-020"
+  },
+  "3f46e32dd206": {
+   "arm": "ft",
+   "case_id": "CL-021"
+  },
+  "0daa22f78161": {
+   "arm": "ft",
+   "case_id": "CL-022"
+  },
+  "9748138da388": {
+   "arm": "ft",
+   "case_id": "CL-023"
+  },
+  "2d6c7d2870e1": {
+   "arm": "ft",
+   "case_id": "CL-024"
+  },
+  "65675a14bca7": {
+   "arm": "ft",
+   "case_id": "CL-025"
+  },
+  "5cf8f28d4d0b": {
+   "arm": "ft",
+   "case_id": "CL-026"
+  },
+  "231a43c3e29f": {
+   "arm": "ft",
+   "case_id": "CL-027"
+  },
+  "88eecfc2daef": {
+   "arm": "ft",
+   "case_id": "CL-028"
+  },
+  "d1d7cc3931c1": {
+   "arm": "ft",
+   "case_id": "CL-029"
+  },
+  "3fefce68baee": {
+   "arm": "ft",
+   "case_id": "CL-030"
+  },
+  "7938034fa924": {
+   "arm": "ft",
+   "case_id": "EV-001"
+  },
+  "a2d3487470b5": {
+   "arm": "ft",
+   "case_id": "EV-002"
+  },
+  "75473aa80010": {
+   "arm": "ft",
+   "case_id": "EV-003"
+  },
+  "948779efc592": {
+   "arm": "ft",
+   "case_id": "EV-004"
+  },
+  "73e9295b2bfd": {
+   "arm": "ft",
+   "case_id": "EV-005"
+  },
+  "2748a999fe5d": {
+   "arm": "ft",
+   "case_id": "EV-006"
+  },
+  "ef4f1c6c93ee": {
+   "arm": "ft",
+   "case_id": "EV-007"
+  },
+  "ca9f602a9605": {
+   "arm": "ft",
+   "case_id": "EV-008"
+  },
+  "bcd4cd69bb3e": {
+   "arm": "ft",
+   "case_id": "EV-009"
+  },
+  "3b141be3df64": {
+   "arm": "ft",
+   "case_id": "EV-010"
+  },
+  "2b590a2716d9": {
+   "arm": "ft",
+   "case_id": "EV-011"
+  },
+  "07c1a3364da2": {
+   "arm": "ft",
+   "case_id": "EV-012"
+  },
+  "3cbc5b3e9b00": {
+   "arm": "ft",
+   "case_id": "EV-013"
+  },
+  "2b94a8d64cae": {
+   "arm": "ft",
+   "case_id": "EV-014"
+  },
+  "d848e8e61308": {
+   "arm": "ft",
+   "case_id": "EV-015"
+  },
+  "af8ad4ba9dd3": {
+   "arm": "ft",
+   "case_id": "EV-016"
+  },
+  "b95fb4350fc3": {
+   "arm": "ft",
+   "case_id": "EV-017"
+  },
+  "1263dca5b61f": {
+   "arm": "ft",
+   "case_id": "EV-018"
+  },
+  "d86e89447a1c": {
+   "arm": "ft",
+   "case_id": "EV-019"
+  },
+  "fc6b7acd7547": {
+   "arm": "ft",
+   "case_id": "EV-020"
+  },
+  "a20856a44be0": {
+   "arm": "ft",
+   "case_id": "EV-021"
+  },
+  "0ae681a403c8": {
+   "arm": "ft",
+   "case_id": "EV-022"
+  },
+  "03bdc7db9006": {
+   "arm": "ft",
+   "case_id": "EV-023"
+  },
+  "a1d8e406c4ef": {
+   "arm": "ft",
+   "case_id": "EV-024"
+  },
+  "27d31dc20f91": {
+   "arm": "ft",
+   "case_id": "EV-025"
+  },
+  "b148aff665f9": {
+   "arm": "ft",
+   "case_id": "EV-026"
+  },
+  "c736846fff5f": {
+   "arm": "ft",
+   "case_id": "EV-027"
+  },
+  "909519e882af": {
+   "arm": "ft",
+   "case_id": "EV-028"
+  },
+  "8e1a1a62cf0f": {
+   "arm": "ft",
+   "case_id": "EV-029"
+  },
+  "df2d4850dec8": {
+   "arm": "ft",
+   "case_id": "EV-030"
+  },
+  "e91ed7a8a5d5": {
+   "arm": "ft",
+   "case_id": "EV-031"
+  },
+  "00fc05c08f00": {
+   "arm": "ft",
+   "case_id": "EV-032"
+  },
+  "dadb35029cd1": {
+   "arm": "ft",
+   "case_id": "EV-033"
+  },
+  "c521d89d4413": {
+   "arm": "ft",
+   "case_id": "EV-034"
+  },
+  "7b56135e8030": {
+   "arm": "ft",
+   "case_id": "EV-035"
+  },
+  "322d492313f6": {
+   "arm": "ft",
+   "case_id": "EV-036"
+  },
+  "4f5e522c722b": {
+   "arm": "ft",
+   "case_id": "EV-037"
+  },
+  "aa06caf22357": {
+   "arm": "ft",
+   "case_id": "EV-038"
+  },
+  "73e73339f77d": {
+   "arm": "ft",
+   "case_id": "EV-039"
+  },
+  "f7b4b4dbac36": {
+   "arm": "ft",
+   "case_id": "EV-040"
+  },
+  "baa2d6139306": {
+   "arm": "ft",
+   "case_id": "EV-041"
+  },
+  "ef4d9a92be95": {
+   "arm": "ft",
+   "case_id": "EV-042"
+  },
+  "fda01985901e": {
+   "arm": "ft",
+   "case_id": "EV-043"
+  },
+  "fbf8952b1297": {
+   "arm": "ft",
+   "case_id": "EV-044"
+  },
+  "f2a59f8fea23": {
+   "arm": "ft",
+   "case_id": "EV-045"
+  },
+  "3e3ab7b368ec": {
+   "arm": "ft",
+   "case_id": "EV-046"
+  },
+  "f015733d8299": {
+   "arm": "ft",
+   "case_id": "EV-047"
+  },
+  "936384b5086b": {
+   "arm": "ft",
+   "case_id": "EV-048"
+  },
+  "f3f03789aba9": {
+   "arm": "ft",
+   "case_id": "EV-049"
+  },
+  "eb5280468927": {
+   "arm": "ft",
+   "case_id": "EV-050"
+  },
+  "fd66123fbbb4": {
+   "arm": "ft",
+   "case_id": "EV-051"
+  },
+  "ab19e76a94a5": {
+   "arm": "ft",
+   "case_id": "EV-052"
+  },
+  "f4c4e3224bcf": {
+   "arm": "ft",
+   "case_id": "EV-053"
+  },
+  "33359093111c": {
+   "arm": "ft",
+   "case_id": "EV-054"
+  },
+  "9900befde714": {
+   "arm": "ft",
+   "case_id": "EV-055"
+  },
+  "d44abebb0eb2": {
+   "arm": "ft",
+   "case_id": "EV-056"
+  },
+  "b26c25784e86": {
+   "arm": "ft",
+   "case_id": "EV-057"
+  },
+  "c2c14ae59f14": {
+   "arm": "ft",
+   "case_id": "EV-058"
+  },
+  "cd286be0d2a5": {
+   "arm": "ft",
+   "case_id": "EV-059"
+  },
+  "1c312835433f": {
+   "arm": "ft",
+   "case_id": "EV-060"
+  },
+  "bb9e5cc45124": {
+   "arm": "ft",
+   "case_id": "EV-061"
+  },
+  "26f5cf5f783a": {
+   "arm": "ft",
+   "case_id": "EV-062"
+  },
+  "ea509a7135fd": {
+   "arm": "ft",
+   "case_id": "EV-063"
+  },
+  "1abca0e39e84": {
+   "arm": "ft",
+   "case_id": "EV-064"
+  },
+  "c9bde244f08d": {
+   "arm": "ft",
+   "case_id": "EV-065"
+  },
+  "9857a94f7695": {
+   "arm": "ft",
+   "case_id": "EV-066"
+  },
+  "6da4d8f8eb25": {
+   "arm": "ft",
+   "case_id": "EV-067"
+  },
+  "4d4a0baaa6b9": {
+   "arm": "ft",
+   "case_id": "EV-068"
+  },
+  "076310505bac": {
+   "arm": "ft",
+   "case_id": "EV-069"
+  },
+  "472bea563696": {
+   "arm": "ft",
+   "case_id": "EV-070"
+  },
+  "dd7b4b917c7e": {
+   "arm": "ft",
+   "case_id": "EV-071"
+  },
+  "d0b203698e3b": {
+   "arm": "ft",
+   "case_id": "EV-072"
+  },
+  "082c3c6e2805": {
+   "arm": "ft",
+   "case_id": "EV-073"
+  },
+  "a888e11528ef": {
+   "arm": "ft",
+   "case_id": "EV-074"
+  },
+  "1a0f94716555": {
+   "arm": "ft",
+   "case_id": "EV-075"
+  },
+  "9be7c4ae891e": {
+   "arm": "ft",
+   "case_id": "EV-076"
+  },
+  "9fcc407a7197": {
+   "arm": "ft",
+   "case_id": "EV-077"
+  },
+  "5b5ac4ff10fa": {
+   "arm": "ft",
+   "case_id": "EV-078"
+  },
+  "d4eb7d25ffc0": {
+   "arm": "ft",
+   "case_id": "EV-079"
+  },
+  "af3d6853c356": {
+   "arm": "ft",
+   "case_id": "EV-080"
+  },
+  "154e3713a7e1": {
+   "arm": "ft",
+   "case_id": "EV-081"
+  },
+  "791bb72a4df7": {
+   "arm": "ft",
+   "case_id": "EV-082"
+  },
+  "59e87af7f7ab": {
+   "arm": "ft",
+   "case_id": "EV-083"
+  },
+  "9bfa5f7c2306": {
+   "arm": "ft",
+   "case_id": "EV-084"
+  },
+  "d1d74d60d572": {
+   "arm": "ft",
+   "case_id": "EV-085"
+  },
+  "0b6fdd5267ac": {
+   "arm": "ft",
+   "case_id": "EV-086"
+  },
+  "35a1ca9f10d5": {
+   "arm": "ft",
+   "case_id": "EV-087"
+  },
+  "17fbf4e4895e": {
+   "arm": "ft",
+   "case_id": "EV-088"
+  },
+  "34343f9e37d8": {
+   "arm": "ft",
+   "case_id": "EV-089"
+  },
+  "96d24a32f2ea": {
+   "arm": "ft",
+   "case_id": "EV-090"
+  },
+  "17bb94a06d82": {
+   "arm": "ft",
+   "case_id": "EV-091"
+  },
+  "68330ee2dbb7": {
+   "arm": "ft",
+   "case_id": "EV-092"
+  },
+  "a7dcfd222692": {
+   "arm": "ft",
+   "case_id": "EV-093"
+  },
+  "0786e71f73dd": {
+   "arm": "ft",
+   "case_id": "EV-094"
+  },
+  "fa4d14b8a0a6": {
+   "arm": "ft",
+   "case_id": "EV-095"
+  },
+  "bbc1d8406ee0": {
+   "arm": "ft",
+   "case_id": "EV-096"
+  },
+  "90fa5ae2eb25": {
+   "arm": "ft",
+   "case_id": "EV-097"
+  },
+  "ca54e3e09245": {
+   "arm": "ft",
+   "case_id": "EV-098"
+  },
+  "2ef63af6046f": {
+   "arm": "ft",
+   "case_id": "EV-099"
+  },
+  "8cde8cf96b67": {
+   "arm": "ft",
+   "case_id": "EV-100"
+  },
+  "76a3fb4e43f2": {
+   "arm": "ft",
+   "case_id": "EV-101"
+  },
+  "c4b50c850bc9": {
+   "arm": "ft",
+   "case_id": "EV-102"
+  },
+  "c3765c488c77": {
+   "arm": "rule_based",
+   "case_id": "EV-001"
+  },
+  "38228705e654": {
+   "arm": "rule_based",
+   "case_id": "EV-002"
+  },
+  "00c06aabaf67": {
+   "arm": "rule_based",
+   "case_id": "EV-003"
+  },
+  "1b55cfd1653d": {
+   "arm": "rule_based",
+   "case_id": "EV-004"
+  },
+  "859fc85d07a9": {
+   "arm": "rule_based",
+   "case_id": "EV-005"
+  },
+  "3c7a6ec4bda1": {
+   "arm": "rule_based",
+   "case_id": "EV-006"
+  },
+  "32c1af269ed4": {
+   "arm": "rule_based",
+   "case_id": "EV-007"
+  },
+  "c4295d8366fe": {
+   "arm": "rule_based",
+   "case_id": "EV-008"
+  },
+  "191c2f88d1d8": {
+   "arm": "rule_based",
+   "case_id": "EV-009"
+  },
+  "bf465649936d": {
+   "arm": "rule_based",
+   "case_id": "EV-010"
+  },
+  "11469593bacc": {
+   "arm": "rule_based",
+   "case_id": "EV-011"
+  },
+  "5e6c86ecb2a9": {
+   "arm": "rule_based",
+   "case_id": "EV-012"
+  },
+  "958752f93c98": {
+   "arm": "rule_based",
+   "case_id": "EV-013"
+  },
+  "7f7ff9d2cdf6": {
+   "arm": "rule_based",
+   "case_id": "EV-014"
+  },
+  "9424badcfae6": {
+   "arm": "rule_based",
+   "case_id": "EV-015"
+  },
+  "747b3a828716": {
+   "arm": "rule_based",
+   "case_id": "EV-016"
+  },
+  "e76c9b24e021": {
+   "arm": "rule_based",
+   "case_id": "EV-017"
+  },
+  "da9671a937ce": {
+   "arm": "rule_based",
+   "case_id": "EV-018"
+  },
+  "ce6410903d8f": {
+   "arm": "rule_based",
+   "case_id": "EV-019"
+  },
+  "2e660ad90051": {
+   "arm": "rule_based",
+   "case_id": "EV-020"
+  },
+  "55705eab15f1": {
+   "arm": "rule_based",
+   "case_id": "EV-021"
+  },
+  "d6e59c71e297": {
+   "arm": "rule_based",
+   "case_id": "EV-022"
+  },
+  "ac79012cb584": {
+   "arm": "rule_based",
+   "case_id": "EV-023"
+  },
+  "99baa815dbda": {
+   "arm": "rule_based",
+   "case_id": "EV-024"
+  },
+  "68150dc25955": {
+   "arm": "rule_based",
+   "case_id": "EV-025"
+  },
+  "8c372e9a7f11": {
+   "arm": "rule_based",
+   "case_id": "EV-026"
+  },
+  "0cfc9ee055ba": {
+   "arm": "rule_based",
+   "case_id": "EV-027"
+  },
+  "758f27d30f5f": {
+   "arm": "rule_based",
+   "case_id": "EV-028"
+  },
+  "782286dbed1f": {
+   "arm": "rule_based",
+   "case_id": "EV-029"
+  },
+  "eab2e4ae40f2": {
+   "arm": "rule_based",
+   "case_id": "EV-030"
+  },
+  "5a8289622433": {
+   "arm": "rule_based",
+   "case_id": "EV-031"
+  },
+  "afe0d37844dd": {
+   "arm": "rule_based",
+   "case_id": "EV-032"
+  },
+  "580cf2a22be9": {
+   "arm": "rule_based",
+   "case_id": "EV-033"
+  },
+  "2cdf171be754": {
+   "arm": "rule_based",
+   "case_id": "EV-034"
+  },
+  "eedfc77bf0d2": {
+   "arm": "rule_based",
+   "case_id": "EV-035"
+  },
+  "e0aa9887d9f4": {
+   "arm": "rule_based",
+   "case_id": "EV-036"
+  },
+  "e3a86d06b7ff": {
+   "arm": "rule_based",
+   "case_id": "EV-037"
+  },
+  "b9963e968d8e": {
+   "arm": "rule_based",
+   "case_id": "EV-038"
+  },
+  "828c574c5193": {
+   "arm": "rule_based",
+   "case_id": "EV-039"
+  },
+  "597d84498b9d": {
+   "arm": "rule_based",
+   "case_id": "EV-040"
+  },
+  "15f2084e3e6e": {
+   "arm": "rule_based",
+   "case_id": "EV-041"
+  },
+  "f64af87aaaa7": {
+   "arm": "rule_based",
+   "case_id": "EV-042"
+  },
+  "7b4e043ff84c": {
+   "arm": "rule_based",
+   "case_id": "EV-043"
+  },
+  "eacec1791904": {
+   "arm": "rule_based",
+   "case_id": "EV-044"
+  },
+  "1b440c6f0453": {
+   "arm": "rule_based",
+   "case_id": "EV-045"
+  },
+  "1d2c6e7a2358": {
+   "arm": "rule_based",
+   "case_id": "EV-046"
+  },
+  "58bca96f771e": {
+   "arm": "rule_based",
+   "case_id": "EV-047"
+  },
+  "bef55b66b3ea": {
+   "arm": "rule_based",
+   "case_id": "EV-048"
+  },
+  "265854314262": {
+   "arm": "rule_based",
+   "case_id": "EV-049"
+  },
+  "6862fdc09515": {
+   "arm": "rule_based",
+   "case_id": "EV-050"
+  },
+  "c5db4e6fcca1": {
+   "arm": "rule_based",
+   "case_id": "EV-051"
+  },
+  "7d9cf51a56da": {
+   "arm": "rule_based",
+   "case_id": "EV-052"
+  },
+  "2b1e676b19cc": {
+   "arm": "rule_based",
+   "case_id": "EV-053"
+  },
+  "55863c66e952": {
+   "arm": "rule_based",
+   "case_id": "EV-054"
+  },
+  "291d14499771": {
+   "arm": "rule_based",
+   "case_id": "EV-055"
+  },
+  "a5311fd2ff5d": {
+   "arm": "rule_based",
+   "case_id": "EV-056"
+  },
+  "8a48c8635691": {
+   "arm": "rule_based",
+   "case_id": "EV-057"
+  },
+  "0ebd8882c0c8": {
+   "arm": "rule_based",
+   "case_id": "EV-058"
+  },
+  "c219f35f4b5c": {
+   "arm": "rule_based",
+   "case_id": "EV-059"
+  },
+  "bcd149824408": {
+   "arm": "rule_based",
+   "case_id": "EV-060"
+  },
+  "b773dfaea4f9": {
+   "arm": "rule_based",
+   "case_id": "EV-061"
+  },
+  "915fc6e3ec4c": {
+   "arm": "rule_based",
+   "case_id": "EV-062"
+  },
+  "2e59f1ea5d22": {
+   "arm": "rule_based",
+   "case_id": "EV-063"
+  },
+  "f17d3e686f20": {
+   "arm": "rule_based",
+   "case_id": "EV-064"
+  },
+  "e7b32d9b24b3": {
+   "arm": "rule_based",
+   "case_id": "EV-065"
+  },
+  "84dad1363049": {
+   "arm": "rule_based",
+   "case_id": "EV-066"
+  },
+  "28aea9b7c6ad": {
+   "arm": "rule_based",
+   "case_id": "EV-067"
+  },
+  "b6949781262f": {
+   "arm": "rule_based",
+   "case_id": "EV-068"
+  },
+  "8d95ea7a48a5": {
+   "arm": "rule_based",
+   "case_id": "EV-069"
+  },
+  "c9e30c98b122": {
+   "arm": "rule_based",
+   "case_id": "EV-070"
+  },
+  "0f2b6be7ad30": {
+   "arm": "rule_based",
+   "case_id": "EV-071"
+  },
+  "f5d97ec5638e": {
+   "arm": "rule_based",
+   "case_id": "EV-072"
+  },
+  "16e1afe5f1b0": {
+   "arm": "rule_based",
+   "case_id": "EV-073"
+  },
+  "ff2cb581dd79": {
+   "arm": "rule_based",
+   "case_id": "EV-074"
+  },
+  "772b1d15ec92": {
+   "arm": "rule_based",
+   "case_id": "EV-075"
+  },
+  "1c51a937ef65": {
+   "arm": "rule_based",
+   "case_id": "EV-076"
+  },
+  "7ef897fa27c6": {
+   "arm": "rule_based",
+   "case_id": "EV-077"
+  },
+  "09c39445a879": {
+   "arm": "rule_based",
+   "case_id": "EV-078"
+  },
+  "dbe5f02b5abc": {
+   "arm": "rule_based",
+   "case_id": "EV-079"
+  },
+  "de44a950a14c": {
+   "arm": "rule_based",
+   "case_id": "EV-080"
+  },
+  "8c9883d5f20c": {
+   "arm": "rule_based",
+   "case_id": "EV-081"
+  },
+  "a59c52ec548f": {
+   "arm": "rule_based",
+   "case_id": "EV-082"
+  },
+  "1827b53e6e7f": {
+   "arm": "rule_based",
+   "case_id": "EV-083"
+  },
+  "ca334474f600": {
+   "arm": "rule_based",
+   "case_id": "EV-084"
+  },
+  "d989e4353f7b": {
+   "arm": "rule_based",
+   "case_id": "EV-085"
+  },
+  "309f36c1e365": {
+   "arm": "rule_based",
+   "case_id": "EV-086"
+  },
+  "0b065a95c15a": {
+   "arm": "rule_based",
+   "case_id": "EV-087"
+  },
+  "6e564a7a83df": {
+   "arm": "rule_based",
+   "case_id": "EV-088"
+  },
+  "5eaf0d46fad7": {
+   "arm": "rule_based",
+   "case_id": "EV-089"
+  },
+  "d9cd59490229": {
+   "arm": "rule_based",
+   "case_id": "EV-090"
+  },
+  "b9fec32805ac": {
+   "arm": "rule_based",
+   "case_id": "EV-091"
+  },
+  "7136dd1c756e": {
+   "arm": "rule_based",
+   "case_id": "EV-092"
+  },
+  "73896f8cdc2a": {
+   "arm": "rule_based",
+   "case_id": "EV-093"
+  },
+  "403d2acf7aef": {
+   "arm": "rule_based",
+   "case_id": "EV-094"
+  },
+  "9e91a079a8cc": {
+   "arm": "rule_based",
+   "case_id": "EV-095"
+  },
+  "48918e261e01": {
+   "arm": "rule_based",
+   "case_id": "EV-096"
+  },
+  "bccf464e67af": {
+   "arm": "rule_based",
+   "case_id": "EV-097"
+  },
+  "7869eed99896": {
+   "arm": "rule_based",
+   "case_id": "EV-098"
+  },
+  "9c1265d6c50e": {
+   "arm": "rule_based",
+   "case_id": "EV-099"
+  },
+  "37eb4b7d67bd": {
+   "arm": "rule_based",
+   "case_id": "EV-100"
+  },
+  "aae8f7b829e5": {
+   "arm": "rule_based",
+   "case_id": "EV-101"
+  },
+  "f1cc0bb4cafa": {
+   "arm": "rule_based",
+   "case_id": "EV-102"
+  }
+ }
+}

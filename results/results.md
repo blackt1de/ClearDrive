@@ -35,6 +35,7 @@ temperature 0.2. The two truncated answers are scored as saved, like every other
 | H1 macro-F1 (95% CI) | 0.233 (0.149–0.289) | 0.389 (0.284–0.457) | 0.413 (0.307–0.479) | 0.740 (0.662–0.789) |
 | H1 top-1 accuracy | 0.157 | 0.245 | 0.304 | 0.755 |
 | H4 hit rate, 30 profiles (95% CI) | 0.400 (0.233–0.567) | 0.267 (0.100–0.433) | 0.033 (0.000–0.100) | 0.000 |
+| H2 rubric mean 0–5, 102 coded (95% CI) | 3.24 (3.13–3.34) | 3.16 (3.03–3.28) | 2.75 (2.62–2.86) | 0.00 (0.00–0.00) |
 
 H4 null baselines (fixed generic answers, scored the same way): system-level 0.000, part-level 0.333.
 Pre-registered H4 bar: 0.50.
@@ -93,14 +94,65 @@ reconstructed cases, where it scores 0.
 
 ## H2 — vehicle-specificity rubric
 
-Not yet scored. All four arms' answers are ready (`h2_pending.jsonl` in each run). The judge
-(`claude-opus-5`, rubric `eval/h2/rubric.md`) needs a working `ANTHROPIC_API_KEY`. Command:
-`scripts/h2_judge.py blind / judge / results`.
+> Diagnostic outputs incorporating vehicle-specific make, model, year, and engine context
+> will score higher on a vehicle-specificity rubric than code-only outputs.
+
+Scored 2026-11-08 by `claude-opus-5` (effort medium, answers blinded, rubric
+`eval/h2/rubric.md`, 0–5). 498 items, 0 failed. Raw output: `eval/h2/results.json`.
+
+Primary (102 coded cases, mean rubric score, bootstrap 95% CI):
+
+| Arm | Mean | Paired diff vs rule-based (code-only) |
+|---|---|---|
+| Rule-based (code-only) | 0.00 (0.00–0.00) | — |
+| Base, thinking off | 2.75 (2.62–2.86) | +2.75 (2.62 to 2.86) |
+| Base, thinking on | 3.16 (3.03–3.28) | +3.16 (3.04 to 3.28) |
+| Fine-tuned | 3.24 (3.13–3.34) | +3.24 (3.13 to 3.34) |
+
+**Verdict: supported.** Vehicle-specific output scores about 3 points higher than code-only
+output, and every CI excludes zero. The code-only arm scored 0 on every item, so this
+comparison is close to a floor effect: the rubric rewards naming the vehicle, which a bare
+code string never does.
+
+Secondary:
+
+| Comparison | Mean diff (95% CI) |
+|---|---|
+| Fine-tuned vs base thinking on, 102 coded | +0.08 (−0.03 to +0.19), not distinguishable |
+| Fine-tuned vs base thinking off, 102 coded | +0.49 (+0.36 to +0.63) |
+| Fine-tuned vs base thinking on, 30 codeless | +0.97 (+0.43 to +1.50) |
+| Fine-tuned vs base thinking off, 30 codeless | +1.37 (+0.90 to +1.80) |
+
+Codeless means: fine-tuned 2.77, base on 1.80, base off 1.40. Item 3 (known issue) is set to 0
+mechanically when the saved response has no retrieved `data_sources`. Blinding is imperfect:
+code-only text is recognisable by its form.
 
 ## H3 — comprehension quiz
 
-The human study is IRB-approved and runs outside this repo. The fine-tuned model's answers to
-be used as quiz stimuli are not generated yet: the scenarios are pending.
+> Participants shown ClearDrive output will score significantly higher on a
+> fault-comprehension quiz than participants shown raw diagnostic trouble codes alone.
+
+The human study is IRB-approved and runs outside this repo. Quiz scores are not reported here.
+This repo supplies the ClearDrive stimuli only.
+
+Stimuli generated 2026-11-08 by `scripts/h3_generate.py`, run id `h3-ft-2026-11-08`. Model
+`cleardrive-qwen-ft`, thinking off, on the 5090 at 127.0.0.1, with the same serving checks as
+the eval runs. All 3 calls returned 200 with `finish_reason` stop. Scenarios were hand-chosen
+from the quiz (`eval/h3/scenarios.json`): vehicle and trouble code only, with no live data.
+
+| Case | Vehicle | Code | Answer |
+|---|---|---|---|
+| H3-1 | 2004 Volvo V70 2.5T | P0305 | `eval/h3/answers/h3-ft-2026-11-08/H3-1.json` |
+| H3-2 | 2011 Toyota Camry 2.5L | P0420 | `eval/h3/answers/h3-ft-2026-11-08/H3-2.json` |
+| H3-3 | 2013 Ford Escape 1.6L EcoBoost | none | `eval/h3/answers/h3-ft-2026-11-08/H3-3.json` |
+
+None of these exact vehicles is in eval-v1. The models do appear in training pairs.
+
+Known content problems in the stimuli, as generated:
+- H3-1: the retrieved NHTSA recalls are not misfire-related (for example, a GPS battery).
+- H3-2: `owner_reports` is unrelated to P0420 (odometer fraud, dashboard glare). `urgency`
+  says coolant temperature was missing.
+- H3-3: says "1.6L EcoBoost" and then "listed as naturally aspirated".
 
 ## Finding: the fine-tuned model abstains on code-only scans (analysis rule 6)
 
