@@ -3,7 +3,7 @@
 **Requirement**: By Sunday 2026-09-27: pin base Qwen3-14B serving on the A4500, freeze the eval set, capture real vehicles, fine-tune Qwen, and score base vs fine-tuned vs rule-based on the frozen set for H1, H2 and H4.
 
 **Started**: 2026-09-25
-**Last updated**: 2026-11-05
+**Last updated**: 2026-12-01
 **Branch**: brief-2-weekend
 
 ## Files involved
@@ -297,6 +297,7 @@
 - scripts/eval_stats.py
 - scripts/eval_validate.py
 - scripts/h2_judge.py
+- scripts/h3_generate.py
 - scripts/local_ollama.py
 - scripts/sampling_probe.py
 - test_diagnostics.py
@@ -304,6 +305,7 @@
 - test_eval_scripts.py
 - test_eval_stats.py
 - test_h2_judge.py
+- test_h3_generate.py
 - test_knowledge.py
 - test_local_ollama.py
 - test_merge_and_export.py
