@@ -77,16 +77,16 @@ class OBDReader:
         """Check if connected to adapter."""
         return self.connection is not None and self.connection.is_connected()
     
-    def read_dtc_codes(self) -> list[DTCCode]:
-        """Read diagnostic trouble codes from the vehicle."""
+    def read_dtc_codes(self) -> Optional[list[DTCCode]]:
+        """Read diagnostic trouble codes. None means the read failed, which is not "no codes"."""
         if not self.is_connected():
             print("[OBD] Not connected")
-            return []
+            return None
         
         try:
             response = self.connection.query(obd.commands.GET_DTC)
             if response.is_null():
-                return []
+                return None
             
             codes = []
             for code, description in response.value:
@@ -97,7 +97,7 @@ class OBDReader:
             return codes
         except Exception as e:
             print(f"[OBD] Error reading DTCs: {e}")
-            return []
+            return None
     
     def read_snapshot(self) -> OBDSnapshot:
         """Read full vehicle snapshot including codes and live data."""
@@ -105,12 +105,15 @@ class OBDReader:
             return OBDSnapshot(
                 timestamp=datetime.now(),
                 dtc_codes=[],
+                codes_read=False,
                 is_mock=False
             )
         
+        codes = self.read_dtc_codes()
         snapshot = OBDSnapshot(
             timestamp=datetime.now(),
-            dtc_codes=self.read_dtc_codes(),
+            dtc_codes=codes or [],
+            codes_read=codes is not None,
             is_mock=False
         )
         

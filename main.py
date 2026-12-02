@@ -32,8 +32,10 @@ import dtc_definitions
 import diagnostics
 import fixtures
 from knowledge import build_retrieval_block
+import recalls_api
 
 app = FastAPI(title="ClearDrive", version="0.7.0")
+app.include_router(recalls_api.router)
 
 # =============================================================================
 # SCRAPED-CONTENT FLAGS
@@ -135,6 +137,8 @@ class InterpretRequest(BaseModel):
     use_live_obd: Optional[bool] = False
     # Client-provided OBD data (from phone's Bluetooth connection)
     client_codes: Optional[List[str]] = None
+    # False when the phone could not read the codes, so an empty list is not "no codes".
+    client_codes_read: Optional[bool] = None
     client_rpm: Optional[int] = None
     client_speed: Optional[int] = None
     client_coolant_temp: Optional[int] = None
@@ -146,6 +150,14 @@ class InterpretRequest(BaseModel):
     client_mileage: Optional[int] = None
     client_engine_load_pct: Optional[float] = None
     client_intake_air_temp: Optional[float] = None
+    client_maf_rate_gs: Optional[float] = None
+    client_fuel_pressure_psi: Optional[float] = None
+    client_control_module_voltage: Optional[float] = None
+    # Every other standard reading the car reported. Kept with the snapshot; not in the prompt.
+    client_other_readings: Optional[List[dict]] = None
+    # True for replayed or demo readings sent through the client path, so they are
+    # never research-logged as an observation of a car.
+    client_is_simulated: Optional[bool] = None
     client_pending_codes: Optional[List[str]] = None
     client_permanent_codes: Optional[List[str]] = None
     client_fuel_trims: Optional[List[dict]] = None
@@ -172,6 +184,14 @@ class FollowUpRequest(BaseModel):
 class FeedbackRequest(BaseModel):
     scan_id: int
     rating: str
+
+
+def _safety_word(text: str) -> str:
+    """The label a model wrote, upper case. Anything that is not one is UNKNOWN, never SAFE."""
+    for label in ("STOP", "CAUTION", "UNKNOWN"):
+        if label in text:
+            return label
+    return "SAFE" if re.search(r"\bSAFE\b", text) else "UNKNOWN"
 
 
 def parse_guidance(response: str) -> dict:
@@ -275,7 +295,7 @@ def parse_guidance(response: str) -> dict:
             return
         if section == "safety_level":
             val = ' '.join(text).strip().upper()
-            sections[section] = "STOP" if "STOP" in val else "CAUTION" if "CAUTION" in val else "SAFE"
+            sections[section] = _safety_word(val)
         else:
             sections[section] = '\n'.join(text).strip()
 
@@ -296,12 +316,7 @@ def parse_guidance(response: str) -> dict:
     if current_section and current_text:
         if current_section == "safety_level":
             val = ' '.join(current_text).strip().upper()
-            if "STOP" in val:
-                sections[current_section] = "STOP"
-            elif "CAUTION" in val:
-                sections[current_section] = "CAUTION"
-            else:
-                sections[current_section] = "SAFE"
+            sections[current_section] = _safety_word(val)
         else:
             sections[current_section] = '\n'.join(current_text).strip()
     
@@ -1115,6 +1130,18 @@ async def get_trims(request: TrimRequest):
     return {"trims": trims}
 
 
+def _proxied_image_url(image_data: dict) -> str:
+    """/image-proxy URL for an image result, with the thumbnail as the blocked-CDN fallback."""
+    original_url = image_data.get("url", "")
+    if not original_url:
+        return ""
+    proxied_url = f"/image-proxy?url={urllib.parse.quote(original_url, safe='')}"
+    thumbnail_url = image_data.get("thumbnail", "")
+    if thumbnail_url:
+        proxied_url += f"&fallback={urllib.parse.quote(thumbnail_url, safe='')}"
+    return proxied_url
+
+
 @app.post("/vehicle-image")
 async def vehicle_image(request: ImageRequest):
     """Get a vehicle image from CarsXE API."""
@@ -1122,16 +1149,8 @@ async def vehicle_image(request: ImageRequest):
     image_data = await get_vehicle_image(request.year, request.make, request.model, request.trim or "", request.color)
     if image_data:
         # Return a proxied URL to avoid CORS issues
-        original_url = image_data.get("url", "")
         thumbnail_url = image_data.get("thumbnail", "")
-
-        if original_url:
-            proxied_url = f"/image-proxy?url={urllib.parse.quote(original_url, safe='')}"
-            # Always provide thumbnail as fallback in case main image is Cloudflare blocked
-            if thumbnail_url:
-                proxied_url += f"&fallback={urllib.parse.quote(thumbnail_url, safe='')}"
-        else:
-            proxied_url = ""
+        proxied_url = _proxied_image_url(image_data)
         return {
             "success": True,
             "url": proxied_url,
@@ -1362,6 +1381,7 @@ async def interpret(request: InterpretRequest):
         # the trims_at()/freeze_frame_for() helpers work on the live path too.
         snapshot = OBDSnapshot(
             dtc_codes=[DTCCode(code=c, description="") for c in request.client_codes],
+            codes_read=request.client_codes_read is not False,
             pending_codes=[DTCCode(code=c, description="", status="pending")
                            for c in (request.client_pending_codes or [])],
             permanent_codes=[DTCCode(code=c, description="", status="permanent")
@@ -1371,13 +1391,17 @@ async def interpret(request: InterpretRequest):
             coolant_temp_f=request.client_coolant_temp,
             engine_load_pct=request.client_engine_load_pct,
             intake_air_temp_f=request.client_intake_air_temp,
+            maf_rate_gs=request.client_maf_rate_gs,
+            other_readings=request.client_other_readings or [],
+            fuel_pressure_psi=request.client_fuel_pressure_psi,
+            control_module_voltage=request.client_control_module_voltage,
             fuel_trims=_models(request.client_fuel_trims, FuelTrim),
             freeze_frames=_models(request.client_freeze_frames, FreezeFrame),
             mode06=_models(request.client_mode06, Mode06Test),
             mileage=request.client_mileage,
             capability=(CapabilityProfile(**request.client_capability)
                         if request.client_capability else CapabilityProfile()),
-            is_mock=False,
+            is_mock=request.client_is_simulated is True,
         )
         obd_source = request.obd_source or "Bluetooth (iOS)"
     elif request.use_live_obd:
@@ -1400,8 +1424,9 @@ async def interpret(request: InterpretRequest):
             snapshot = reader.read_snapshot()
             obd_source = "Live OBD-II Data"
         else:
-            snapshot = get_mock_snapshot()
-            obd_source = "Demo Mode (OBD not connected)"
+            # A live request is never answered with invented data.
+            return {"error": "No OBD adapter is connected, so the vehicle could not be read.",
+                    "error_code": "no_adapter"}
     else:
         snapshot = get_mock_snapshot()
         obd_source = "Demo Mode"
@@ -1430,7 +1455,7 @@ async def interpret(request: InterpretRequest):
     engine_profile = build_engine_profile(vehicle_data)
     
     vehicle_str = format_vehicle_string(vehicle_data, include_engine=False) if vehicle_data else "Unknown Vehicle"
-    if trim:
+    if trim and not f" {vehicle_str}".lower().endswith(f" {trim}".lower()):
         vehicle_str_with_trim = f"{vehicle_str} {trim}"
     else:
         vehicle_str_with_trim = vehicle_str
@@ -1448,8 +1473,7 @@ async def interpret(request: InterpretRequest):
         image_data = await get_vehicle_image(year, make, model, trim, color=selected_color)
         if image_data and image_data.get("url"):
             # Return proxied URL to avoid CORS issues
-            original_url = image_data.get("url", "")
-            vehicle_image_url = f"/image-proxy?url={urllib.parse.quote(original_url, safe='')}"
+            vehicle_image_url = _proxied_image_url(image_data)
             print(f"[Interpret] Vehicle image URL: {vehicle_image_url[:60]}... (color={selected_color or 'none'})")
 
     # Initialize response - apply formatters to clean up raw API data
@@ -1485,7 +1509,13 @@ async def interpret(request: InterpretRequest):
         "transmission": format_transmission_string(raw_trans) if raw_trans else "",
         "supercharged": engine_profile.get("is_supercharged", False) or (vehicle_data.get("supercharged", False) if vehicle_data else False),
         "turbocharged": engine_profile.get("is_turbocharged", False) or (vehicle_data.get("turbocharged", False) if vehicle_data else False),
-        "hybrid": engine_profile.get("is_hybrid", False),
+        # Two facts, separately: what goes in the tank, and what drives the car.
+        # `fuel_type` above mixes them ("Hybrid") and stays for older clients.
+        "fuel": (vehicle_data or {}).get("fuel"),
+        "powertrain": (vehicle_data or {}).get("powertrain"),
+        # A mild hybrid cannot drive on electricity, so it does not get the badge.
+        "hybrid": (engine_profile.get("is_hybrid", False)
+                   and (vehicle_data or {}).get("powertrain") != "mild_hybrid"),
         "electric": engine_profile.get("is_electric", False),
         "performance_tier": engine_profile.get("performance_tier", "standard"),
         "mpg_city": vehicle_data.get("mpg_city", "") if vehicle_data else "",
@@ -1502,10 +1532,11 @@ async def interpret(request: InterpretRequest):
         "rpm": int(snapshot.rpm) if snapshot.rpm is not None else None,
         "speed": int(snapshot.speed_mph) if snapshot.speed_mph is not None else None,
         "coolant_temp": int(snapshot.coolant_temp_f) if snapshot.coolant_temp_f is not None else None,
-        "safety_level": "SAFE",
-        "safety_meaning": SAFETY_DEFINITIONS["SAFE"]["meaning"],
-        "safety_description": SAFETY_DEFINITIONS["SAFE"]["description"],
-        "safety_action": SAFETY_DEFINITIONS["SAFE"]["action"],
+        # Placeholder until apply_safety runs: nothing has been assessed yet.
+        "safety_level": "UNKNOWN",
+        "safety_meaning": SAFETY_DEFINITIONS["UNKNOWN"]["meaning"],
+        "safety_description": SAFETY_DEFINITIONS["UNKNOWN"]["description"],
+        "safety_action": SAFETY_DEFINITIONS["UNKNOWN"]["action"],
         "dont_panic": "",
         "likely_causes": "",
         "symptoms": "",
@@ -1538,12 +1569,22 @@ async def interpret(request: InterpretRequest):
     
     # No codes detected
     if not snapshot.dtc_codes:
-        response_data["dont_panic"] = "No trouble codes detected. Your vehicle appears to be running fine."
         # The verdict is computed on this path too. Without this a clean scan
         # returned the hardcoded SAFE default and no `safety` field — found by
         # the Brief 1c smoke runner, not by the unit suite.
-        apply_safety(response_data, diagnostics.compute_safety(
-            diagnostics.analyze(snapshot, vehicle_data), snapshot, vehicle_data))
+        safety = diagnostics.compute_safety(
+            diagnostics.analyze(snapshot, vehicle_data), snapshot, vehicle_data)
+        apply_safety(response_data, safety)
+        # "Running fine" is only true of an OK verdict. Any other verdict leads with
+        # its own reasons, ahead of whatever the model writes below.
+        warning = "" if safety.verdict == diagnostics.VERDICT_OK else " ".join(
+            r.statement for r in safety.reasons)
+        response_data["dont_panic"] = (
+            warning or "No trouble codes detected. Your vehicle appears to be running fine.")
+        # Codes that were never read: the prompt below states that none were found.
+        if not snapshot.codes_read:
+            response_data["scan_id"] = log_scan("", response_data["safety_level"], warning)
+            return response_data
 
         if vehicle_data:
             # The no-codes path retrieves too, otherwise its KNOWN ISSUES section
@@ -1638,6 +1679,9 @@ RULES:
 
                 if known_issues_lines:
                     response_data["known_issues"] = '\n'.join(known_issues_lines).strip()
+
+                if warning:
+                    response_data["dont_panic"] = f"{warning}\n\n{response_data['dont_panic']}"
 
             # --- Logging, mirroring the coded path -------------------------
             # Without this a clean scan left no server-side record at all,

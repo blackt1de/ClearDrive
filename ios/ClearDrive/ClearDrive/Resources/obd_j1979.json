@@ -1,0 +1,1383 @@
+{
+ "source": "SAE J1979 / ISO 15031-5 public service 01, 02 and 06 definitions",
+ "verified_by": "Claude Code (AI agent), 2026-11-30: 54 PID formulas and all 8 scalings matched python-OBD 0.7.3 numerically at six sample values each; no code or tables copied. PID A6 (odometer) is not in that library and is unchecked. Not checked by a human against the standard's text.",
+ "verified_at": "2026-11-30",
+ "pids": {
+  "04": {
+   "name": "engine_load_pct",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "05": {
+   "name": "coolant_c",
+   "bytes": 1,
+   "scale": 1,
+   "offset": -40
+  },
+  "06": {
+   "name": "stft_bank1",
+   "bytes": 1,
+   "scale": 0.78125,
+   "offset": -100
+  },
+  "07": {
+   "name": "ltft_bank1",
+   "bytes": 1,
+   "scale": 0.78125,
+   "offset": -100
+  },
+  "08": {
+   "name": "stft_bank2",
+   "bytes": 1,
+   "scale": 0.78125,
+   "offset": -100
+  },
+  "09": {
+   "name": "ltft_bank2",
+   "bytes": 1,
+   "scale": 0.78125,
+   "offset": -100
+  },
+  "0A": {
+   "name": "fuel_pressure_kpa",
+   "bytes": 1,
+   "scale": 3,
+   "offset": 0
+  },
+  "0C": {
+   "name": "rpm",
+   "bytes": 2,
+   "scale": 0.25,
+   "offset": 0
+  },
+  "0D": {
+   "name": "speed_kph",
+   "bytes": 1,
+   "scale": 1,
+   "offset": 0
+  },
+  "0F": {
+   "name": "intake_air_c",
+   "bytes": 1,
+   "scale": 1,
+   "offset": -40
+  },
+  "10": {
+   "name": "maf_rate_gs",
+   "bytes": 2,
+   "scale": 0.01,
+   "offset": 0
+  },
+  "42": {
+   "name": "control_module_voltage",
+   "bytes": 2,
+   "scale": 0.001,
+   "offset": 0
+  },
+  "A6": {
+   "name": "odometer_km",
+   "bytes": 4,
+   "scale": 0.1,
+   "offset": 0
+  },
+  "0B": {
+   "name": "Intake manifold pressure",
+   "units": "kPa",
+   "bytes": 1,
+   "scale": 1,
+   "offset": 0
+  },
+  "0E": {
+   "name": "Timing advance",
+   "units": "degrees",
+   "bytes": 1,
+   "scale": 0.5,
+   "offset": -64
+  },
+  "11": {
+   "name": "Throttle position",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "1F": {
+   "name": "Run time since start",
+   "units": "s",
+   "bytes": 2,
+   "scale": 1,
+   "offset": 0
+  },
+  "21": {
+   "name": "Distance with warning light on",
+   "units": "km",
+   "bytes": 2,
+   "scale": 1,
+   "offset": 0
+  },
+  "22": {
+   "name": "Fuel rail pressure (vacuum referenced)",
+   "units": "kPa",
+   "bytes": 2,
+   "scale": 0.079,
+   "offset": 0
+  },
+  "23": {
+   "name": "Fuel rail pressure",
+   "units": "kPa",
+   "bytes": 2,
+   "scale": 10,
+   "offset": 0
+  },
+  "2C": {
+   "name": "Commanded EGR",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "2D": {
+   "name": "EGR error",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.78125,
+   "offset": -100
+  },
+  "2E": {
+   "name": "Commanded evaporative purge",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "2F": {
+   "name": "Fuel level",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "30": {
+   "name": "Warm-ups since codes cleared",
+   "units": "count",
+   "bytes": 1,
+   "scale": 1,
+   "offset": 0
+  },
+  "31": {
+   "name": "Distance since codes cleared",
+   "units": "km",
+   "bytes": 2,
+   "scale": 1,
+   "offset": 0
+  },
+  "33": {
+   "name": "Barometric pressure",
+   "units": "kPa",
+   "bytes": 1,
+   "scale": 1,
+   "offset": 0
+  },
+  "3C": {
+   "name": "Catalyst temperature bank 1 sensor 1",
+   "units": "C",
+   "bytes": 2,
+   "scale": 0.1,
+   "offset": -40
+  },
+  "3D": {
+   "name": "Catalyst temperature bank 2 sensor 1",
+   "units": "C",
+   "bytes": 2,
+   "scale": 0.1,
+   "offset": -40
+  },
+  "3E": {
+   "name": "Catalyst temperature bank 1 sensor 2",
+   "units": "C",
+   "bytes": 2,
+   "scale": 0.1,
+   "offset": -40
+  },
+  "3F": {
+   "name": "Catalyst temperature bank 2 sensor 2",
+   "units": "C",
+   "bytes": 2,
+   "scale": 0.1,
+   "offset": -40
+  },
+  "43": {
+   "name": "Absolute load",
+   "units": "%",
+   "bytes": 2,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "44": {
+   "name": "Commanded air-fuel equivalence ratio",
+   "units": "ratio",
+   "bytes": 2,
+   "scale": 3.0517578125e-05,
+   "offset": 0
+  },
+  "45": {
+   "name": "Relative throttle position",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "46": {
+   "name": "Ambient air temperature",
+   "units": "C",
+   "bytes": 1,
+   "scale": 1,
+   "offset": -40
+  },
+  "47": {
+   "name": "Absolute throttle position B",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "49": {
+   "name": "Accelerator pedal position D",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "4A": {
+   "name": "Accelerator pedal position E",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "4C": {
+   "name": "Commanded throttle actuator",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "4D": {
+   "name": "Time run with warning light on",
+   "units": "min",
+   "bytes": 2,
+   "scale": 1,
+   "offset": 0
+  },
+  "4E": {
+   "name": "Time since codes cleared",
+   "units": "min",
+   "bytes": 2,
+   "scale": 1,
+   "offset": 0
+  },
+  "52": {
+   "name": "Ethanol fuel",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "59": {
+   "name": "Fuel rail absolute pressure",
+   "units": "kPa",
+   "bytes": 2,
+   "scale": 10,
+   "offset": 0
+  },
+  "5A": {
+   "name": "Relative accelerator pedal position",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "5B": {
+   "name": "Hybrid battery remaining",
+   "units": "%",
+   "bytes": 1,
+   "scale": 0.39215686274509803,
+   "offset": 0
+  },
+  "5C": {
+   "name": "Engine oil temperature",
+   "units": "C",
+   "bytes": 1,
+   "scale": 1,
+   "offset": -40
+  },
+  "5E": {
+   "name": "Engine fuel rate",
+   "units": "L/h",
+   "bytes": 2,
+   "scale": 0.05,
+   "offset": 0
+  },
+  "14": {
+   "name": "Oxygen sensor voltage, position 1",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "15": {
+   "name": "Oxygen sensor voltage, position 2",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "16": {
+   "name": "Oxygen sensor voltage, position 3",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "17": {
+   "name": "Oxygen sensor voltage, position 4",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "18": {
+   "name": "Oxygen sensor voltage, position 5",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "19": {
+   "name": "Oxygen sensor voltage, position 6",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "1A": {
+   "name": "Oxygen sensor voltage, position 7",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  },
+  "1B": {
+   "name": "Oxygen sensor voltage, position 8",
+   "units": "V",
+   "bytes": 1,
+   "scale": 0.005,
+   "offset": 0
+  }
+ },
+ "scaling": {
+  "01": {
+   "scale": 1,
+   "units": "counts"
+  },
+  "02": {
+   "scale": 0.1,
+   "units": "counts"
+  },
+  "03": {
+   "scale": 0.01,
+   "units": "counts"
+  },
+  "04": {
+   "scale": 0.001,
+   "units": "counts"
+  },
+  "05": {
+   "scale": 3.05e-05,
+   "units": "ratio"
+  },
+  "06": {
+   "scale": 0.000305,
+   "units": "ratio"
+  },
+  "0B": {
+   "scale": 0.001,
+   "units": "V"
+  },
+  "0C": {
+   "scale": 0.01,
+   "units": "V"
+  }
+ },
+ "monitors": {
+  "01": "O2 Sensor Monitor Bank 1 Sensor 1",
+  "02": "O2 Sensor Monitor Bank 1 Sensor 2",
+  "05": "O2 Sensor Monitor Bank 2 Sensor 1",
+  "06": "O2 Sensor Monitor Bank 2 Sensor 2",
+  "21": "Catalyst Monitor Bank 1",
+  "22": "Catalyst Monitor Bank 2",
+  "31": "EGR Monitor Bank 1",
+  "32": "EGR Monitor Bank 2",
+  "35": "VVT Monitor Bank 1",
+  "36": "VVT Monitor Bank 2",
+  "39": "EVAP Monitor (cap off, 0.150 inch)",
+  "3A": "EVAP Monitor (0.090 inch)",
+  "3B": "EVAP Monitor (0.040 inch)",
+  "3C": "EVAP Monitor (0.020 inch)",
+  "3D": "Purge Flow Monitor",
+  "81": "Fuel System Monitor Bank 1",
+  "82": "Fuel System Monitor Bank 2",
+  "A1": "Misfire Monitor General Data",
+  "A2": "Misfire Cylinder 1 Data",
+  "A3": "Misfire Cylinder 2 Data",
+  "A4": "Misfire Cylinder 3 Data",
+  "A5": "Misfire Cylinder 4 Data",
+  "A6": "Misfire Cylinder 5 Data",
+  "A7": "Misfire Cylinder 6 Data",
+  "A8": "Misfire Cylinder 7 Data",
+  "A9": "Misfire Cylinder 8 Data",
+  "AA": "Misfire Cylinder 9 Data",
+  "AB": "Misfire Cylinder 10 Data",
+  "AC": "Misfire Cylinder 11 Data",
+  "AD": "Misfire Cylinder 12 Data"
+ },
+ "readiness": {
+  "source": "SAE J1979 / ISO 15031-5 public service 01 definitions, PID 01 (since codes were cleared) and PID 41 (this drive cycle)",
+  "verified_by": "Claude Code (AI agent): every bit and 20,000 random replies matched python-OBD 0.7.3's PID 01 and 41 decoder numerically, spark and compression; no code or tables copied. Not checked: spark byte C bit 4 and compression bits 2 and 4, which are not listed here and not decoded; the compression bit inside PID 41 (the bit from PID 01 is used instead). Not checked by a human against the standard's text.",
+  "verified_at": "2026-11-30",
+  "layout": "Each place is [data byte, bit], counted from zero, bit 0 lowest.",
+  "lamp": [
+   0,
+   7
+  ],
+  "count_mask": 127,
+  "compression": [
+   1,
+   3
+  ],
+  "common": [
+   {
+    "key": "misfire",
+    "name": "Misfire",
+    "reported": [
+     1,
+     0
+    ],
+    "incomplete": [
+     1,
+     4
+    ]
+   },
+   {
+    "key": "fuel",
+    "name": "Fuel system",
+    "reported": [
+     1,
+     1
+    ],
+    "incomplete": [
+     1,
+     5
+    ]
+   },
+   {
+    "key": "components",
+    "name": "Components",
+    "reported": [
+     1,
+     2
+    ],
+    "incomplete": [
+     1,
+     6
+    ]
+   }
+  ],
+  "spark": [
+   {
+    "key": "catalyst",
+    "name": "Catalyst",
+    "reported": [
+     2,
+     0
+    ],
+    "incomplete": [
+     3,
+     0
+    ]
+   },
+   {
+    "key": "heated_catalyst",
+    "name": "Heated catalyst",
+    "reported": [
+     2,
+     1
+    ],
+    "incomplete": [
+     3,
+     1
+    ]
+   },
+   {
+    "key": "evap",
+    "name": "Evaporative system",
+    "reported": [
+     2,
+     2
+    ],
+    "incomplete": [
+     3,
+     2
+    ]
+   },
+   {
+    "key": "secondary_air",
+    "name": "Secondary air",
+    "reported": [
+     2,
+     3
+    ],
+    "incomplete": [
+     3,
+     3
+    ]
+   },
+   {
+    "key": "oxygen_sensor",
+    "name": "Oxygen sensor",
+    "reported": [
+     2,
+     5
+    ],
+    "incomplete": [
+     3,
+     5
+    ]
+   },
+   {
+    "key": "oxygen_sensor_heater",
+    "name": "Oxygen sensor heater",
+    "reported": [
+     2,
+     6
+    ],
+    "incomplete": [
+     3,
+     6
+    ]
+   },
+   {
+    "key": "egr_vvt",
+    "name": "EGR or variable valve timing",
+    "reported": [
+     2,
+     7
+    ],
+    "incomplete": [
+     3,
+     7
+    ]
+   }
+  ],
+  "compression_ignition": [
+   {
+    "key": "nmhc_catalyst",
+    "name": "NMHC catalyst",
+    "reported": [
+     2,
+     0
+    ],
+    "incomplete": [
+     3,
+     0
+    ]
+   },
+   {
+    "key": "nox_scr",
+    "name": "NOx or SCR aftertreatment",
+    "reported": [
+     2,
+     1
+    ],
+    "incomplete": [
+     3,
+     1
+    ]
+   },
+   {
+    "key": "boost",
+    "name": "Boost pressure",
+    "reported": [
+     2,
+     3
+    ],
+    "incomplete": [
+     3,
+     3
+    ]
+   },
+   {
+    "key": "exhaust_gas_sensor",
+    "name": "Exhaust gas sensor",
+    "reported": [
+     2,
+     5
+    ],
+    "incomplete": [
+     3,
+     5
+    ]
+   },
+   {
+    "key": "pm_filter",
+    "name": "Particulate filter",
+    "reported": [
+     2,
+     6
+    ],
+    "incomplete": [
+     3,
+     6
+    ]
+   },
+   {
+    "key": "egr_vvt",
+    "name": "EGR or variable valve timing",
+    "reported": [
+     2,
+     7
+    ],
+    "incomplete": [
+     3,
+     7
+    ]
+   }
+  ]
+ },
+ "live": {
+  "source": "Names, units and grouping written for this app. Number formulas are the ones in pids, or in extra_pids below.",
+  "verified_by": "Claude Code (AI agent): units read off the formulas above. Not checked by a human.",
+  "verified_at": "2026-11-30",
+  "groups": [
+   {
+    "name": "Engine",
+    "readings": [
+     {
+      "pid": "0C",
+      "name": "Engine speed",
+      "units": "rpm",
+      "places": 0,
+      "pace": "fast"
+     },
+     {
+      "pid": "0D",
+      "name": "Vehicle speed",
+      "units": "km/h",
+      "places": 0,
+      "pace": "fast"
+     },
+     {
+      "pid": "04",
+      "name": "Engine load",
+      "units": "%",
+      "places": 1,
+      "pace": "fast"
+     },
+     {
+      "pid": "05",
+      "name": "Coolant temperature",
+      "units": "C",
+      "places": 0,
+      "pace": "slow",
+      "short": "Coolant"
+     },
+     {
+      "pid": "0E",
+      "name": "Timing advance",
+      "units": "degrees",
+      "places": 1,
+      "pace": "fast"
+     },
+     {
+      "pid": "43",
+      "name": "Absolute load",
+      "units": "%",
+      "places": 1,
+      "pace": "steady"
+     },
+     {
+      "pid": "5C",
+      "name": "Engine oil temperature",
+      "units": "C",
+      "places": 0,
+      "pace": "slow",
+      "short": "Engine oil"
+     },
+     {
+      "pid": "5E",
+      "name": "Engine fuel rate",
+      "units": "L/h",
+      "places": 2,
+      "pace": "steady"
+     },
+     {
+      "pid": "42",
+      "name": "Control module voltage",
+      "units": "V",
+      "places": 1,
+      "pace": "steady",
+      "short": "Module voltage"
+     },
+     {
+      "pid": "1F",
+      "name": "Run time since start",
+      "units": "s",
+      "places": 0,
+      "pace": "slow",
+      "short": "Run time"
+     }
+    ]
+   },
+   {
+    "name": "Fuel",
+    "readings": [
+     {
+      "pid": "06",
+      "name": "Short-term fuel trim, bank 1",
+      "units": "%",
+      "places": 1,
+      "pace": "fast",
+      "short": "Short-term trim B1",
+      "signed": true
+     },
+     {
+      "pid": "07",
+      "name": "Long-term fuel trim, bank 1",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Long-term trim B1",
+      "signed": true
+     },
+     {
+      "pid": "08",
+      "name": "Short-term fuel trim, bank 2",
+      "units": "%",
+      "places": 1,
+      "pace": "fast",
+      "short": "Short-term trim B2",
+      "signed": true
+     },
+     {
+      "pid": "09",
+      "name": "Long-term fuel trim, bank 2",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Long-term trim B2",
+      "signed": true
+     },
+     {
+      "pid": "03",
+      "name": "Fuel system status",
+      "units": "",
+      "places": 0,
+      "pace": "steady",
+      "short": "Fuel system"
+     },
+     {
+      "pid": "44",
+      "name": "Commanded air-fuel equivalence ratio",
+      "units": "ratio",
+      "places": 3,
+      "pace": "steady",
+      "short": "Commanded ratio"
+     },
+     {
+      "pid": "0A",
+      "name": "Fuel pressure",
+      "units": "kPa",
+      "places": 0,
+      "pace": "steady"
+     },
+     {
+      "pid": "22",
+      "name": "Fuel rail pressure (vacuum referenced)",
+      "units": "kPa",
+      "places": 0,
+      "pace": "steady",
+      "short": "Rail pressure (vacuum)"
+     },
+     {
+      "pid": "23",
+      "name": "Fuel rail pressure",
+      "units": "kPa",
+      "places": 0,
+      "pace": "steady",
+      "short": "Rail pressure"
+     },
+     {
+      "pid": "59",
+      "name": "Fuel rail absolute pressure",
+      "units": "kPa",
+      "places": 0,
+      "pace": "steady",
+      "short": "Rail pressure (absolute)"
+     },
+     {
+      "pid": "2F",
+      "name": "Fuel level",
+      "units": "%",
+      "places": 1,
+      "pace": "slow"
+     },
+     {
+      "pid": "52",
+      "name": "Ethanol fuel",
+      "units": "%",
+      "places": 1,
+      "pace": "slow"
+     },
+     {
+      "pid": "2E",
+      "name": "Commanded evaporative purge",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Evaporative purge"
+     }
+    ]
+   },
+   {
+    "name": "Air and throttle",
+    "readings": [
+     {
+      "pid": "10",
+      "name": "Airflow",
+      "units": "g/s",
+      "places": 2,
+      "pace": "fast"
+     },
+     {
+      "pid": "0B",
+      "name": "Intake manifold pressure",
+      "units": "kPa",
+      "places": 0,
+      "pace": "fast",
+      "short": "Manifold pressure"
+     },
+     {
+      "pid": "0F",
+      "name": "Intake air temperature",
+      "units": "C",
+      "places": 0,
+      "pace": "slow",
+      "short": "Intake air"
+     },
+     {
+      "pid": "11",
+      "name": "Throttle position",
+      "units": "%",
+      "places": 1,
+      "pace": "fast",
+      "short": "Throttle"
+     },
+     {
+      "pid": "45",
+      "name": "Relative throttle position",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Relative throttle"
+     },
+     {
+      "pid": "47",
+      "name": "Absolute throttle position B",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Throttle B"
+     },
+     {
+      "pid": "4C",
+      "name": "Commanded throttle actuator",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Throttle actuator"
+     },
+     {
+      "pid": "49",
+      "name": "Accelerator pedal position D",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Pedal D"
+     },
+     {
+      "pid": "4A",
+      "name": "Accelerator pedal position E",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Pedal E"
+     },
+     {
+      "pid": "5A",
+      "name": "Relative accelerator pedal position",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "short": "Relative pedal"
+     },
+     {
+      "pid": "2C",
+      "name": "Commanded EGR",
+      "units": "%",
+      "places": 1,
+      "pace": "steady"
+     },
+     {
+      "pid": "2D",
+      "name": "EGR error",
+      "units": "%",
+      "places": 1,
+      "pace": "steady",
+      "signed": true
+     },
+     {
+      "pid": "33",
+      "name": "Barometric pressure",
+      "units": "kPa",
+      "places": 0,
+      "pace": "slow",
+      "short": "Barometer"
+     },
+     {
+      "pid": "46",
+      "name": "Ambient air temperature",
+      "units": "C",
+      "places": 0,
+      "pace": "slow",
+      "short": "Outside air"
+     }
+    ]
+   },
+   {
+    "name": "Oxygen sensors and catalyst",
+    "readings": [
+     {
+      "pid": "14",
+      "name": "Oxygen sensor voltage, position 1",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 1"
+     },
+     {
+      "pid": "15",
+      "name": "Oxygen sensor voltage, position 2",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 2"
+     },
+     {
+      "pid": "16",
+      "name": "Oxygen sensor voltage, position 3",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 3"
+     },
+     {
+      "pid": "17",
+      "name": "Oxygen sensor voltage, position 4",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 4"
+     },
+     {
+      "pid": "18",
+      "name": "Oxygen sensor voltage, position 5",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 5"
+     },
+     {
+      "pid": "19",
+      "name": "Oxygen sensor voltage, position 6",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 6"
+     },
+     {
+      "pid": "1A",
+      "name": "Oxygen sensor voltage, position 7",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 7"
+     },
+     {
+      "pid": "1B",
+      "name": "Oxygen sensor voltage, position 8",
+      "units": "V",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 sensor 8"
+     },
+     {
+      "pid": "24",
+      "name": "Oxygen sensor 1 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 1"
+     },
+     {
+      "pid": "25",
+      "name": "Oxygen sensor 2 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 2"
+     },
+     {
+      "pid": "26",
+      "name": "Oxygen sensor 3 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 3"
+     },
+     {
+      "pid": "27",
+      "name": "Oxygen sensor 4 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 4"
+     },
+     {
+      "pid": "28",
+      "name": "Oxygen sensor 5 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 5"
+     },
+     {
+      "pid": "29",
+      "name": "Oxygen sensor 6 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 6"
+     },
+     {
+      "pid": "2A",
+      "name": "Oxygen sensor 7 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 7"
+     },
+     {
+      "pid": "2B",
+      "name": "Oxygen sensor 8 equivalence ratio (voltage type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 8"
+     },
+     {
+      "pid": "34",
+      "name": "Oxygen sensor 1 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 1"
+     },
+     {
+      "pid": "35",
+      "name": "Oxygen sensor 2 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 2"
+     },
+     {
+      "pid": "36",
+      "name": "Oxygen sensor 3 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 3"
+     },
+     {
+      "pid": "37",
+      "name": "Oxygen sensor 4 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 4"
+     },
+     {
+      "pid": "38",
+      "name": "Oxygen sensor 5 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 5"
+     },
+     {
+      "pid": "39",
+      "name": "Oxygen sensor 6 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 6"
+     },
+     {
+      "pid": "3A",
+      "name": "Oxygen sensor 7 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 7"
+     },
+     {
+      "pid": "3B",
+      "name": "Oxygen sensor 8 equivalence ratio (current type)",
+      "units": "ratio",
+      "places": 3,
+      "pace": "fast",
+      "short": "O2 ratio 8"
+     },
+     {
+      "pid": "3C",
+      "name": "Catalyst temperature, bank 1 sensor 1",
+      "units": "C",
+      "places": 0,
+      "pace": "steady",
+      "short": "Catalyst B1 S1"
+     },
+     {
+      "pid": "3D",
+      "name": "Catalyst temperature, bank 2 sensor 1",
+      "units": "C",
+      "places": 0,
+      "pace": "steady",
+      "short": "Catalyst B2 S1"
+     },
+     {
+      "pid": "3E",
+      "name": "Catalyst temperature, bank 1 sensor 2",
+      "units": "C",
+      "places": 0,
+      "pace": "steady",
+      "short": "Catalyst B1 S2"
+     },
+     {
+      "pid": "3F",
+      "name": "Catalyst temperature, bank 2 sensor 2",
+      "units": "C",
+      "places": 0,
+      "pace": "steady",
+      "short": "Catalyst B2 S2"
+     }
+    ]
+   },
+   {
+    "name": "Vehicle",
+    "readings": [
+     {
+      "pid": "A6",
+      "name": "Odometer",
+      "units": "km",
+      "places": 1,
+      "pace": "slow"
+     },
+     {
+      "pid": "5B",
+      "name": "Hybrid battery remaining",
+      "units": "%",
+      "places": 1,
+      "pace": "slow",
+      "short": "Hybrid battery"
+     },
+     {
+      "pid": "1C",
+      "name": "Emissions standard",
+      "units": "",
+      "places": 0,
+      "pace": "slow"
+     },
+     {
+      "pid": "21",
+      "name": "Distance with warning light on",
+      "units": "km",
+      "places": 0,
+      "pace": "slow",
+      "short": "Distance, light on"
+     },
+     {
+      "pid": "4D",
+      "name": "Time with warning light on",
+      "units": "min",
+      "places": 0,
+      "pace": "slow",
+      "short": "Time, light on"
+     },
+     {
+      "pid": "31",
+      "name": "Distance since codes cleared",
+      "units": "km",
+      "places": 0,
+      "pace": "slow",
+      "short": "Distance since clear"
+     },
+     {
+      "pid": "4E",
+      "name": "Time since codes cleared",
+      "units": "min",
+      "places": 0,
+      "pace": "slow",
+      "short": "Time since clear"
+     },
+     {
+      "pid": "30",
+      "name": "Warm-ups since codes cleared",
+      "units": "count",
+      "places": 0,
+      "pace": "slow",
+      "short": "Warm-ups since clear"
+     }
+    ]
+   }
+  ]
+ },
+ "extra_pids": {
+  "source": "SAE J1979 / ISO 15031-5 public service 01 definitions",
+  "verified_by": "Claude Code (AI agent): formula equals PID 44's, which was checked; python-OBD 0.7.3 does not decode this ratio, so the 16 entries themselves are unchecked. The sensor voltage or current in the last two bytes is not decoded.",
+  "verified_at": "2026-11-30",
+  "pids": {
+   "24": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "34": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "25": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "35": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "26": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "36": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "27": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "37": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "28": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "38": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "29": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "39": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "2A": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "3A": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "2B": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   },
+   "3B": {
+    "bytes": 2,
+    "scale": 3.0517578125e-05,
+    "offset": 0
+   }
+  }
+ },
+ "states": {
+  "source": "SAE J1979 / ISO 15031-5 public service 01 definitions, PID 03 and PID 1C",
+  "verified_by": "Claude Code (AI agent): which bit or number goes with which meaning compared with python-OBD 0.7.3; wording is this app's. PID 1C values above 13 are not listed and are shown as raw. Not checked by a human against the standard's text.",
+  "verified_at": "2026-11-30",
+  "bits": {
+   "03": {
+    "0": "Open loop, engine cold",
+    "1": "Closed loop",
+    "2": "Open loop, load or fuel cut",
+    "3": "Open loop, system fault",
+    "4": "Closed loop, sensor fault"
+   }
+  },
+  "numbers": {
+   "1C": {
+    "1": "OBD-II (CARB)",
+    "2": "OBD (EPA)",
+    "3": "OBD and OBD-II",
+    "4": "OBD-I",
+    "5": "Not OBD compliant",
+    "6": "EOBD",
+    "7": "EOBD and OBD-II",
+    "8": "EOBD and OBD",
+    "9": "EOBD, OBD and OBD-II",
+    "10": "JOBD",
+    "11": "JOBD and OBD-II",
+    "12": "JOBD and EOBD",
+    "13": "JOBD, EOBD and OBD-II"
+   }
+  }
+ }
+}

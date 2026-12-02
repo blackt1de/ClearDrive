@@ -1,0 +1,83 @@
+{
+  "source": "Written by hand for ClearDrive. Every value is made up and measured on nothing. The one code description is copied from this repository's vehicle_data.py, and the evidence and checks follow rule_evap in diagnostics.py.",
+  "verified_by": "Claude Code (AI agent): checked only that the vehicle is invented, that nothing here is a recall, bulletin, price or known issue, and that the code description matches vehicle_data.py, whose copy of SAE J2012 is itself unverified. Not checked by a human.",
+  "verified_at": "2026-11-30",
+  "synthetic": true,
+  "result": {
+    "id": "5A3B1E00-0000-4000-8000-5A3B1ECA0001",
+    "vehicle": { "id": "5A3B1E00-0000-4000-8000-5A3B1ECA0002", "year": "", "make": "", "model": "Sample sedan", "isSample": true },
+    "timestamp": "2026-01-01T12:00:00Z",
+    "safetyRating": "caution",
+    "safetyMeaning": "Sample: drive normally and have it looked at",
+    "codes": [{ "code": "P0456", "description": "Evaporative Emission Control System Leak Detected (Very Small Leak)" }],
+    "codeDefinitions": [
+      { "code": "P0456", "description": "Evaporative Emission Control System Leak Detected (Very Small Leak)", "tier": "standardized_unverified", "source": "ClearDrive's own copy of the SAE J2012 wording", "caveat": "Our copy has not been checked against the standard's own text." }
+    ],
+    "dontPanic": "This is a sample. The made-up car stored one code, P0456, for a very small leak in the system that captures fuel vapor.",
+    "likelyCauses": "1. A fuel cap that is loose, or whose seal is worn\n2. A very small leak elsewhere in the same system",
+    "symptoms": "- The check engine light is on\n- The sample car drives as usual",
+    "ifIgnored": "The light stays on, so it can no longer tell you about something new.",
+    "quickChecks": "- Remove and refit the fuel cap firmly, then drive a few days and rescan\n- Inspect the fuel cap seal for cracks or hardening",
+    "diyFix": "Both checks on this report are done by hand, with no tools.",
+    "urgency": "Sample: have it looked at when it suits you.",
+    "repairCost": "Unavailable in the sample",
+    "serviceRecommendations": "Unavailable in the sample",
+    "knownIssues": "Unavailable in the sample",
+    "ownerReports": "Unavailable in the sample",
+    "obdSource": "Sample car",
+    "dataSources": ["Made-up sample data"],
+    "rpm": 760,
+    "speed": 0,
+    "coolantTemp": 190,
+    "differential": [
+      {
+        "rule": "evap_leak_class",
+        "conclusion": "This is an evaporative emissions leak classified as very small. It does not affect how the sample car drives, and it will keep the light on.",
+        "confidence": "high",
+        "basis": "structural",
+        "evidence": [{ "pointer": "dtc_codes", "restatement": "evaporative code present: P0456" }],
+        "next_checks": ["Remove and refit the fuel cap firmly, then drive a few days and rescan", "Inspect the fuel cap seal for cracks or hardening"]
+      }
+    ],
+    "recommendedChecks": ["Remove and refit the fuel cap firmly, then drive a few days and rescan", "Inspect the fuel cap seal for cracks or hardening"],
+    "codeStatus": [{ "rule": "code_status_pending", "conclusion": "The sample car has no pending codes." }],
+    "notAssessed": [{ "rule": "fuel_trim", "reason": "The sample car did not report its fuel trims, so the fuel mixture could not be checked.", "missing": ["short-term trim", "long-term trim"] }],
+    "capabilityLimitations": ["The sample car did not report its permanent codes."],
+    "isSynthetic": true
+  },
+  "advanced": {
+    "readings": [
+      { "name": "Engine speed", "value": 760, "unit": "rpm" },
+      { "name": "Vehicle speed", "value": 0, "unit": "mph" },
+      { "name": "Coolant", "value": 190, "unit": "F" },
+      { "name": "Engine load", "value": 18.4, "unit": "%" },
+      { "name": "Intake air", "value": 91, "unit": "F" },
+      { "name": "Module voltage", "value": 14.1, "unit": "V" },
+      { "name": "Short-term fuel trim, bank 1", "value": null, "unit": "%" },
+      { "name": "Long-term fuel trim, bank 1", "value": null, "unit": "%" }
+    ],
+    "stored": ["P0456"],
+    "pending": [],
+    "permanent": null,
+    "readiness": [
+      { "name": "Misfire", "state": "Ready" },
+      { "name": "Fuel system", "state": "Ready" },
+      { "name": "Catalyst", "state": "Ready" },
+      { "name": "Evaporative system", "state": "Not ready" },
+      { "name": "Oxygen sensors", "state": null }
+    ],
+    "tests": [
+      { "name": "Catalyst, bank 1", "measured": 0.31, "limit": 0.75, "unit": "", "passed": true },
+      { "name": "Evaporative system, 0.020 inch", "measured": 1.4, "limit": 1.0, "unit": "", "passed": false },
+      { "name": "Oxygen sensor, bank 1 sensor 1", "measured": null, "limit": null, "unit": "V", "passed": null }
+    ],
+    "freeze": [
+      { "name": "Code", "text": "P0456" },
+      { "name": "Engine speed", "value": 1640, "unit": "rpm" },
+      { "name": "Vehicle speed", "value": 34, "unit": "mph" },
+      { "name": "Coolant", "value": 188, "unit": "F" },
+      { "name": "Fuel level", "value": null, "unit": "%" }
+    ],
+    "raw": null
+  }
+}

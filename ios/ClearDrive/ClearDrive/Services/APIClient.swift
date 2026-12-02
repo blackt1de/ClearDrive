@@ -27,8 +27,12 @@ class APIClient: ObservableObject {
     }
 
     init() {
-        self.baseURL = UserDefaults.standard.string(forKey: "serverURL") ?? "https://api.cleardriveapp.com"
+        self.baseURL = ServerAddress.current()
+        #if DEBUG
         self.isDemoMode = UserDefaults.standard.bool(forKey: "demoMode")
+        #else
+        self.isDemoMode = false
+        #endif
     }
 
     // MARK: - Health Check
@@ -125,11 +129,6 @@ class APIClient: ObservableObject {
 
         let (data, _) = try await URLSession.shared.data(for: request)
 
-        // Log raw response for debugging
-        if let jsonString = String(data: data, encoding: .utf8) {
-            print("[APIClient] VIN decode response: \(jsonString.prefix(500))")
-        }
-
         let response = try JSONDecoder().decode(VINResponse.self, from: data)
 
         // Check if decode was successful
@@ -185,12 +184,6 @@ class APIClient: ObservableObject {
 
         let (data, _) = try await URLSession.shared.data(for: request)
 
-        // Log raw JSON for debugging
-        if let jsonString = String(data: data, encoding: .utf8) {
-            print("[APIClient] Raw JSON response (first 2000 chars):")
-            print(String(jsonString.prefix(2000)))
-        }
-
         // Try to decode as wrapped response first, then as direct array
         do {
             let response = try JSONDecoder().decode(TrimsResponse.self, from: data)
@@ -215,7 +208,6 @@ class APIClient: ObservableObject {
             } catch let arrayError {
                 print("[APIClient] Failed to decode trims: \(error)")
                 print("[APIClient] Also failed as array: \(arrayError)")
-                print("[APIClient] Raw response: \(String(data: data, encoding: .utf8) ?? "unable to read")")
                 throw error
             }
         }
@@ -258,6 +250,7 @@ class APIClient: ObservableObject {
 
     // MARK: - AI Diagnosis
 
+    #if DEBUG
     // MARK: - Development scenarios
     //
     // Deterministic synthetic scans served by the backend. Lets the UI be built
@@ -295,6 +288,7 @@ class APIClient: ObservableObject {
         request.httpBody = try JSONSerialization.data(withJSONObject: ["scenario": name])
 
         let (data, _) = try await URLSession.shared.data(for: request)
+        if let refusal = APIError.refusal(in: data) { throw refusal }
         let response = try JSONDecoder().decode(InterpretResponse.self, from: data)
 
         let parts = response.vehicle.split(separator: " ").map(String.init)
@@ -315,6 +309,7 @@ class APIClient: ObservableObject {
             timestamp: Date()
         )
         result.dontPanic = response.dontPanic
+        result.safetyMeaning = response.safetyMeaning
         result.likelyCauses = response.likelyCauses
         result.symptoms = response.symptoms
         result.ifIgnored = response.ifIgnored
@@ -343,6 +338,7 @@ class APIClient: ObservableObject {
         result.isSynthetic = response.isSynthetic ?? true
         return result
     }
+    #endif
 
     /// Interpret OBD data read locally from phone's Bluetooth connection
     /// Sends raw codes and live data to server for AI analysis
@@ -353,6 +349,7 @@ class APIClient: ObservableObject {
         rpm: Int?,
         speed: Int?,
         coolantTemp: Int?,
+        readings: CarReadings? = nil,
         color: String? = nil,
         transmission: String? = nil
     ) async throws -> ScanResult {
@@ -385,6 +382,7 @@ class APIClient: ObservableObject {
             "client_coolant_temp": coolantTemp as Any,
             "obd_source": "Bluetooth (iOS)"
         ]
+        if let readings { body.merge(readings.requestFields()) { current, _ in current } }
         if let color = color {
             body["color"] = color
         }
@@ -396,6 +394,7 @@ class APIClient: ObservableObject {
         print("[APIClient] Sending client OBD data: \(codes.count) codes, rpm=\(rpm ?? -1)")
 
         let (data, _) = try await URLSession.shared.data(for: request)
+        if let refusal = APIError.refusal(in: data) { throw refusal }
         let response = try JSONDecoder().decode(InterpretResponse.self, from: data)
 
         // Get the image URL (may be nil)
@@ -416,6 +415,7 @@ class APIClient: ObservableObject {
 
         // Populate all diagnostic sections
         result.dontPanic = response.dontPanic
+        result.safetyMeaning = response.safetyMeaning
         result.likelyCauses = response.likelyCauses
         result.symptoms = response.symptoms
         result.ifIgnored = response.ifIgnored
@@ -511,6 +511,7 @@ class APIClient: ObservableObject {
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
 
         let (data, _) = try await URLSession.shared.data(for: request)
+        if let refusal = APIError.refusal(in: data) { throw refusal }
         let response = try JSONDecoder().decode(InterpretResponse.self, from: data)
 
         // Get the image URL (may be nil)
@@ -531,6 +532,7 @@ class APIClient: ObservableObject {
 
         // Populate all diagnostic sections
         result.dontPanic = response.dontPanic
+        result.safetyMeaning = response.safetyMeaning
         result.likelyCauses = response.likelyCauses
         result.symptoms = response.symptoms
         result.ifIgnored = response.ifIgnored
@@ -674,6 +676,16 @@ enum APIError: LocalizedError {
     case vinDecodeFailed
     case connectionFailed
     case invalidResponse
+    /// The server was asked to read a car and has no adapter.
+    case noAdapter
+
+    /// The server's refusal, when its answer is one. An answer that is one is never a result.
+    static func refusal(in data: Data) -> APIError? {
+        struct Refusal: Decodable {
+            let error_code: String?
+        }
+        return (try? JSONDecoder().decode(Refusal.self, from: data))?.error_code == "no_adapter" ? .noAdapter : nil
+    }
 
     var errorDescription: String? {
         switch self {
@@ -681,6 +693,7 @@ enum APIError: LocalizedError {
         case .vinDecodeFailed: return "Could not decode VIN - vehicle data not available"
         case .connectionFailed: return "Could not connect to server"
         case .invalidResponse: return "Invalid response from server"
+        case .noAdapter: return "No adapter connected"
         }
     }
 }

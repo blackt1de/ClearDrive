@@ -17,7 +17,9 @@ This module therefore never guesses. It returns one of three tiers:
     standardized_unverified  our J2012 copy has a description for a code in a
                              standardized range. Content is very likely right,
                              but our copy is not verified against the standard
-                             document — see the caveat below.
+                             document — see the caveat below. A code our copy
+                             lacks may instead be defined, with its sources, in
+                             data/safety_codes.json.
     oem_verified             definition sourced from that manufacturer's own
                              service information, carrying source/verified_by/
                              verified_at. No entries yet.
@@ -39,6 +41,8 @@ CAVEAT ON ml/data/sae_j2012.json
 import json
 from pathlib import Path
 from typing import Optional
+
+from sourced_codes import SAFETY_CODES
 
 J2012_FILE = Path(__file__).parent / "ml" / "data" / "sae_j2012.json"
 
@@ -168,6 +172,19 @@ def resolve(code: str) -> dict:
             ),
         }
 
+    sourced = SAFETY_CODES.get(c)
+    if sourced:
+        return {
+            "code": c,
+            "description": sourced["definition"],
+            "tier": TIER_STANDARDIZED,
+            "source": "data/safety_codes.json: " + "; ".join(x["title"] for x in sourced["source"]),
+            "system": struct["system"],
+            "subsystem": struct["subsystem"],
+            "caveat": "Standardized code definition, taken from the cited documents. "
+                      "Not checked against the SAE J2012 document.",
+        }
+
     bits = [f"Standardized {struct['system']} code"]
     if struct["subsystem"]:
         bits.append(f"in the {struct['subsystem']} group")
@@ -197,3 +214,13 @@ def format_for_prompt(resolved: list) -> str:
         if r.get("caveat"):
             lines.append(f"    note: {r['caveat']}")
     return "\n".join(lines)
+
+
+def has_known_meaning(code: str) -> bool:
+    """False for a standardized code this module has no definition for.
+
+    Manufacturer-specific codes are not covered here: that their meaning is the
+    manufacturer's is already reported, and their verdict is a separate ruling
+    (test_diagnostics.py, EXPECTED_VERDICTS).
+    """
+    return is_manufacturer_specific(code) or resolve(code)["tier"] != TIER_STRUCTURAL

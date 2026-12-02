@@ -1,0 +1,12 @@
+{
+  "source": "Rendered for ClearDrive with its own path tracer (notes: overnight/r1/lux-core/render/src). Each file holds six light plates as grey: top half R, G, B = key left, key centre, key right; bottom half = wall left, wall right, ambient. Linear light = value squared times scale.",
+  "verified_by": "Claude Code, against A-night stills rebuilt from the plates",
+  "verified_at": "2026-12-01",
+  "size_points": [640, 874],
+  "texels_per_point": 0.5,
+  "tire_line": 433,
+  "plates": {
+    "lux-room": [0.1719692, 0.19241756, 0.15864405, 0.12371704, 0.110227495, 0.028879995],
+    "lux-empty": [0.17197357, 0.19241716, 0.1586483, 0.123711646, 0.1102196, 0.028978474]
+  }
+}

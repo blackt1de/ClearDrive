@@ -2,6 +2,131 @@
 
 Append-only. Most recent first. Each entry is a settled commitment — don't relitigate without escalating. For session-by-session strategic reviews, see `notes/council/decisions/`.
 
+## [DECIDED] iOS look: Night Studio at Medium strength — 2026-12-01
+
+Owner chose Night Studio (09:28), asked for restraint (09:32) and picked Medium from three
+simulator captures (10:25). Supersedes the look parts of "iOS results screen: quiet page, tick
+scale over the car" (flat wall, hairline ticks); its layout, wording and rules stand.
+
+1. **One room.** Rendered light plates (`Resources/Lux`, with `source`, `verified_by`,
+   `verified_at` in `lux-plates.json`) summed by weights; strength is the constant
+   `LuxStrength.value` 0.62, no setting. Wall light is neutral for every verdict.
+2. **Pictures, not live shaders, where the light only changes now and then.** Core Animation fades
+   them, so nothing is drawn while anything moves. The car's photo is relit once on load; its
+   outline, size and place are its own.
+3. **The verdict is never by color alone**: one lit zone, the zone's name in bold and a needle.
+   With not enough data, no scan or no car there is no needle.
+4. **The scan screen has no idle loop.** The light goes over the car only with what is done.
+
+## [DECIDED] Broadcast Mode 04 sender deleted; service intervals are the owner's; unreadable data is set aside — 2026-12-01
+
+Overnight lead rulings on Fable's review of the joined app; the project owner has not reviewed them yet.
+
+1. **`OBDManager.clearDTCs()` is deleted.** Supersedes earlier notes (and `.claude/rules/obd-safety.md`,
+   not edited) that say it exists and must not be called. A test fails if a broadcast sender returns.
+   Engine-only clearing is unchanged: refused and off until tested on a car.
+2. **No service is due without an interval its owner set for that car.** The old 5,000 / 7,500 /
+   30,000 / 15,000 mi and 6 month figures have no source, so they are only a suggestion the owner
+   can tap, labeled a common shop interval and not their car's.
+3. **Saved data that cannot be read is kept byte for byte under a dated name**, never deleted or
+   saved over; readable records are salvaged one by one and the person is told.
+
+## [DECIDED] Whole app joined: sample car, sign-in, recalls, History compare — 2026-12-01
+
+Rulings from the lead's plan (PLAN rulings a to d) as built when the branches were joined.
+
+1. **A Sample car ships in release.** Amends "Demo Mode and Test Scenarios DEBUG only", which
+   still holds for those two. The sample is one bundled file (`sample_car.json`, with source,
+   verified_by, verified_at) of a car nobody makes. It says Sample on every screen, makes no
+   network call, is never saved to the garage or history, never compared, backed up or
+   reminded of, and states no recall, bulletin, price or known issue. `VehicleStore` refuses it.
+2. **Sign in with Apple is optional and off.** It stays in scope because the owner asked for it,
+   is built and tested with fakes, and shows no button until the owner sets it up. Everything
+   works without it. `accounts_api.py` is in the tree with its tests and is not in `main.py`.
+3. **`GET /recalls` is additive.** Make, model and year only, never a VIN. `ok` means NHTSA
+   answered with a list; anything else is `unavailable` with no list. NHTSA's HTTP 400 with an
+   empty list (seen live 2026-11-30 for an unknown name and for the 2025 Audi A4) is
+   `unavailable` with reason `none_under_this_name`, shown as "NHTSA lists none under this
+   name. Check your VIN." Recalls are per model year and are not in any prompt. No existing
+   endpoint, prompt or section changes; `/interpret` does not use it.
+4. **History compare.** Two scans are compared only when they are of one car (VIN when both have
+   one, else year, make, model and trim), read the same way, and both real or both test data.
+   Anything else, and the sample, is refused in words. A code the later scan lacks is "not found
+   this time", never fixed; a scan that could not look says nothing about a code; a missing
+   reading is Unavailable; nothing is concluded from a difference.
+5. **Codes that could not be read stop a scan.** The app shows "The trouble codes couldn't be
+   read" and sends nothing. "None reported" is shown only when stored and pending were both read.
+6. **Bluetooth is asked for only after a screen says why.** `CBCentralManager` is made when an
+   adapter is first looked for. No command or its order changed.
+7. **Service intervals** are named as common shop intervals everywhere, with "check your manual".
+   Reminders are off until turned on, so the phone's permission is asked for then.
+
+8. **Backup files are locked with a passphrase by default**: PBKDF2-HMAC-SHA256 (600,000 rounds,
+   CommonCrypto) and AES-256-GCM. Unlocked is a choice, and the page then says the file holds the
+   VIN in readable form. The logbook, ownership, "Not mine" answers, whether reminders are on and
+   stored Advanced traffic are in a backup and in Delete everything; recall lists, report files
+   and sample state are only deleted.
+
+## [DECIDED] iOS results screen: quiet page, tick scale over the car, rows to pages — 2026-11-30
+
+Built from the owner-approved mockups; replaces the earlier full-bleed pine results
+presentation. Display only: no API request, prompt or parser change, and the 12 sections
+are read as before.
+
+- Server text is shown as sent. Previews may cut off with the full text one tap away.
+- "Since your last scan" and "What was checked" are counts of stored codes and readings in
+  fixed wording. A test scenario is never compared with a real scan, nor scans with
+  different OBD sources. Missing is "Unavailable".
+- Photo order: the owner's, then an acceptable remote photo, then the maker's mark, model
+  and year. A car is never drawn. Marks are from Simple Icons 16.39.0 behind one flag
+  (`Brand.isEnabled`); Settings > About carries the no-affiliation line.
+- First screen: at most four rows, each with its answer, the last one "Ask a question";
+  every other part is on one page, "More from this scan". Short parts (cost, "If you ignore
+  it", codes, symptoms, readings) open under their row with the car still on screen; the
+  evidence and the rest are pages. A row with nothing to count ("0 of 4 readings") is not
+  shown as a row; its page says so in words.
+- A photo is shown only for the scan it was looked up for: cars match by VIN when both have
+  one, else year, make, model and trim; a photo that loads after the screen has moved to
+  another scan is dropped (`PhotoTurn`).
+- DEBUG fixtures are each written for their own vehicle and all marked synthetic
+  (`ResultFixtures`); a unit test fails if a fixture names another make, model or engine.
+  Earlier captures that showed an Audi over Silverado text came from mixed fixtures, not
+  from the app's data path.
+
+## [DECIDED] Advanced pages read only; clearing codes stays off — 2026-11-30
+
+- The Advanced pages (`Views/Advanced`) send Modes 01, 02, 03, 06, 07, 09, 0A and `ATDPN` only, checked
+  against `PermittedRequest` for every command, one at a time through the existing command lock. No new
+  bytes. Mode 01 polling asks only for what the car's own supported list names, and only while the Live
+  page is in front.
+- Readiness comes from Mode 01 PIDs 01 and 41 with the bit layout in `obd_j1979.json` (source, verified_by,
+  verified_at), cross-checked numerically against python-OBD 0.7.3. Not checked on a car.
+- A scan's traffic (last reply per command, VIN replies left out) is kept on the phone beside the scan, so
+  its Advanced pages can be opened later. It is not sent anywhere and is not in `scans` or `research_scans`.
+- Clearing codes: `ClearCodes.isEnabled = false`, no entry point, and the only sender in the app refuses.
+  Turning it on needs an engine-ECU-only path tested on a car; the existing broadcast `clearDTCs()` must
+  not be used for it.
+
+## [DECIDED] Safety codes, live-prompt fixes, no-adapter error, engine-only clearing — 2026-11-30
+Context: rulings given in the project chat by Austin (as identified there), answering four
+specific questions. Extends, does not reverse, the 2026-08-21 verdict decision.
+
+1. **P0524 and P0217 force STOP** from sourced definitions in `data/safety_codes.json`. Austin
+   stated having read the cited sources. Unassessed codes are never SAFE: B/C/U codes,
+   undefined standardized codes, a crashed rule and an unread code store give UNKNOWN.
+2. **Two live-prompt fixes.** A trim already at the end of the vehicle string is not appended
+   again. "Automated manual" is shown as "Automated Manual", not "Manual", and is not called
+   dual-clutch, because the raw value does not say so. The cached trims version is bumped.
+   Training pairs built from a vehicle with either fault would build differently today.
+3. **A live request with no adapter returns an error** (`error_code: no_adapter`), never a
+   random demo scan. Demo scans still exist when asked for, and are labeled.
+4. **Clearing codes (Mode 04) is allowed to the engine ECU only**, with warnings, and stays
+   switched off until it has been tested on a car. The existing `clearDTCs()` broadcasts and
+   is not to be used for it. The engine address comes from a versioned file with a source.
+
+Evidence: 102 coded, 30 codeless and 14 fixture prompts and verdicts compared with the original
+code by `prompts.py` in the working notes; see the pull request for the counts.
+
 ## [DECIDED] Fine-tune v1 checkpoint and chat template for serving — 2026-11-05
 Context: the full QLoRA run finished at 2026-11-05T21:53Z (594 steps; log in
 `notes/reports/logs/2026-10-13-phase-6.log`). This was written before any fine-tuned output

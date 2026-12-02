@@ -3,10 +3,12 @@ Vehicle Data Lookup using CarsXE API
 Clean, accurate vehicle data including trims, specs, and images.
 """
 
+import asyncio
 import httpx
 import json
 import os
 import re
+import time
 from pathlib import Path
 from datetime import datetime
 
@@ -28,8 +30,8 @@ HEADERS = {
 }
 
 
-IMAGE_CACHE_VERSION = 28  # Bump this to invalidate all cached images (v28: Mercedes-AMG normalization)
-TRIMS_CACHE_VERSION = 9   # Bump this to invalidate all cached trims (v9: Mercedes-AMG normalization)
+IMAGE_CACHE_VERSION = 29  # Bump this to invalidate all cached images (v29: whole-word image matching, fallback chain, negative cache)
+TRIMS_CACHE_VERSION = 10  # Bump this to invalidate all cached trims (v10: automated manual is not Manual)
 VIN_CACHE_VERSION = 3     # Bump this to invalidate all cached VIN decodes (v3: Mercedes-AMG normalization)
 
 # Canonical SAE J2012 OBD-II code definitions are now loaded from
@@ -198,6 +200,46 @@ def save_cache(data: dict):
     data["last_updated"] = datetime.now().isoformat()
     with open(CACHE_FILE, "w") as f:
         json.dump(data, f, indent=2)
+
+
+def powertrain_facts(trim_data: dict) -> dict:
+    """Fuel and powertrain as two facts, from one raw CarsXE trim record.
+
+    fuel        what the owner puts in: "Premium", "Regular", "Diesel", "Electric"...
+    powertrain  combustion | mild_hybrid | hybrid | plug_in_hybrid | electric | fuel_cell
+    Either is None when the record does not say. Nothing is inferred from engine size
+    or horsepower. `fuel_type` elsewhere mixes the two and is kept for older clients.
+    """
+    said = {"fuel type": trim_data.get("fuel_type") or "", "engine type": ""}
+    for category in trim_data.get("features", {}).get("standard", []):
+        for feature in category.get("features", []):
+            for key in said:
+                if key in feature.get("name", "").lower() and not said[key]:
+                    said[key] = feature.get("value") or ""
+    fuel_raw, engine = said["fuel type"].lower(), said["engine type"].lower()
+    drive = f"{engine} {trim_data.get('name', '').lower()}"
+
+    fuel = next((label for word, label in (
+        ("diesel", "Diesel"), ("hydrogen", "Hydrogen"), ("natural gas", "Natural Gas"),
+        ("e85", "Flex Fuel (E85)"), ("flex", "Flex Fuel (E85)"), ("premium", "Premium"),
+        ("regular", "Regular"), ("unleaded", "Gasoline"), ("electric", "Electric"),
+    ) if word in fuel_raw), None)
+
+    if "fuel cell" in drive or fuel == "Hydrogen":
+        powertrain = "fuel_cell"
+    elif "plug-in" in drive or "phev" in drive:
+        powertrain = "plug_in_hybrid"
+    elif "mild hybrid" in drive:
+        powertrain = "mild_hybrid"
+    elif "hybrid" in drive:
+        powertrain = "hybrid"
+    elif "electric" in engine or fuel == "Electric":
+        powertrain = "electric"
+    elif engine or fuel:
+        powertrain = "combustion"
+    else:
+        powertrain = None
+    return {"fuel": fuel, "powertrain": powertrain}
 
 
 async def get_vehicle_trims(year: str, make: str, model: str) -> list:
@@ -657,6 +699,9 @@ async def get_vehicle_trims(year: str, make: str, model: str) -> list:
                     # Standard automatic/manual
                     elif "automatic" in trans_lower:
                         trans_str = f"{speed_prefix}Automatic" if speed_prefix else "Automatic"
+                    elif "automated manual" in trans_lower:
+                        # No clutch pedal: not a manual. Not always dual-clutch, so not called one.
+                        trans_str = f"{speed_prefix}Automated Manual"
                     elif "manual" in trans_lower:
                         trans_str = f"{speed_prefix}Manual" if speed_prefix else "Manual"
                     else:
@@ -904,6 +949,7 @@ async def get_vehicle_trims(year: str, make: str, model: str) -> list:
                     "transmission_options": transmission_options,  # All available transmissions
                     "has_transmission_choice": len(transmission_options) > 1,
                     "fuel_type": fuel_type_str,  # Use parsed fuel type
+                    **powertrain_facts(trim_data),
                     "mpg_city": mpg_city,
                     "mpg_highway": mpg_highway,
                     "mpg_combined": mpg_combined,
@@ -1102,6 +1148,246 @@ async def get_autodev_image(year: str, make: str, model: str, trim: str = "") ->
         return {}
 
 
+# --- Stock image selection ---------------------------------------------------
+# Candidates come from CarsXE /images. Year and model are only knowable from the
+# candidate's URL (and a title if one is sent), so they are matched as whole words
+# there. A candidate that does not say its year and model is not accepted on faith.
+
+IMAGE_NEG_CACHE_SECONDS = 24 * 3600   # "no acceptable image" is remembered for a day
+IMAGE_POS_CACHE_DAYS = 30
+IMAGE_REQUEST_TIMEOUT = 6.0           # seconds, per CarsXE request
+IMAGE_TOTAL_BUDGET = 12.0             # seconds, whole fallback chain
+IMAGE_YEAR_TOLERANCE = 1  # further apart is often a different generation
+IMAGE_MIN_WIDTH = 600
+IMAGE_MIN_HEIGHT = 300
+
+# Hosts that block our proxy. They always fail, so they are rejected, not penalised.
+IMAGE_BLOCKED_HOSTS = (
+    "sbacdn.com", "chromedata.com", "jdpower.com", "dealerinspire.com",
+    "tirerack.com", "cstatic.com", "azurefd.net",
+)
+IMAGE_BLOCKED_HOST_FRAGMENTS = ("cdn-sba",)
+
+_PART_WORDS = frozenset({
+    "wheel", "wheels", "rim", "rims", "tire", "tires", "tyre", "tyres", "brake", "brakes",
+    "exhaust", "bumper", "bumpers", "headlight", "headlights", "taillight", "taillights",
+    "mirror", "mirrors", "grille", "grill", "spoiler", "interior", "dashboard", "steering",
+    "seat", "seats", "trunk", "underbody", "closeup", "detail", "details",
+})
+_PART_PHRASES = (("engine", "bay"), ("close", "up"), ("head", "light"), ("tail", "light"))
+_VIEW_WORDS = frozenset({"front", "threequarter", "34"})
+_VIEW_PHRASES = (("three", "quarter"), ("3", "4"))
+_SIZE_WORDS = frozenset({"w", "h", "width", "height", "size", "resize", "s", "q", "x"})
+
+
+# Words that name a different car when the request does not contain them. Not complete:
+# a sibling whose word is missing here is still accepted.
+_VARIANT_WORDS = frozenset({
+    "allroad", "avant", "sportback", "cabriolet", "convertible", "coupe", "hatchback", "wagon",
+    "estate", "touring", "prado", "cruze", "cross", "sport", "phev", "prime", "etron", "raptor",
+    "lightning", "max", "grand", "1500", "2500", "2500hd", "3500", "3500hd", "250", "350",
+})
+_MAKES = frozenset({
+    "acura", "audi", "bmw", "buick", "cadillac", "chevrolet", "chevy", "chrysler", "dodge", "fiat", "ford",
+    "genesis", "gmc", "honda", "hyundai", "infiniti", "jaguar", "jeep", "kia", "lexus", "lincoln", "mazda",
+    "mercedes", "mini", "mitsubishi", "nissan", "pontiac", "porsche", "ram", "saab", "saturn", "scion",
+    "subaru", "suzuki", "tesla", "toyota", "volkswagen", "vw", "volvo",
+})
+_MAKE_ALIASES = {"chevy": "chevrolet", "vw": "volkswagen", "benz": "mercedes"}
+
+
+def _names_another_car(toks: list, own_words: set) -> bool:
+    words = set(toks)
+    own = {_MAKE_ALIASES.get(w, w) for w in own_words}
+    named = {_MAKE_ALIASES.get(w, w) for w in words if w in _MAKES}
+    if named and not named & own:
+        return True
+    return bool((words & _VARIANT_WORDS) - own_words)
+
+
+def _tokens(text) -> list:
+    """Lower-case alphanumeric words. Hyphens, spaces, slashes and underscores all split."""
+    return re.findall(r"[a-z0-9]+", str(text or "").lower())
+
+
+def _has_words(tokens: list, phrase) -> bool:
+    """True when `phrase` (text or token list) appears as whole words in `tokens`.
+
+    Spaces and hyphens do not matter: F-150, F 150 and F150 are the same phrase. The
+    words must line up with token boundaries, so "rim" is not found in "trim".
+    """
+    want = "".join(_tokens(phrase)) if isinstance(phrase, str) else "".join(phrase)
+    if not want:
+        return False
+    for i in range(len(tokens)):
+        acc = ""
+        for j in range(i, len(tokens)):
+            acc += tokens[j]
+            if acc == want:
+                return True
+            if len(acc) >= len(want) or not want.startswith(acc):
+                break
+    return False
+
+
+def _has_sequence(tokens: list, seq) -> bool:
+    n = len(seq)
+    return any(tokens[i:i + n] == list(seq) for i in range(len(tokens) - n + 1))
+
+
+def _image_host_blocked(link: str) -> bool:
+    from urllib.parse import urlparse
+    host = (urlparse(link).hostname or "").lower()
+    if any(host == h or host.endswith("." + h) for h in IMAGE_BLOCKED_HOSTS):
+        return True
+    return any(f in host for f in IMAGE_BLOCKED_HOST_FRAGMENTS)
+
+
+def _image_text_tokens(img: dict) -> list:
+    """Words in the candidate's URL path/query, plus its title if it has one."""
+    from urllib.parse import urlparse, unquote
+    parsed = urlparse(str(img.get("link") or ""))
+    text = unquote(f"{parsed.path} {parsed.query}")
+    for key in ("title", "name", "description"):
+        if isinstance(img.get(key), str):
+            text += " " + img[key]
+    return _tokens(text)
+
+
+def _years_in(tokens: list) -> list:
+    """Four-digit years named in the words, ignoring sizes like w-1920."""
+    this_year = datetime.now().year
+    out = []
+    for i, t in enumerate(tokens):
+        if re.fullmatch(r"(19[89]\d|20\d\d)", t) and int(t) <= this_year + 2:
+            if i > 0 and tokens[i - 1] in _SIZE_WORDS:
+                continue
+            out.append(int(t))
+    return out
+
+
+def _as_int(value) -> int:
+    try:
+        return int(float(value))
+    except (TypeError, ValueError):
+        return 0
+
+
+def pick_best_image(candidates, year, make, model, trim="", color=None):
+    """Best acceptable CarsXE image candidate, or None. No network, no side effects.
+
+    Rejected: year not named in the candidate (or more than IMAGE_YEAR_TOLERANCE away),
+    model not named, width/height too small, part or accessory shots, hosts known to
+    block us. Among the rest, in order: exact year, trim, color, PNG/transparent,
+    front or three-quarter view, then larger. Never falls back to an unaccepted image.
+    """
+    try:
+        want_year = int(str(year).strip())
+    except (TypeError, ValueError):
+        return None
+    own_words = set(_tokens(f"{make} {model} {trim} {color or ''}"))
+    best, best_key = None, None
+    for img in candidates or []:
+        if not isinstance(img, dict):
+            continue
+        link = str(img.get("link") or "")
+        if not link or _image_host_blocked(link):
+            continue
+        if _as_int(img.get("width")) < IMAGE_MIN_WIDTH or _as_int(img.get("height")) < IMAGE_MIN_HEIGHT:
+            continue
+        toks = _image_text_tokens(img)
+        if not _has_words(toks, model):
+            continue
+        years = _years_in(toks)
+        if want_year in years:
+            exact, gap = 1, 0
+        else:
+            gaps = [abs(y - want_year) for y in years]
+            if not gaps or min(gaps) > IMAGE_YEAR_TOLERANCE:
+                continue
+            exact, gap = 0, min(gaps)
+        if _names_another_car(toks, own_words):
+            continue
+        if any(w in _PART_WORDS and w not in own_words for w in toks):
+            continue
+        if any(_has_sequence(toks, p) and not set(p) & own_words for p in _PART_PHRASES):
+            continue
+        mime = str(img.get("mime") or "").lower()
+        png = mime == "image/png" or link.lower().split("?")[0].endswith(".png") or "transparent" in toks
+        view = any(w in _VIEW_WORDS for w in toks) or any(_has_sequence(toks, p) for p in _VIEW_PHRASES)
+        key = (
+            exact,
+            1 if trim and _has_words(toks, trim) else 0,
+            1 if color and _has_words(toks, color) else 0,
+            1 if png else 0,
+            1 if view else 0,
+            -gap,
+            _as_int(img.get("width")) * _as_int(img.get("height")),
+        )
+        if best_key is None or key > best_key:
+            best, best_key = img, key
+    return best
+
+
+def _image_steps(trim: str, color) -> list:
+    """Request parameter sets, most specific first, duplicates dropped. At most 4."""
+    trim, color = trim or "", color or ""
+    steps = []
+    for t, c, transparent in ((trim, color, True), (trim, "", True), ("", "", True), ("", "", False)):
+        if (t, c, transparent) not in steps:
+            steps.append((t, c, transparent))
+    return steps
+
+
+async def _carsxe_image_request(params: dict, timeout: float) -> list:
+    """One CarsXE /images call. Returns the candidate list; raises on any error."""
+    async with httpx.AsyncClient(headers=HEADERS, timeout=timeout) as client:
+        # Note: Images API doesn't use /v1/ prefix
+        response = await client.get(f"{CARSXE_BASE}/images", params=params)
+    if response.status_code != 200:
+        raise RuntimeError(f"HTTP {response.status_code}")
+    data = response.json()
+    if not data.get("success", True):
+        raise RuntimeError(str(data.get("error", "Unknown")))
+    return [i for i in (data.get("images") or []) if isinstance(i, dict)]
+
+
+_monotonic = time.monotonic
+
+
+async def _search_stock_image(year, make, model, trim, color):
+    """Walk the fallback chain. Returns (best or None, errored, finished).
+
+    errored: any request failed. finished: every step ran (the budget did not cut it short).
+    """
+    deadline = _monotonic() + IMAGE_TOTAL_BUDGET
+    errored = False
+    for t, c, transparent in _image_steps(trim, color):
+        remaining = deadline - _monotonic()
+        if remaining <= 0:
+            return None, errored, False
+        params = {"key": CARSXE_API_KEY, "year": year, "make": make, "model": model}
+        if transparent:
+            params["transparent"] = "true"
+        if t:
+            params["trim"] = t
+        if c:
+            params["color"] = c
+        print(f"[CarsXE] Image request: {year} {make} {model} trim={t or '-'} color={c or '-'} transparent={transparent}")
+        try:
+            timeout = min(IMAGE_REQUEST_TIMEOUT, remaining)
+            images = await asyncio.wait_for(_carsxe_image_request(params, timeout), timeout + 0.5)
+        except Exception as e:
+            errored = True
+            print(f"[CarsXE] Image request failed: {type(e).__name__}: {e}")
+            continue
+        best = pick_best_image(images, year, make, model, trim, color)
+        print(f"[CarsXE] {len(images)} candidates, accepted={'yes' if best else 'no'}")
+        if best:
+            return best, errored, True
+    return None, errored, True
+
+
 async def get_vehicle_image(year: str, make: str, model: str, trim: str = "", color: str = None) -> dict:
     """
     Get a vehicle image - tries Auto.dev first, falls back to CarsXE.
@@ -1133,292 +1419,53 @@ async def get_vehicle_image(year: str, make: str, model: str, trim: str = "", co
     # Include color in cache key if provided
     cache_key = f"image_{year}_{make}_{model}_{trim}_{color or ''}".lower().replace(" ", "_")
 
-    # Check cache (30-day expiry for images)
-    if cache_key in cache.get("images", {}):
-        cached = cache["images"][cache_key]
-        cached_time = datetime.fromisoformat(cached.get("cached_at", "2000-01-01"))
-        if (datetime.now() - cached_time).days < 30:
-            source = cached.get("source", "carsxe")
-            print(f"[{source}] Using cached image for {year} {make} {model} {trim}")
-            return cached
+    cached = cache.get("images", {}).get(cache_key)
+    if cached:
+        try:
+            age = datetime.now() - datetime.fromisoformat(cached.get("cached_at", "2000-01-01"))
+        except (TypeError, ValueError):
+            age = None
+        if age is not None:
+            if cached.get("none"):
+                # "No acceptable image" is remembered for a day so repeat scans do not re-request.
+                if age.total_seconds() < IMAGE_NEG_CACHE_SECONDS:
+                    print(f"[Image] Cached 'no acceptable image' for {year} {make} {model} {trim}")
+                    return {}
+            elif age.days < IMAGE_POS_CACHE_DAYS:
+                print(f"[{cached.get('source', 'carsxe')}] Using cached image for {year} {make} {model} {trim}")
+                return cached
 
     # Use CarsXE for stock images (Auto.dev has dealer photos which look unprofessional)
     print(f"[CarsXE] Fetching stock image for {year} {make} {model} {trim} color={color or 'none'}...")
+    best_image, errored, finished = await _search_stock_image(year, make, model, trim, color)
 
-    try:
-        # Note: Images API doesn't use /v1/ prefix
-        url = f"{CARSXE_BASE}/images"
-        # First try: request transparent images only
-        params = {
-            "key": CARSXE_API_KEY,
-            "year": year,
-            "make": make,
-            "model": model,
-            "transparent": "true"       # Only transparent background images
-        }
-
-        # Add trim if provided for more accurate image matching
-        if trim:
-            params["trim"] = trim
-
-        # Add color if provided for color-specific images
-        if color:
-            params["color"] = color
-
-        print(f"[CarsXE] Image API params: {params}")
-
-        async with httpx.AsyncClient(headers=HEADERS, timeout=15) as client:
-            response = await client.get(url, params=params)
-
-            if response.status_code != 200:
-                print(f"[CarsXE] Image API error: {response.status_code}")
-                return {}
-
-            data = response.json()
-
-            if not data.get("success", True):
-                print(f"[CarsXE] Image API error: {data.get('error', 'Unknown')}")
-                return {}
-
-            images = data.get("images", [])
-            print(f"[CarsXE] API returned {len(images)} images")
-
-            # Log all images for debugging
-            for i, img in enumerate(images[:10]):  # Log first 10
-                w, h = img.get("width", 0), img.get("height", 0)
-                link = img.get("link", "")[:80]
-                thumb = img.get("thumbnailLink", "")[:80]
-                source = img.get("source", "")
-                print(f"[CarsXE] Image {i+1}: {w}x{h} source={source}")
-                print(f"[CarsXE]   Link: {link}...")
-                print(f"[CarsXE]   Thumb: {thumb}...")
-
-            if not images:
-                print(f"[CarsXE] No images found for {year} {make} {model}")
-                return {}
-
-            # Find the best image - prefer official stock photos that match year/trim
-            best_image = None
-            best_score = -9999
-
-            for img in images:
-                score = 0
-                width = img.get("width", 0)
-                height = img.get("height", 0)
-
-                # CRITICAL: Require minimum resolution - skip tiny images entirely
-                if width < 600 or height < 300:
-                    print(f"[CarsXE] Skipping small image ({width}x{height}): {img.get('link', '')[:50]}...")
-                    continue
-
-                # Heavily prefer larger images - resolution is critical
-                score += (width * height) / 5000  # Double the weight for size
-
-                # Bonus for high-res images (800+ width)
-                if width >= 800:
-                    score += 500
-                if width >= 1000:
-                    score += 300  # Additional bonus for very high res
-
-                # Prefer PNGs (usually cleaner stock photos with transparency)
-                if img.get("mime") == "image/png":
-                    score += 100
-
-                link = img.get("link", "").lower()
-
-                # CRITICAL: Check if image matches the requested year
-                # This is the MOST important factor - wrong year = wrong car appearance
-                year_in_link = year in link
-                wrong_year_found = False
-
-                # Check if a different year appears in the URL
-                year_match = re.search(r'20\d{2}|19\d{2}', link)
-                if year_match:
-                    found_year = year_match.group()
-                    if found_year == year:
-                        year_in_link = True
-                    elif found_year != year:
-                        wrong_year_found = True
-                        try:
-                            year_diff = abs(int(found_year) - int(year))
-                            # SKIP images with wrong year entirely if diff > 3 years
-                            # A 2024 Challenger looks COMPLETELY different from 2008
-                            if year_diff > 3:
-                                print(f"[CarsXE] SKIPPING wrong year ({found_year} vs {year}, diff={year_diff}): {link[:60]}...")
-                                continue  # Skip this image entirely
-                            else:
-                                # Small year diff (1-3 years) - penalize but allow
-                                score -= 1000 + (year_diff * 300)
-                                print(f"[CarsXE] Wrong year ({found_year} vs {year}, diff={year_diff}): {link[:60]}...")
-                        except:
-                            print(f"[CarsXE] SKIPPING unparseable year: {link[:60]}...")
-                            continue
-
-                if year_in_link:
-                    score += 2000  # Big bonus for matching year
-                    print(f"[CarsXE] Year matches {year}: {link[:60]}...")
-                elif not wrong_year_found:
-                    # No year in URL - might be generic, allow but no bonus
-                    print(f"[CarsXE] No year in URL: {link[:60]}...")
-
-                # CRITICAL: Check if model appears in URL - reject wrong models
-                model_lower = model.lower().replace(" ", "").replace("-", "")
-                link_clean = link.replace("-", "").replace("_", "").replace(" ", "")
-
-                # For multi-word models like "Land Cruiser", check various formats
-                model_variations = [model_lower]
-                if " " in model:
-                    model_variations.append(model.lower().replace(" ", "-"))
-                    model_variations.append(model.lower().replace(" ", "_"))
-                    model_variations.append(model.lower().replace(" ", ""))
-                    # Also individual words for models like "Land Cruiser"
-                    model_words = model.lower().split()
-                    if len(model_words) >= 2:
-                        model_variations.append(model_words[-1])  # Just "cruiser"
-
-                model_in_link = any(mv in link_clean for mv in model_variations)
-                if model_in_link:
-                    score += 1000  # Bonus for matching model
-                    print(f"[CarsXE] Model matches {model}: {link[:60]}...")
-                else:
-                    # Model NOT in URL - check if ANY other known model name is in the link
-                    # This catches the color-matching-wrong-car issue
-                    other_models = [
-                        # Toyota
-                        "tacoma", "tundra", "camry", "corolla", "rav4", "highlander",
-                        "4runner", "sequoia", "sienna", "prius", "supra", "avalon",
-                        "venza", "chr", "mirai", "yaris", "86", "gr86",
-                        # Other makes - common models
-                        "civic", "accord", "crv", "pilot", "odyssey",  # Honda
-                        "mustang", "f150", "f-150", "explorer", "escape", "bronco",  # Ford
-                        "silverado", "tahoe", "suburban", "equinox", "malibu", "camaro", "corvette",  # Chevy
-                        "wrangler", "cherokee", "gladiator", "compass",  # Jeep
-                        "charger", "challenger", "durango", "ram",  # Dodge/Ram
-                        "altima", "maxima", "sentra", "pathfinder", "rogue", "frontier", "titan",  # Nissan
-                        "outback", "forester", "crosstrek", "impreza", "wrx", "brz",  # Subaru
-                        "cx5", "cx9", "mazda3", "mazda6", "miata", "mx5",  # Mazda
-                        "elantra", "sonata", "tucson", "santafe", "palisade", "kona",  # Hyundai
-                        "optima", "sorento", "sportage", "telluride", "stinger",  # Kia
-                        "3series", "5series", "x3", "x5", "m3", "m5",  # BMW
-                        "cclass", "eclass", "sclass", "glc", "gle", "amg",  # Mercedes
-                        "a4", "a6", "q5", "q7", "rs", "s4",  # Audi
-                    ]
-                    other_models_found = [m for m in other_models if m in link_clean and m not in model_lower]
-                    if other_models_found:
-                        print(f"[CarsXE] SKIPPING wrong model ({other_models_found[0]} vs {model}): {link[:60]}...")
-                        continue  # Skip entirely if wrong model detected
-
-                    # If no model name found in URL at all, heavily penalize (might be generic/wrong)
-                    score -= 800
-                    print(f"[CarsXE] No model in URL (penalized): {link[:60]}...")
-
-                # Check if trim appears in the link (e.g., "srt", "rt", "se")
-                if trim:
-                    trim_lower = trim.lower().replace(" ", "").replace("-", "")
-                    # Also check common variations
-                    trim_variations = [trim_lower]
-                    if trim_lower == "r/t" or trim_lower == "rt":
-                        trim_variations.extend(["rt", "r_t", "r-t"])
-                    elif trim_lower == "srt8" or trim_lower == "srt-8":
-                        trim_variations.extend(["srt8", "srt_8", "srt-8", "srt"])
-
-                    link_clean = link.replace("-", "").replace("_", "")
-                    if any(tv in link_clean for tv in trim_variations):
-                        score += 500  # Bonus for matching trim
-                        print(f"[CarsXE] Image matches trim {trim}: {link[:60]}...")
-
-                # CRITICAL: Avoid Cloudflare-protected CDNs that block our proxy
-                # These will always fail and fall back to low-quality thumbnails
-                cf_blocked_domains = [
-                    "sbacdn.com", "chromedata.com", "jdpower.com",
-                    "dealerinspire.com", "tirerack.com", "cstatic.com",
-                    "cdn-sba", "azurefd.net"
-                ]
-                if any(domain in link for domain in cf_blocked_domains):
-                    score -= 3000  # Heavily penalize - these won't load
-                    print(f"[CarsXE] CF-blocked domain detected: {link[:50]}...")
-
-                # Prefer images from accessible sources
-                if "groovecar" in link:
-                    # Groovecar works but has white backgrounds - use as last resort
-                    score -= 500
-                elif "evox" in link:
-                    score += 400
-                elif "kelley" in link or "kbb" in link:
-                    score += 300
-                elif "autobytel" in link:
-                    score += 200
-
-                # CRITICAL: Skip part/accessory images (wheels, rims, tires, etc.)
-                part_keywords = ["wheel", "rim", "tire", "brake", "exhaust", "bumper",
-                                 "headlight", "taillight", "mirror", "grille", "spoiler",
-                                 "interior", "dashboard", "steering", "seat", "trunk",
-                                 "engine-bay", "underbody", "closeup", "close-up", "detail"]
-                if any(pk in link for pk in part_keywords):
-                    print(f"[CarsXE] SKIPPING part/detail image: {link[:60]}...")
-                    continue  # Skip entirely - not a full car image
-
-                # Avoid bad sources (game screenshots, user uploads)
-                if "wikia" in link or "fandom" in link:
-                    score -= 1000  # Game wiki/Forza screenshots
-                if "redd.it" in link or "reddit" in link:
-                    score -= 500   # User uploads
-                if "ebay" in link:
-                    score -= 300   # eBay listings
-                if "forza" in link:
-                    score -= 1000  # Game screenshots
-
-                # Penalize low-res cropped versions
-                if "cropmedium" in link or "cropsmall" in link:
-                    score -= 300   # Low-res cropped versions
-
-                # Prefer sources known for transparent/clean images
-                if "evox" in link and "transparent" in link:
-                    score += 800  # EVOX transparent images are excellent
-
-                if score > best_score:
-                    best_score = score
-                    best_image = img
-
-            if not best_image:
-                best_image = images[0]  # Fallback to first
-
-            print(f"[CarsXE] Selected image with score {best_score}: {best_image.get('link', '')[:60]}...")
-
-            image_url = best_image.get("link", "")
-
-            # Try to upgrade groovecar images to higher resolution
-            if "groovecar" in image_url.lower():
-                # Try upgrading from cropsmall/cropmedium to croplarge
-                if "cropsmall" in image_url:
-                    upgraded_url = image_url.replace("cropsmall", "croplarge")
-                    print(f"[CarsXE] Upgrading groovecar from cropsmall to croplarge")
-                    image_url = upgraded_url
-                elif "cropmedium" in image_url:
-                    upgraded_url = image_url.replace("cropmedium", "croplarge")
-                    print(f"[CarsXE] Upgrading groovecar from cropmedium to croplarge")
-                    image_url = upgraded_url
-
-            result = {
-                "url": image_url,
-                "width": best_image.get("width", 0),
-                "height": best_image.get("height", 0),
-                "thumbnail": best_image.get("thumbnailLink", ""),
-                "cached_at": datetime.now().isoformat()
-            }
-
-            # Cache result
-            if "images" not in cache:
-                cache["images"] = {}
-            cache["images"][cache_key] = result
+    if best_image is None:
+        # Remember a real "nothing acceptable"; never remember a failure.
+        if finished and not errored:
+            cache.setdefault("images", {})[cache_key] = {"none": True, "cached_at": datetime.now().isoformat()}
             save_cache(cache)
-
-            print(f"[CarsXE] Found image: {result['url'][:50]}...")
-            return result
-
-    except Exception as e:
-        print(f"[CarsXE] Image error: {type(e).__name__}: {e}")
         return {}
+
+    image_url = best_image.get("link", "")
+
+    # Try to upgrade groovecar images to higher resolution
+    if "groovecar" in image_url.lower():
+        if "cropsmall" in image_url:
+            image_url = image_url.replace("cropsmall", "croplarge")
+        elif "cropmedium" in image_url:
+            image_url = image_url.replace("cropmedium", "croplarge")
+
+    result = {
+        "url": image_url,
+        "width": best_image.get("width", 0),
+        "height": best_image.get("height", 0),
+        "thumbnail": best_image.get("thumbnailLink", ""),
+        "cached_at": datetime.now().isoformat()
+    }
+    cache.setdefault("images", {})[cache_key] = result
+    save_cache(cache)
+    print(f"[CarsXE] Found image: {result['url'][:50]}...")
+    return result
 
 
 # Alias for backwards compatibility with existing code
@@ -1487,6 +1534,7 @@ async def get_vehicle_by_id(vehicle_id: str) -> dict:
                     "transmission": trim.get("transmission", "") or (trim.get("transmission_options", [{}])[0].get("name", "") if trim.get("transmission_options") else ""),
                     "drive": trim.get("drivetrain", ""),
                     "fuel_type": trim.get("fuel_type", ""),
+                    **powertrain_facts(trim.get("raw_data") or {}),
                     "mpg_city": trim.get("mpg_city", ""),
                     "mpg_highway": trim.get("mpg_highway", ""),
                     "mpg_combined": trim.get("mpg_combined", ""),
@@ -1566,6 +1614,7 @@ async def get_vehicle_by_id(vehicle_id: str) -> dict:
                         "transmission": trim.get("transmission", "") or (trim.get("transmission_options", [{}])[0].get("name", "") if trim.get("transmission_options") else ""),
                         "drive": trim.get("drivetrain", ""),
                         "fuel_type": trim.get("fuel_type", ""),
+                        **powertrain_facts(trim.get("raw_data") or {}),
                         "mpg_city": trim.get("mpg_city", ""),
                         "mpg_highway": trim.get("mpg_highway", ""),
                         "mpg_combined": trim.get("mpg_combined", ""),

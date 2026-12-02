@@ -1,0 +1,207 @@
+{
+  "origin": "Generated for ClearDrive. No recordings, samples or third party audio.",
+  "source": "ios/ClearDrive/Tools/make_sounds.py",
+  "verified_by": "make_sounds.py --check (the audio in each file is this script's output, sample for sample)",
+  "verified_at": "2026-12-01",
+  "palette": "A Glass",
+  "format": "48 kHz stereo 16 bit Apple Lossless, from a 24 bit master",
+  "sounds": [
+    {
+      "file": "fb-opening.caf",
+      "seconds": 1.8,
+      "peak_dbfs": -13.1,
+      "marks": [
+        0.24,
+        0.3,
+        0.66
+      ],
+      "master_sha256": "587a17a1009acfec3c50ea2c6793506ac4f34ae34da1fde8883becb0cde0a917"
+    },
+    {
+      "file": "fb-scan-start.caf",
+      "seconds": 1.9,
+      "peak_dbfs": -21.4,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "571169cd84e1d8895237a3d4524dcce0991b98fde15f06f823e50ddf9849d93e"
+    },
+    {
+      "file": "fb-scan-start-take2.caf",
+      "seconds": 1.9,
+      "peak_dbfs": -22.2,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "ea8f7fe568154af1ddbdc29dd3b0da9a8cbd38296eece6f48f74831752aa2243"
+    },
+    {
+      "file": "fb-stage-1.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -21.8,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "504ac67b676eafe1f210dd6c1939560aeb3fe0db6cead77ee0b55dc2ab2d1fa4"
+    },
+    {
+      "file": "fb-stage-1-take2.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -20.6,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "fe90e3ed6930626420661eb46f25b5e36f9719b0dbb1dc7bd511d3f1e1a03b34"
+    },
+    {
+      "file": "fb-stage-2.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -19.5,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "4e0127a4ba33491afa97e30776f4e2c68525a768a0b1378e516429424e557e9a"
+    },
+    {
+      "file": "fb-stage-2-take2.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -19.7,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "9a16eed9f157c58a840ec081c7abbdeececd959285d78c5e9887660a23c1e962"
+    },
+    {
+      "file": "fb-stage-3.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -20.6,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "85cd76149a624fef27407f91a6f16c72bf6ed1f78257c1848d5c2f9985774638"
+    },
+    {
+      "file": "fb-stage-3-take2.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -20.5,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "aa5e25a1505f567bed286c2b1758cb81deff3291983bfd7fee04802138496662"
+    },
+    {
+      "file": "fb-stage-4.caf",
+      "seconds": 1.8,
+      "peak_dbfs": -20.4,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "7c57d53de193adc6272b71580a596a2d915f1efbb9f89f090376374eee0fd265"
+    },
+    {
+      "file": "fb-stage-4-take2.caf",
+      "seconds": 1.8,
+      "peak_dbfs": -20.6,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "41b070010b1cc0c0069f902bba71b4ed2a01ca91f080d94f0e3bbbae21be30d8"
+    },
+    {
+      "file": "fb-needle-ok.caf",
+      "seconds": 2.6,
+      "peak_dbfs": -15.6,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "9eff0f614312c1cc550c33fcb4461d39d4f85c0d1de48059cab111dba7da7dc1"
+    },
+    {
+      "file": "fb-needle-ok-take2.caf",
+      "seconds": 2.6,
+      "peak_dbfs": -16.3,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "d3eaec6b8b4e97ead2a91cba3e6a2542987a38cc4374f77ff151b00f02a4a156"
+    },
+    {
+      "file": "fb-needle-caution.caf",
+      "seconds": 2.5,
+      "peak_dbfs": -16.4,
+      "marks": [
+        0.0,
+        0.16
+      ],
+      "master_sha256": "d0fdfdf1241661c81b1954a449a68b4c4f36a69cc70fcb4c36c393abc469313d"
+    },
+    {
+      "file": "fb-needle-caution-take2.caf",
+      "seconds": 2.5,
+      "peak_dbfs": -16.3,
+      "marks": [
+        0.0,
+        0.16
+      ],
+      "master_sha256": "77798890ece04f90b6124f0493c604a4e6e1a601d28b8e60185b7fbef9fcce72"
+    },
+    {
+      "file": "fb-needle-stop.caf",
+      "seconds": 2.6,
+      "peak_dbfs": -11.9,
+      "marks": [
+        0.0,
+        0.28
+      ],
+      "master_sha256": "0d27b31271c760f511086c1ba75d70f8072b112002e865255a028c9ac906931f"
+    },
+    {
+      "file": "fb-needle-stop-take2.caf",
+      "seconds": 2.6,
+      "peak_dbfs": -12.5,
+      "marks": [
+        0.0,
+        0.28
+      ],
+      "master_sha256": "20ee7de7fce42c4127c21bb790f33878a9df2b25c3f5b056162380ab06727b5a"
+    },
+    {
+      "file": "fb-scan-failed.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -16.1,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "e08478edc93f023e49d1c1a09455871d3bf141a6a86a325d95e558d25c90cfc3"
+    },
+    {
+      "file": "fb-scan-failed-take2.caf",
+      "seconds": 1.7,
+      "peak_dbfs": -14.5,
+      "marks": [
+        0.0
+      ],
+      "master_sha256": "da5a89d84bb2105666eb9844c3a4e610d8cf21f40fb4804ed951abce5e17044a"
+    },
+    {
+      "file": "fb-added-to-garage.caf",
+      "seconds": 2.2,
+      "peak_dbfs": -16.3,
+      "marks": [
+        0.0,
+        0.14
+      ],
+      "master_sha256": "5234e52e4a73ac9e7866c1e1c153088c0d2715dd72f0b26ec5fed079be31214e"
+    },
+    {
+      "file": "fb-added-to-garage-take2.caf",
+      "seconds": 2.2,
+      "peak_dbfs": -17.7,
+      "marks": [
+        0.0,
+        0.14
+      ],
+      "master_sha256": "46f4f934dd999c2644bd54a371495341b80b79b44146ddb18168a3b1e79fb3a7"
+    }
+  ]
+}

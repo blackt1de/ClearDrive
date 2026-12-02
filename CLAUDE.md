@@ -42,7 +42,7 @@ None of the above is implemented. Do not write code that assumes it is.
 
 ## Never
 
-1. Send any UDS service other than `0x19`, `10 03`, `3E 80`. Standard OBD modes 01/02/03/06/07/09/0A and AT/ST adapter commands are fine. Full rules: `.claude/rules/obd-safety.md` (loads when you touch OBD code).
+1. Send any UDS service other than `0x19`, `10 03`, `3E 80`. Standard OBD modes 01/02/03/06/07/09/0A and AT/ST adapter commands are fine. Mode 04 (clear codes) only to the engine ECU, under the conditions in the rules file; it is off today. Full rules: `.claude/rules/obd-safety.md` (loads when you touch OBD code).
 2. Substitute a default for a missing measurement. Missing is `null`, rendered as `unavailable`.
 3. Change the LLM output format without updating `parse_guidance()` in `main.py` — iOS parses those 12 sections field by field and will break silently.
 4. Write `research_scans` rows into `scans` or vice versa. Parallel tables by design, different audiences.

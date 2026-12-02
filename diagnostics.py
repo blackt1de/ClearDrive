@@ -31,6 +31,9 @@ THRESHOLDS
 from dataclasses import dataclass, field
 from typing import Optional
 
+import dtc_definitions
+from sourced_codes import SAFETY_CODES
+
 # --- Heuristic thresholds (conventional shop practice, not a standard) -------
 TRIM_NOTEWORTHY = 10.0   # |total trim| % above which the ECU is working hard
 TRIM_SEVERE = 25.0       # near the limit of ECU fuel authority
@@ -217,18 +220,38 @@ def derive(snapshot) -> dict:
         d["at_operating_temperature"] = snapshot.coolant_temp_f >= COOLANT_OPERATING_MIN_F
 
     for t in snapshot.mode06:
-        if t.value is None:
+        binding = _mode06_binding(t)
+        if binding is None:
             continue
-        limit = t.max_limit if t.max_limit is not None else t.min_limit
-        if limit in (None, 0):
+        pct = _mode06_margin_pct(t)
+        # A monitor can report several tests; the worst one decides.
+        if pct >= d.get(f"mode06_{t.mid}_margin_pct_of_limit", float("inf")):
             continue
-        margin = (limit - t.value) if t.max_limit is not None else (t.value - t.min_limit)
-        d[f"mode06_{t.mid}_margin"] = round(margin, 3)
-        d[f"mode06_{t.mid}_margin_pct_of_limit"] = round(100.0 * margin / abs(limit), 1)
+        d[f"mode06_{t.mid}_margin"] = round(binding[1], 3)
+        d[f"mode06_{t.mid}_margin_pct_of_limit"] = pct
 
     if snapshot.mileage is not None:
         d["mileage"] = snapshot.mileage
     return d
+
+
+def _mode06_binding(t):
+    """(limit, margin) for whichever of this test's own limits is closest to, or
+    furthest past, being broken. None when there is no usable limit."""
+    if t.value is None:
+        return None
+    sides = []
+    if t.max_limit not in (None, 0):
+        sides.append((t.max_limit, t.max_limit - t.value))
+    if t.min_limit not in (None, 0):
+        sides.append((t.min_limit, t.value - t.min_limit))
+    return min(sides, key=lambda side: side[1] / abs(side[0])) if sides else None
+
+
+def _mode06_margin_pct(t) -> float:
+    """Margin to the binding limit, percent; infinite when there is no limit."""
+    binding = _mode06_binding(t)
+    return round(100.0 * binding[1] / abs(binding[0]), 1) if binding else float("inf")
 
 
 # --- Layer 2: rules ----------------------------------------------------------
@@ -455,7 +478,9 @@ def rule_catalyst_assessment(snapshot, result: DiagnosticResult, ctx: dict):
         ))
 
     cat_tests = [t for t in snapshot.mode06
-                 if t.value is not None and (t.name or "").lower().find("catalyst") >= 0]
+                 if t.value is not None and t.passed is not None
+                 and (t.name or "").lower().find("catalyst") >= 0]
+    cat_tests.sort(key=_mode06_margin_pct)
     if not cat_tests:
         result.abstentions.append(Abstention(
             rid,
@@ -468,10 +493,11 @@ def rule_catalyst_assessment(snapshot, result: DiagnosticResult, ctx: dict):
         return
 
     t = cat_tests[0]
-    pct = result.derived.get(f"mode06_{t.mid}_margin_pct_of_limit")
+    binding = _mode06_binding(t)
+    pct = _mode06_margin_pct(t) if binding else None
     ev = [Evidence(f"mode06[{t.mid}]",
                    f"the catalyst monitor measured {t.value} against a manufacturer "
-                   f"limit of {t.max_limit if t.max_limit is not None else t.min_limit}",
+                   f"limit of {binding[0] if binding else t.max_limit}",
                    t.value)]
     if t.passed is False and pct is not None and pct <= -20:
         result.findings.append(Finding(
@@ -685,14 +711,30 @@ _DISPLAY = {VERDICT_OK: "OK", VERDICT_CAUTION: "CAUTION", VERDICT_STOP: "STOP DR
             VERDICT_INSUFFICIENT: "INSUFFICIENT DATA"}
 
 
+def _unassessable(codes: set, result: DiagnosticResult) -> list:
+    """Why some of these codes were never assessed, as sentences. Empty when all could be."""
+    out = []
+    other = sorted(c for c in codes if c[:1] in ("B", "C", "U"))
+    if other:
+        out.append(f"{', '.join(other)} is stored by a body, chassis (brakes, steering) or network "
+                   "system, and this scan only measures the engine.")
+    unknown = sorted(c for c in codes if c not in other and not dtc_definitions.has_known_meaning(c))
+    if unknown:
+        out.append(f"we have no definition for {', '.join(unknown)}, so how serious it is is unknown.")
+    if any(a.missing == ["internal error"] for a in result.abstentions):
+        out.append("a diagnostic check failed to run.")
+    return out
+
+
 def compute_safety(result: DiagnosticResult, snapshot, vehicle_data: dict = None) -> SafetyVerdict:
-    """Pure function of the rule output and the captured payload. No I/O, no model.
+    """Pure function of the rule output and the captured payload. No model, no network.
 
     Starts at OK. Each escalation rule raises the verdict to at least its level
     (max wins) and appends a reason whose evidence points into the payload. A
     rule whose required measurement is null contributes nothing and records the
     missing field; if no rule escalated and at least one applicable rule was
     blocked that way, the verdict is INSUFFICIENT rather than a fabricated OK.
+    The same holds for a code nothing here could assess (_unassessable).
 
     Status findings (pending/permanent) change urgency wording only. They are
     facts about the codes, not about the fault, and never move the verdict.
@@ -811,6 +853,13 @@ def compute_safety(result: DiagnosticResult, snapshot, vehicle_data: dict = None
                 "rule of thumb: " + f.conclusion,
                 list(f.evidence)), "manufacturer_limit")
 
+    # (h) a code whose own definition states a do-not-drive condition. No live
+    #     measurement in the payload can clear it (data/safety_codes.json).
+    for c in sorted(codes & set(SAFETY_CODES)):
+        raise_to(SAFETY_CODES[c]["raises_to"],
+                 SafetyReason("code_definition", SAFETY_CODES[c]["statement"], [code_ev]),
+                 "structural")
+
     # (e) code status modifies urgency wording only; never the verdict.
     for f in result.statuses:
         reasons.append(SafetyReason(
@@ -828,6 +877,25 @@ def compute_safety(result: DiagnosticResult, snapshot, vehicle_data: dict = None
             "A safety level could not be assigned because the payload is missing: "
             + ", ".join(missing) + ".",
             [code_ev]))
+        return SafetyVerdict(VERDICT_INSUFFICIENT, reasons, basis)
+
+    # (i) codes present that nothing in this payload could have assessed: OK would
+    #     describe measurements that have nothing to do with the stored fault.
+    if level == VERDICT_OK and codes:
+        unassessable = _unassessable(codes, result)
+        if unassessable:
+            reasons.append(SafetyReason(
+                "unassessed_codes",
+                "A safety level could not be assigned: " + " ".join(unassessable),
+                [code_ev]))
+            return SafetyVerdict(VERDICT_INSUFFICIENT, reasons, basis)
+
+    # (j) the code read itself failed: an empty store is not a clean one.
+    if level == VERDICT_OK and not codes and not snapshot.codes_read:
+        reasons.append(SafetyReason(
+            "codes_not_read",
+            "A safety level could not be assigned: the trouble codes could not be read.",
+            [Evidence("dtc_codes", "trouble codes were not read")]))
         return SafetyVerdict(VERDICT_INSUFFICIENT, reasons, basis)
 
     # (f) no escalation, nothing blocked.

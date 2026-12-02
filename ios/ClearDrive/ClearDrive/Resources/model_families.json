@@ -1,0 +1,13 @@
+{
+  "source": "Names the /trims lookup answered to on 2026-12-01 for at least one model year each (BMW 1, 2, 3, 4, 5, 6, 7 and 8 Series; Mercedes-Benz C, E, S, GLA, GLC, GLE, CLA and M-Class; Toyota Land Cruiser). Spelling only, no fact about a car.",
+  "verified_by": "Claude Code (AI agent), by asking the live lookup; not checked by a person",
+  "verified_at": "2026-12-01",
+  "families": [
+    { "make": "BMW", "pattern": "m?([1-8])[0-9]{2}[a-z]*", "model": "$1 Series" },
+    { "make": "Mercedes-Benz", "pattern": "(?:amg)?(c|e|s|gla|glc|gle|cla)[0-9]{2,3}[a-z0-9]*", "model": "$1-Class" },
+    { "make": "Mercedes", "pattern": "(?:amg)?(c|e|s|gla|glc|gle|cla)[0-9]{2,3}[a-z0-9]*", "model": "$1-Class" },
+    { "make": "Mercedes-Benz", "pattern": "(m)l[0-9]{2,3}[a-z0-9]*", "model": "$1-Class" },
+    { "make": "Mercedes", "pattern": "(m)l[0-9]{2,3}[a-z0-9]*", "model": "$1-Class" },
+    { "make": "Toyota", "pattern": "landcruiser", "model": "Land Cruiser" }
+  ]
+}

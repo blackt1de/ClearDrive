@@ -1,0 +1,120 @@
+--- a/ios/ClearDrive/ClearDrive/Views/Forms/FormParts.swift
++++ b/ios/ClearDrive/ClearDrive/Views/Forms/FormParts.swift
+@@ -39,7 +39,7 @@
+ 
+     var body: some View {
+         ScrollView {
+-            VStack(alignment: .leading, spacing: 0) {
++            WideColumns {
+                 Prose(title, .verdict)
+                     .foregroundStyle(Palette.ink)
+                     .accessibilityAddTraits(.isHeader)
+@@ -49,10 +49,10 @@
+             }
+             .padding(.horizontal, Measure.margin)
+             .padding(.bottom, 40)
+-            .frame(maxWidth: Measure.column, alignment: .leading)
++            .wideColumns(width)
+             .frame(maxWidth: .infinity)
+             .environment(\.readingWidth, max(0, min(width, Measure.column) - Measure.margin * 2))
+-            .background(alignment: .top) { if light > 0 { FormWall(strength: light) } }
++            .background(alignment: .top) { if light > 0 { FormWall(strength: light).padding(.horizontal, -120) } }
+         }
+         .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
+         .onScrollGeometryChange(for: Bool.self) { $0.contentOffset.y + $0.contentInsets.top > 44 } action: { isScrolled = $1 }
+--- a/ios/ClearDrive/ClearDrive/Features/Support/ToolsKit.swift
++++ b/ios/ClearDrive/ClearDrive/Features/Support/ToolsKit.swift
+@@ -21,7 +21,7 @@
+         GeometryReader { proxy in
+             let column = min(proxy.size.width, Measure.column)
+             ScrollView {
+-                VStack(alignment: .leading, spacing: 14) {
++                WideColumns(spacing: 14) {
+                     HStack(alignment: .top, spacing: 8) {
+                         Prose(title, .name).accessibilityAddTraits(.isHeader)
+                         Spacer(minLength: 0)
+@@ -32,7 +32,7 @@
+                 .padding(.horizontal, Measure.margin)
+                 .padding(.top, 12)
+                 .padding(.bottom, 40)
+-                .frame(width: column, alignment: .leading)
++                .wideColumns(proxy.size.width)
+                 .frame(maxWidth: .infinity)
+             }
+             .scrollBounceBehavior(.basedOnSize)
+--- a/ios/ClearDrive/ClearDrive/Features/Onboarding/OnboardingView.swift
++++ b/ios/ClearDrive/ClearDrive/Features/Onboarding/OnboardingView.swift
+@@ -31,19 +31,19 @@
+ 
+     var body: some View {
+         GeometryReader { proxy in
+-            let column = min(proxy.size.width, Measure.column)
+-            let unit = max(0.4, min(column / ScaleMeasure.width, proxy.size.height * 0.46 / ScaleMeasure.height, 1.35)) * (isLarge ? 0.56 : 1)
++            let plan = WidePlan(proxy, isLargeText: isLarge)
++            let column = plan.column
++            let unit = plan.scaleUnit(keeping: 120, isLargeText: isLarge)
+             VStack(spacing: 0) {
+-                top
++                top.frame(maxWidth: plan.isWide ? .infinity : Measure.column)
+                 ZStack(alignment: .top) {
+-                    pages(stage: stageHeight(unit))
++                    pages(stage: plan.kind == .beside ? 24 : plan.kind == .stacked ? max(stageHeight(unit), plan.secondary.minY - 52) : stageHeight(unit), plan)
+                     OnboardingStage(model: model, place: place, unit: unit, showsWords: !isLarge, reduceMotion: reduceMotion)
+-                        .frame(maxWidth: .infinity)
+-
++                        .stageSide(plan)
+                         .animation(reduceMotion ? Motion.fade : nil, value: model.page)
+                         .allowsHitTesting(model.page == .welcome)
+                 }
+-                bottom
++                bottom.wordsSide(plan)
+             }
+             .environment(\.readingWidth, column - Measure.margin * 2)
+             .frame(maxWidth: .infinity)
+@@ -90,12 +90,12 @@
+         }
+         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+         .padding(.horizontal, Measure.margin)
+-        .frame(maxWidth: Measure.column, minHeight: 52)
++        .frame(minHeight: 52)
+     }
+ 
+     // MARK: Pages
+ 
+-    private func pages(stage: CGFloat) -> some View {
++    private func pages(stage: CGFloat, _ plan: WidePlan) -> some View {
+         ScrollView(.horizontal) {
+             LazyHStack(spacing: 0) {
+                 ForEach(OnboardingModel.Page.allCases) { page in
+@@ -104,7 +104,7 @@
+                             .padding(.horizontal, Measure.margin)
+                             .padding(.bottom, 24)
+                             .frame(maxWidth: Measure.column, alignment: .leading)
+-                            .frame(maxWidth: .infinity)
++                            .wordsSide(plan)
+                     }
+                     .scrollBounceBehavior(.basedOnSize)
+                     .scrollIndicators(.hidden)
+@@ -112,7 +112,7 @@
+                     .padding(.top, stage)
+                     .containerRelativeFrame(.horizontal)
+                     .scrollTransition(.interactive, axis: .horizontal) { [isCalm] view, phase in
+-                        view.opacity(isCalm ? 1 : 1 - 0.8 * abs(phase.value))
++                        view.opacity(1 - abs(phase.value))
+                             .rotation3DEffect(.degrees(isCalm ? 0 : phase.value * -7), axis: (0, 1, 0),
+                                               anchor: phase.value < 0 ? .trailing : .leading, perspective: 0.35)
+                     }
+@@ -122,11 +122,11 @@
+             }
+             .scrollTargetLayout()
+         }
+-        .scrollTargetBehavior(.paging)
++        .scrollTargetBehavior(.viewAligned(limitBehavior: .always))
+         .scrollIndicators(.hidden)
+         .scrollPosition(id: $position)
+         .scrollEdgeEffectHidden(true, for: .all)
+-        .onScrollGeometryChange(for: Double.self) { $0.contentOffset.x / max($0.containerSize.width, 1) } action: { _, new in place.progress = new }
++        .onScrollGeometryChange(for: Double.self) { ($0.contentOffset.x + $0.contentInsets.leading) / max($0.contentSize.width / Double(OnboardingModel.Page.allCases.count), 1) } action: { _, new in place.progress = new }
+     }
+ 
+     private var isCalm: Bool { reduceMotion || isSavingPower }

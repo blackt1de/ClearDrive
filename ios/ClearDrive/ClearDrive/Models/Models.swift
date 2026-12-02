@@ -137,6 +137,9 @@ struct VehicleInfo: Codable, Identifiable, Equatable {
     var isElectric: Bool?
     var isPluginHybrid: Bool?
 
+    /// The made-up sample car, set only by its own file. Nothing else writes it.
+    var isSample: Bool?
+
     var displayName: String {
         let trimStr = trim ?? ""
         return "\(year) \(make) \(model) \(trimStr)".trimmingCharacters(in: .whitespaces)
@@ -170,6 +173,7 @@ struct VehicleInfo: Codable, Identifiable, Equatable {
         VehicleInfo(year: "", make: "", model: "")
     }
 
+    #if DEBUG
     static var preview: VehicleInfo {
         VehicleInfo(
             vin: "JTE7654321",
@@ -189,6 +193,10 @@ struct VehicleInfo: Codable, Identifiable, Equatable {
             tankCapacity: "24.6"
         )
     }
+    #else
+    /// Only the previews in Xcode draw it; a release has no made-up car.
+    static var preview: VehicleInfo { .empty }
+    #endif
 }
 
 // MARK: - Vehicle Color
@@ -241,7 +249,7 @@ struct DTCCode: Identifiable, Codable {
     let severity: String?
 
     var severityRating: SafetyRating {
-        guard let severity = severity else { return .safe }
+        guard let severity = severity else { return .insufficientData }
         return SafetyRating(from: severity)
     }
 }
@@ -278,14 +286,6 @@ struct DiagnosticCause: Codable, Identifiable, Equatable {
         case "manufacturer_limit": return "Measured against the manufacturer's limit"
         case "structural": return "From the code definition"
         default: return "Rule of thumb used by mechanics"
-        }
-    }
-
-    var confidenceColor: Color {
-        switch confidence {
-        case "high": return .cdSuccess
-        case "moderate": return .cdWarning
-        default: return .cdTextSecondary
         }
     }
 }
@@ -372,7 +372,7 @@ struct ScanResult: Identifiable, Codable {
         case dontPanic, likelyCauses, symptoms, ifIgnored
         case quickChecks, diyFix, urgency, repairCost
         case serviceRecommendations
-        case knownIssues, ownerReports
+        case knownIssues, ownerReports, safetyMeaning
         case engine, drive, fuelType, transmission
         case isTurbo, isSupercharged, isHybrid, isElectric
         case mpgCity, mpgHighway, mpgCombined, tankCapacity, horsepower
@@ -406,6 +406,7 @@ struct ScanResult: Identifiable, Codable {
         serviceRecommendations = try container.decodeIfPresent(String.self, forKey: .serviceRecommendations)
         knownIssues = try container.decodeIfPresent(String.self, forKey: .knownIssues)
         ownerReports = try container.decodeIfPresent(String.self, forKey: .ownerReports)
+        safetyMeaning = try container.decodeIfPresent(String.self, forKey: .safetyMeaning)
 
         engine = try container.decodeIfPresent(String.self, forKey: .engine)
         drive = try container.decodeIfPresent(String.self, forKey: .drive)
@@ -464,6 +465,7 @@ struct ScanResult: Identifiable, Codable {
         try container.encodeIfPresent(serviceRecommendations, forKey: .serviceRecommendations)
         try container.encodeIfPresent(knownIssues, forKey: .knownIssues)
         try container.encodeIfPresent(ownerReports, forKey: .ownerReports)
+        try container.encodeIfPresent(safetyMeaning, forKey: .safetyMeaning)
 
         try container.encodeIfPresent(engine, forKey: .engine)
         try container.encodeIfPresent(drive, forKey: .drive)
@@ -520,6 +522,7 @@ struct ScanResult: Identifiable, Codable {
     var serviceRecommendations: String?  // Oil type, interval, service notes
     var knownIssues: String?         // Known Issues For This Engine
     var ownerReports: String?        // Other Owners Report
+    var safetyMeaning: String?       // Server text explaining the safety verdict
 
     // Vehicle details
     var engine: String?
@@ -583,6 +586,7 @@ struct ScanResult: Identifiable, Codable {
         return EstimatedCosts(parts: "See details", labor: "See details", total: cost)
     }
 
+    #if DEBUG
     static var preview: ScanResult {
         var result = ScanResult(
             vehicle: .preview,
@@ -612,6 +616,10 @@ struct ScanResult: Identifiable, Codable {
         result.coolantTemp = 195
         return result
     }
+    #else
+    /// Only the previews in Xcode draw it; a release has no made-up report.
+    static var preview: ScanResult { ScanResult(vehicle: .empty, codes: [], safetyRating: .insufficientData, timestamp: .distantPast) }
+    #endif
 }
 
 // MARK: - Estimated Costs
@@ -640,41 +648,12 @@ enum ServiceType: String, Codable, CaseIterable, Identifiable {
         switch self {
         case .oilChange: return "drop.fill"
         case .tireRotation: return "circle.circle"
-        case .brakeService: return "brake.signal"
+        case .brakeService: return "exclamationmark.brakesignal"
         case .airFilter: return "wind"
         case .transmission: return "gearshape.2.fill"
         case .coolant: return "thermometer.snowflake"
         case .sparkPlugs: return "bolt.fill"
         case .other: return "wrench.and.screwdriver.fill"
-        }
-    }
-}
-
-enum OilType: String, Codable, CaseIterable, Identifiable {
-    case conventional = "Conventional"
-    case synthetic = "Full Synthetic"
-    case syntheticBlend = "Synthetic Blend"
-    case highMileage = "High Mileage"
-
-    var id: String { rawValue }
-
-    /// Recommended miles between oil changes
-    var intervalMiles: Int {
-        switch self {
-        case .conventional: return 5000
-        case .syntheticBlend: return 7500
-        case .synthetic: return 10000
-        case .highMileage: return 5000
-        }
-    }
-
-    /// Recommended months between oil changes
-    var intervalMonths: Int {
-        switch self {
-        case .conventional: return 6
-        case .syntheticBlend: return 9
-        case .synthetic: return 12
-        case .highMileage: return 6
         }
     }
 }
@@ -696,116 +675,3 @@ struct ServiceRecord: Codable, Identifiable {
     }
 }
 
-struct ServiceSchedule: Codable {
-    var currentMileage: Double?
-    var oilType: OilType = .synthetic
-    var lastOilChange: ServiceRecord?
-    var serviceHistory: [ServiceRecord] = []
-
-    /// Calculate next oil change due
-    var nextOilChangeDue: (miles: Double?, date: Date?)? {
-        guard let lastOil = lastOilChange else { return nil }
-
-        let nextMiles = lastOil.mileage + Double(oilType.intervalMiles)
-        let nextDate = Calendar.current.date(byAdding: .month, value: oilType.intervalMonths, to: lastOil.date)
-
-        return (nextMiles, nextDate)
-    }
-
-    /// Check if oil change is overdue
-    func isOilChangeOverdue(currentMileage: Double?) -> Bool {
-        guard let next = nextOilChangeDue else { return false }
-
-        // Check mileage
-        if let current = currentMileage, let nextMiles = next.miles, current >= nextMiles {
-            return true
-        }
-
-        // Check date
-        if let nextDate = next.date, Date() >= nextDate {
-            return true
-        }
-
-        return false
-    }
-
-    /// Get status message for next oil change
-    func oilChangeStatus(currentMileage: Double?) -> (message: String, isOverdue: Bool, milesRemaining: Int?) {
-        guard let next = nextOilChangeDue else {
-            return ("Set up service tracking", false, nil)
-        }
-
-        let now = Date()
-        var isOverdue = false
-        var milesRemaining: Int? = nil
-
-        // Calculate miles remaining
-        if let current = currentMileage, let nextMiles = next.miles {
-            milesRemaining = Int(nextMiles - current)
-            if milesRemaining! <= 0 {
-                isOverdue = true
-            }
-        }
-
-        // Check date
-        if let nextDate = next.date, now >= nextDate {
-            isOverdue = true
-        }
-
-        if isOverdue {
-            if let remaining = milesRemaining, remaining < 0 {
-                return ("Oil change overdue by \(abs(remaining)) miles", true, remaining)
-            } else {
-                return ("Oil change overdue", true, milesRemaining)
-            }
-        }
-
-        // Show whichever is sooner
-        if let remaining = milesRemaining, remaining > 0 {
-            if let nextDate = next.date {
-                let formatter = DateFormatter()
-                formatter.dateStyle = .medium
-                let daysUntil = Calendar.current.dateComponents([.day], from: now, to: nextDate).day ?? 0
-
-                if daysUntil < 30 && daysUntil * 50 < remaining { // Assume ~50 miles/day average
-                    return ("Oil change due \(formatter.string(from: nextDate))", false, remaining)
-                }
-            }
-            return ("Oil change in \(remaining) miles", false, remaining)
-        }
-
-        return ("Oil change due soon", false, milesRemaining)
-    }
-}
-
-// MARK: - OBD Connection Status
-
-enum OBDConnectionStatus {
-    case disconnected
-    case connecting
-    case connected
-    case error(String)
-
-    var isConnected: Bool {
-        if case .connected = self { return true }
-        return false
-    }
-
-    var label: String {
-        switch self {
-        case .disconnected: return "Disconnected"
-        case .connecting: return "Connecting..."
-        case .connected: return "Connected"
-        case .error(let msg): return "Error: \(msg)"
-        }
-    }
-
-    var color: Color {
-        switch self {
-        case .disconnected: return .cdTextSecondary
-        case .connecting: return .cdWarning
-        case .connected: return .cdSuccess
-        case .error: return .cdCritical
-        }
-    }
-}

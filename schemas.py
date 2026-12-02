@@ -111,6 +111,14 @@ class CapabilityProfile(BaseModel):
 class OBDSnapshot(BaseModel):
     timestamp: datetime = Field(default_factory=datetime.now)
     dtc_codes: list[DTCCode] = Field(default_factory=list)
+    # False when the code read failed, so an empty dtc_codes means "not read" and
+    # not "no codes". Excluded from dumps: it is capture state, and frozen payloads
+    # (eval/) do not carry it.
+    codes_read: bool = Field(default=True, exclude=True)
+
+    # Standard readings with no field of their own. Excluded from dumps so frozen
+    # payloads (eval/) are unchanged.
+    other_readings: list[dict] = Field(default_factory=list, exclude=True)
 
     # Live values. None means not reported — never substitute a plausible number.
     rpm: Optional[float] = None

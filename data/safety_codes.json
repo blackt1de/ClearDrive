@@ -1,0 +1,60 @@
+{
+ "purpose": "Trouble codes whose own standardized definition states a condition the driver must not keep driving with, so the verdict is raised from the code alone and needs no live measurement. Read by sourced_codes.py. Adding, removing or re-levelling a code is a safety ruling and needs the owner's approval.",
+ "owner_approval": "approved 2026-11-30 in the project chat by Austin (as identified there)",
+ "codes": [
+  {
+   "code": "P0524",
+   "definition": "Engine Oil Pressure Too Low",
+   "raises_to": "stop_driving",
+   "statement": "P0524 means the engine computer recorded oil pressure that is too low. Running an engine without enough oil pressure can destroy it quickly. This comes from the code's own definition; this scan did not measure oil pressure, and a faulty sensor can also set the code.",
+   "source": [
+    {
+     "supports": "definition",
+     "title": "Volvo Trucks remote diagnostics repair instructions RD17-024 (2018-06-11), NHTSA MC-10173482",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10173482-0001.pdf"
+    },
+    {
+     "supports": "definition (P0524 set together with the low oil pressure warning)",
+     "title": "Ford SSM 49744, 2020-2021 Escape / 2021 Bronco Sport 1.5L, NHTSA MC-10191097",
+     "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10191097-0001.pdf"
+    },
+    {
+     "supports": "driver action for low oil pressure: do not run the engine",
+     "title": "2021 Mazda6 owner's manual, Stop Vehicle in Safe Place Immediately",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda6/contents/08070301.html"
+    }
+   ],
+   "confidence": "high for the definition; the driver action is one manufacturer's general low-oil-pressure guidance, not P0524-specific",
+   "verified_by": "Austin (as identified in the project chat) stated having read the cited sources; documents located and first read by Claude Code (AI agent)",
+   "verified_at": "2026-11-30",
+   "owner_approval": "approved 2026-11-30 in the project chat by Austin (as identified there)"
+  },
+  {
+   "code": "P0217",
+   "definition": "Engine Coolant Over Temperature Condition",
+   "raises_to": "stop_driving",
+   "statement": "P0217 means the engine computer recorded an engine overheating condition. Driving an overheating engine can destroy it. This comes from the code's own definition, so it stands even if the coolant reading in this scan is normal now.",
+   "source": [
+    {
+     "supports": "definition (worded 'Engine Overtemp Condition')",
+     "title": "Delaware Division of Motor Vehicles, On-Board Diagnostic Trouble Codes list (the list itself says not to rely on it for repairs)",
+     "url": "https://www.dmv.de.gov/vehicleservices/inspections/pdfs/dtc_list.pdf"
+    },
+    {
+     "supports": "definition",
+     "title": "Hino 155 Series workshop manual, page 389, DTC P0217",
+     "url": "https://manualslib.com/manual/1527437/Hino-Motors-Hino-155-Series.html?page=389"
+    },
+    {
+     "supports": "driver action for high coolant temperature: do not drive",
+     "title": "2021 Mazda6 owner's manual, Stop Vehicle in Safe Place Immediately",
+     "url": "https://www.mazdausa.com/static/manuals/2021/mazda6/contents/08070301.html"
+    }
+   ],
+   "confidence": "high for the definition; moderate that a stored code with normal coolant now should still be stop_driving rather than caution",
+   "verified_by": "Austin (as identified in the project chat) stated having read the cited sources; documents located and first read by Claude Code (AI agent)",
+   "verified_at": "2026-11-30",
+   "owner_approval": "approved 2026-11-30 in the project chat by Austin (as identified there)"
+  }
+ ]
+}

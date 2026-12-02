@@ -28,7 +28,19 @@ class OBDManager: NSObject, ObservableObject {
 
     // MARK: - Private Properties
 
-    private var centralManager: CBCentralManager!
+    /// Made when an adapter is first looked for: making it is what asks for Bluetooth.
+    private var madeManager: CBCentralManager?
+    private var centralManager: CBCentralManager {
+        if let madeManager { return madeManager }
+        let manager = CBCentralManager(delegate: self, queue: nil)
+        madeManager = manager
+        return manager
+    }
+    /// Looking began before the phone said whether Bluetooth can be used.
+    private var looksWhenReady = false
+
+    /// The phone has not asked the person about Bluetooth yet.
+    static var isBluetoothUnasked: Bool { CBManager.authorization == .notDetermined }
     private var connectedPeripheral: CBPeripheral?
     private var writeCharacteristic: CBCharacteristic?
     private var readCharacteristic: CBCharacteristic?
@@ -58,14 +70,17 @@ class OBDManager: NSObject, ObservableObject {
 
     override init() {
         super.init()
-        centralManager = CBCentralManager(delegate: nil, queue: nil)
-        centralManager.delegate = self
     }
 
     // MARK: - Public Methods
 
     /// Start scanning for OBD devices
     func startScanning() {
+        if centralManager.state == .unknown || centralManager.state == .resetting {
+            looksWhenReady = true
+            connectionState = .scanning
+            return
+        }
         guard centralManager.state == .poweredOn else {
             lastError = "Bluetooth is not available"
             return
@@ -88,7 +103,8 @@ class OBDManager: NSObject, ObservableObject {
 
     /// Stop scanning for devices
     func stopScanning() {
-        centralManager.stopScan()
+        looksWhenReady = false
+        madeManager?.stopScan()
         if connectionState == .scanning {
             connectionState = .disconnected
         }
@@ -158,31 +174,69 @@ class OBDManager: NSObject, ObservableObject {
         }
     }
 
-    /// Read Diagnostic Trouble Codes (DTCs)
-    func readDTCs() async -> [String] {
+    /// Read stored Diagnostic Trouble Codes. Nil means they could not be read, which is
+    /// not the same as none stored.
+    func readDTCs() async -> [String]? {
         print("[OBDManager] Reading DTCs...")
-
-        do {
-            // Mode 03 = Read stored DTCs
-            let response = try await sendCommand("03")
-            let codes = parseDTCs(response)
-            print("[OBDManager] Found \(codes.count) DTCs: \(codes)")
-            return codes
-        } catch {
-            print("[OBDManager] Failed to read DTCs: \(error)")
-            return []
+        // Mode 03 = Read stored DTCs. One retry, for a reply lost in transit.
+        for _ in 0..<2 {
+            if let response = try? await sendCommand("03", timeout: 10),
+               let codes = DTCResponse.parse(response, mode: .stored) {
+                print("[OBDManager] Found \(codes.count) DTCs: \(codes)")
+                return codes
+            }
         }
+        print("[OBDManager] Could not read DTCs")
+        return nil
     }
 
-    /// Read pending DTCs
-    func readPendingDTCs() async -> [String] {
-        do {
-            // Mode 07 = Read pending DTCs
-            let response = try await sendCommand("07")
-            return parseDTCs(response)
-        } catch {
-            return []
+    /// Read pending DTCs. Nil when the vehicle does not report them or the reply was unreadable.
+    func readPendingDTCs() async -> [String]? {
+        // Mode 07 = Read pending DTCs
+        guard let response = try? await sendCommand("07", timeout: 10) else { return nil }
+        return DTCResponse.parse(response, mode: .pending)
+    }
+
+    /// Everything else the car reports. Standard reads only; sends nothing that changes the car.
+    func captureReadings(hasCodes: Bool, pendingCodes: [String]?, rpm: Int?, speed: Int?) async -> CarReadings? {
+        guard let standard = OBDStandard.shared else { return nil }
+        isCapturing = true
+        defer { isCapturing = false }
+        let capture = CarReadingsCapture(standard: standard) { [weak self] command in
+            try? await self?.sendCommand(command, timeout: 3)
         }
+        let began = Date()
+        let readings = await capture.run(hasCodes: hasCodes, pendingCodes: pendingCodes, rpm: rpm, speed: speed)
+        // The codes are read just before this; a minute covers them on the slowest car.
+        scanTraffic = StoredTraffic(date: began, adapter: traffic.adapterVersion,
+                                    entries: traffic.latest(since: began.addingTimeInterval(-60)))
+        return readings
+    }
+
+    /// Set while a scan is reading, so live polling does not compete for the adapter.
+    private(set) var isCapturing = false
+
+    // MARK: - Advanced pages
+
+    /// Every command and reply since the app opened.
+    let traffic = TrafficLog()
+    /// Set while the Advanced pages read the car, so the half-second polling stands aside.
+    var isAdvancedReading = false
+
+    private var scanTraffic: StoredTraffic?
+
+    /// What the last scan sent and heard, once. Nil when that was not this result's scan.
+    func takeScanTraffic(before date: Date) -> StoredTraffic? {
+        defer { scanTraffic = nil }
+        guard let scanTraffic, scanTraffic.date <= date, date.timeIntervalSince(scanTraffic.date) < 900 else { return nil }
+        return scanTraffic
+    }
+
+    /// One read for the Advanced pages, through the same lock as everything else. Anything that
+    /// is not a permitted read is refused here and never reaches the adapter.
+    func advancedRequest(_ command: String, timeout: TimeInterval) async -> String? {
+        guard PermittedRequest.allows(command), connectionState == .ready else { return nil }
+        return try? await sendCommand(command, timeout: timeout)
     }
 
     /// Read current RPM
@@ -274,6 +328,7 @@ class OBDManager: NSObject, ObservableObject {
     /// Fast live data read - only essential real-time PIDs (RPM, speed, coolant)
     /// Use this for continuous polling to reduce latency
     func readLiveDataFast() async -> (rpm: Int?, speed: Int?, coolant: Int?) {
+        if isCapturing || isAdvancedReading { return (currentRPM, currentSpeed, coolantTemp) }
         // Use shorter timeout (0.8s) for faster response - these PIDs are fast
         let rpm = await readPIDFast("010C", parser: parseRPM)
         let speed = await readPIDFast("010D", parser: parseSpeed)
@@ -291,22 +346,15 @@ class OBDManager: NSObject, ObservableObject {
         }
     }
 
-    /// Clear DTCs (use with caution)
-    func clearDTCs() async -> Bool {
-        do {
-            // Mode 04 = Clear DTCs and freeze frame
-            let response = try await sendCommand("04")
-            return response.contains("44") || response.contains("OK")
-        } catch {
-            return false
-        }
-    }
-
     // MARK: - Command Sending
 
     private var continuationResumed = false
 
-    private func sendCommand(_ command: String, timeout: TimeInterval = 2.0) async throws -> String {
+    /// The only way anything is written to the adapter. What is not a permitted request is refused
+    /// here, before the lock and before the adapter, whoever asks.
+    func sendCommand(_ command: String, timeout: TimeInterval = 2.0) async throws -> String {
+        guard let data = PermittedRequest.bytes(for: command) else { throw OBDError.notPermitted }
+
         // Acquire lock to ensure only one command runs at a time
         await commandLock.acquire()
         defer { Task { await commandLock.release() } }
@@ -316,7 +364,11 @@ class OBDManager: NSObject, ObservableObject {
             throw OBDError.notConnected
         }
 
-        return try await withCheckedThrowingContinuation { continuation in
+        let started = Date()
+        var answer: String?
+        defer { traffic.record(command, reply: answer, seconds: Date().timeIntervalSince(started)) }
+
+        let reply: String = try await withCheckedThrowingContinuation { continuation in
             continuationResumed = false
             responseBuffer = ""
 
@@ -341,11 +393,12 @@ class OBDManager: NSObject, ObservableObject {
 
             // Send command with carriage return
             // Use correct write type based on characteristic properties
-            let data = "\(command)\r".data(using: .utf8)!
             let writeType: CBCharacteristicWriteType = characteristic.properties.contains(.write) ? .withResponse : .withoutResponse
             print("[OBD-DEBUG] Sending: \(command) (writeType: \(writeType == .withResponse ? "withResponse" : "withoutResponse"))")
             peripheral.writeValue(data, for: characteristic, type: writeType)
         }
+        answer = reply
+        return reply
     }
 
     private func resetConnection() {
@@ -362,8 +415,6 @@ class OBDManager: NSObject, ObservableObject {
     // MARK: - Response Parsing
 
     private func parseVIN(_ response: String) -> String? {
-        print("[OBD-DEBUG] Parsing VIN from response: \(response)")
-
         // Handle ISO 15765-4 multi-frame format (CAN protocol)
         // Example: 014\r0:490201574155\r1:464641464C3246\r2:4E303337323533\r\r>
         // Or older format: 49 02 01 XX XX XX ...
@@ -416,8 +467,6 @@ class OBDManager: NSObject, ObservableObject {
             }
         }
 
-        print("[OBD-DEBUG] VIN hex after parsing: \(vinHex)")
-
         // Convert hex to ASCII
         var vin = ""
         var index = vinHex.startIndex
@@ -432,85 +481,8 @@ class OBDManager: NSObject, ObservableObject {
             index = nextIndex
         }
 
-        print("[OBD-DEBUG] Parsed VIN: \(vin) (length: \(vin.count))")
-
         // VIN should be 17 characters
         return vin.count >= 17 ? String(vin.prefix(17)) : nil
-    }
-
-    private func parseDTCs(_ response: String) -> [String] {
-        var codes: [String] = []
-
-        // Split response by lines to handle multiple ECU responses
-        // Format: "4300\r4300\r" = two ECUs both reporting no codes
-        // Format: "430143\r" = one ECU with code P0143
-        let lines = response.components(separatedBy: CharacterSet(charactersIn: "\r\n"))
-
-        for line in lines {
-            let cleaned = line
-                .replacingOccurrences(of: " ", with: "")
-                .replacingOccurrences(of: ">", with: "")
-                .trimmingCharacters(in: .whitespaces)
-
-            // Skip empty lines or non-DTC responses
-            guard cleaned.hasPrefix("43") || cleaned.hasPrefix("47") else { continue }
-
-            // Remove the mode byte (43 for stored DTCs, 47 for pending)
-            let hex = String(cleaned.dropFirst(2))
-
-            // "00" after mode byte means no codes stored
-            if hex == "00" || hex.isEmpty {
-                continue
-            }
-
-            // Each DTC is 4 hex characters (2 bytes)
-            var index = hex.startIndex
-            while index < hex.endIndex {
-                guard let endIndex = hex.index(index, offsetBy: 4, limitedBy: hex.endIndex) else {
-                    break
-                }
-                let dtcHex = String(hex[index..<endIndex])
-
-                // Skip "0000" padding and validate we have a real code
-                if dtcHex.count == 4 && dtcHex != "0000" {
-                    if let code = decodeDTC(dtcHex) {
-                        // Avoid duplicates from multiple ECUs
-                        if !codes.contains(code) {
-                            codes.append(code)
-                        }
-                    }
-                }
-                index = endIndex
-            }
-        }
-
-        print("[OBD-DEBUG] Parsed DTCs: \(codes)")
-        return codes
-    }
-
-    private func decodeDTC(_ hex: String) -> String? {
-        guard hex.count == 4,
-              let firstByte = UInt8(String(hex.prefix(2)), radix: 16) else {
-            return nil
-        }
-
-        // First 2 bits determine the category
-        let category: String
-        switch (firstByte >> 6) & 0x03 {
-        case 0: category = "P"  // Powertrain
-        case 1: category = "C"  // Chassis
-        case 2: category = "B"  // Body
-        case 3: category = "U"  // Network
-        default: category = "P"
-        }
-
-        // Next 2 bits are first digit (0-3)
-        let digit1 = (firstByte >> 4) & 0x03
-
-        // Remaining 12 bits are the code number
-        let remaining = String(hex.dropFirst(1))
-
-        return "\(category)\(digit1)\(remaining.suffix(3))"
     }
 
     private func parseRPM(_ response: String) -> Int? {
@@ -651,6 +623,10 @@ extension OBDManager: CBCentralManagerDelegate {
             switch central.state {
             case .poweredOn:
                 print("[OBDManager] Bluetooth powered on")
+                if looksWhenReady {
+                    looksWhenReady = false
+                    if connectionState == .scanning { startScanning() }
+                }
             case .poweredOff:
                 lastError = "Bluetooth is turned off"
                 connectionState = .disconnected
@@ -660,6 +636,11 @@ extension OBDManager: CBCentralManagerDelegate {
                 lastError = "Bluetooth not supported"
             default:
                 break
+            }
+            // It will not become ready on its own.
+            if looksWhenReady, [.poweredOff, .unauthorized, .unsupported].contains(central.state) {
+                looksWhenReady = false
+                connectionState = .disconnected
             }
         }
     }
@@ -772,14 +753,17 @@ extension OBDManager: CBPeripheralDelegate {
 
             if let response = String(data: data, encoding: .utf8) {
                 responseBuffer += response
+                #if DEBUG
                 print("[OBD-DEBUG] Received chunk: \(response.replacingOccurrences(of: "\r", with: "\\r").replacingOccurrences(of: "\n", with: "\\n"))")
                 print("[OBD-DEBUG] Buffer now: \(responseBuffer.replacingOccurrences(of: "\r", with: "\\r").replacingOccurrences(of: "\n", with: "\\n"))")
+                #endif
 
                 // Check if response is complete
                 // ELM327 responses end with ">" prompt, but also check for error responses
                 let trimmed = responseBuffer.trimmingCharacters(in: .whitespacesAndNewlines)
                 let isComplete = responseBuffer.contains(">") ||
-                                 trimmed.hasSuffix("OK") ||
+                                 // "BUS INIT: OK" precedes the reply on older protocols
+                                 (trimmed.hasSuffix("OK") && !trimmed.uppercased().contains("BUS INIT")) ||
                                  trimmed.hasSuffix("NO DATA") ||
                                  trimmed.hasSuffix("ERROR") ||
                                  trimmed.hasSuffix("UNABLE TO CONNECT") ||
@@ -854,6 +838,7 @@ enum OBDError: LocalizedError {
     case timeout
     case invalidResponse
     case noData
+    case notPermitted
 
     var errorDescription: String? {
         switch self {
@@ -861,6 +846,7 @@ enum OBDError: LocalizedError {
         case .timeout: return "Command timed out"
         case .invalidResponse: return "Invalid response from adapter"
         case .noData: return "No data available"
+        case .notPermitted: return "This request is not one ClearDrive sends"
         }
     }
 }

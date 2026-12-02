@@ -25,7 +25,7 @@ This code talks to a real car that a real person drives. A wrong byte on the bus
 
 `0x14` ClearDiagnosticInformation · `0x2E` WriteDataByIdentifier · `0x2F` InputOutputControl · `0x31` RoutineControl · `0x11` ECUReset · `0x27` SecurityAccess · `0x28` CommunicationControl · `0x85` ControlDTCSetting · OBD Mode `04` on any non-engine address.
 
-Existing Mode `04` clear functionality stays confined to the engine ECU on its current code path. Do not generalize it, do not parameterize its address, do not call it from a sweep.
+Mode `04` (clear codes) is allowed to the engine ECU only, after the owner's confirmed warnings, and stays switched off until it has been tested on a car (ruling 2026-11-30, `notes/decisions.md`). The existing `clearDTCs()` in `OBDManager.swift` sends it with no header, which every emissions module receives: do not call it. The engine address comes from a versioned file with a `source`. Do not generalize it, do not parameterize its address, do not call it from a sweep.
 
 ## Rules that are easy to get wrong
 
